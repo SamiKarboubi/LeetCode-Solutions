@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1726613907,
+  "lastSyncTimestamp": 1726616706,
   "problems": {
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
@@ -191,6 +191,31 @@
         }
       },
       "title": "Two Sum"
+    },
+    "uncommon-words-from-two-sentences": {
+      "folder": "solutions/0920-uncommon-words-from-two-sentences",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "74abb564a61cad31b2c1c450de86cc53235c345b88444e03e21b8d01c6c336b7",
+              "memoryLabel": "11.7 MB",
+              "memoryMb": 11.7,
+              "name": "solution",
+              "path": "solutions/0920-uncommon-words-from-two-sentences/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "21 ms",
+              "runtimeMs": 21,
+              "submissionId": "1393754563",
+              "timestamp": 1726613908
+            }
+          ],
+          "seenHashes": [
+            "74abb564a61cad31b2c1c450de86cc53235c345b88444e03e21b8d01c6c336b7"
+          ]
+        }
+      },
+      "title": "Uncommon Words from Two Sentences"
     }
   },
   "version": 1
