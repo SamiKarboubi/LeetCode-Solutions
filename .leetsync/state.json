@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727382229,
+  "lastSyncTimestamp": 1727384755,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -221,6 +221,32 @@
         }
       },
       "title": "Palindrome Number"
+    },
+    "remove-linked-list-elements": {
+      "folder": "solutions/0203-remove-linked-list-elements",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "6d7bc824987c17a75d2b0ae8b0a3e5bb605cc87847996fa41f7e56262743505c",
+              "memoryLabel": "18.4 MB",
+              "memoryMb": 18.4,
+              "name": "in-place-unlink",
+              "path": "solutions/0203-remove-linked-list-elements/solution.py",
+              "reason": "Both use the same in-place single-pass unlinking; 1403341954 is slightly faster and marginally cleaner in spacing, though the difference is within noise, so it is chosen by a close call.",
+              "runtimeLabel": "38 ms",
+              "runtimeMs": 38,
+              "submissionId": "1403341954",
+              "timestamp": 1727383153
+            }
+          ],
+          "seenHashes": [
+            "f00e150aefa42b808b30d2995ba06ba400c697d5bf8b245691dc31089cc5fd04",
+            "6d7bc824987c17a75d2b0ae8b0a3e5bb605cc87847996fa41f7e56262743505c"
+          ]
+        }
+      },
+      "title": "Remove Linked List Elements"
     },
     "roman-to-integer": {
       "folder": "solutions/0013-roman-to-integer",

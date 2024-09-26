@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/remove-linked-list-elements/">Remove Linked List Elements</a></h2>
+
 <p>Given the <code>head</code> of a linked list and an integer <code>val</code>, remove all the nodes of the linked list that has <code>Node.val == val</code>, and return <em>the new head</em>.</p>
 
 <p>&nbsp;</p>
@@ -30,3 +32,8 @@
 	<li><code>1 &lt;= Node.val &lt;= 50</code></li>
 	<li><code>0 &lt;= val &lt;= 50</code></li>
 </ul>
+
+
+## Approaches
+
+- **in-place-unlink** (python) - [solution.py](solution.py) - 38 ms, 18.4 MB - Both use the same in-place single-pass unlinking; 1403341954 is slightly faster and marginally cleaner in spacing, though the difference is within noise, so it is chosen by a close call.
