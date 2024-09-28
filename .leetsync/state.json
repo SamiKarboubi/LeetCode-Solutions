@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727544737,
+  "lastSyncTimestamp": 1727637530,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -310,6 +310,31 @@
         }
       },
       "title": "Permutations"
+    },
+    "permutations-ii": {
+      "folder": "solutions/0047-permutations-ii",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "835a10b57d563c402026964fde0485d5d97e713e9980b1f5d6f2c657d59f97de",
+              "memoryLabel": "11.7 MB",
+              "memoryMb": 11.7,
+              "name": "solution",
+              "path": "solutions/0047-permutations-ii/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "33 ms",
+              "runtimeMs": 33,
+              "submissionId": "1405227623",
+              "timestamp": 1727545079
+            }
+          ],
+          "seenHashes": [
+            "835a10b57d563c402026964fde0485d5d97e713e9980b1f5d6f2c657d59f97de"
+          ]
+        }
+      },
+      "title": "Permutations II"
     },
     "remove-linked-list-elements": {
       "folder": "solutions/0203-remove-linked-list-elements",

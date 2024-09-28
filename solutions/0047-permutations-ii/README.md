@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/permutations-ii/">Permutations II</a></h2>
+
 <p>Given a collection of numbers, <code>nums</code>,&nbsp;that might contain duplicates, return <em>all possible unique permutations <strong>in any order</strong>.</em></p>
 
 <p>&nbsp;</p>
@@ -25,3 +27,8 @@
 	<li><code>1 &lt;= nums.length &lt;= 8</code></li>
 	<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 33 ms, 11.7 MB - Only submission.
