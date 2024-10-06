@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/score-of-a-string/">Score of a String</a></h2>
+
 <p>You are given a string <code>s</code>. The <strong>score</strong> of a string is defined as the sum of the absolute difference between the <strong>ASCII</strong> values of adjacent characters.</p>
 
 <p>Return the <strong>score</strong> of<em> </em><code>s</code>.</p>
@@ -34,3 +36,8 @@
 	<li><code>2 &lt;= s.length &lt;= 100</code></li>
 	<li><code>s</code> consists only of lowercase English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 21 ms, 11.6 MB - Only submission.

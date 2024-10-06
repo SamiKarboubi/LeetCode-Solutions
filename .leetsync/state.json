@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1728235619,
+  "lastSyncTimestamp": 1731269909,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -623,6 +623,31 @@
         }
       },
       "title": "Rotate List"
+    },
+    "score-of-a-string": {
+      "folder": "solutions/3379-score-of-a-string",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "f39c14c8cf5dbe78d2b5d2dbefa3d257c9d3aeb32c55067bdf429c66e0b5bd57",
+              "memoryLabel": "11.6 MB",
+              "memoryMb": 11.6,
+              "name": "solution",
+              "path": "solutions/3379-score-of-a-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "21 ms",
+              "runtimeMs": 21,
+              "submissionId": "1413928461",
+              "timestamp": 1728235620
+            }
+          ],
+          "seenHashes": [
+            "f39c14c8cf5dbe78d2b5d2dbefa3d257c9d3aeb32c55067bdf429c66e0b5bd57"
+          ]
+        }
+      },
+      "title": "Score of a String"
     },
     "search-a-2d-matrix": {
       "folder": "solutions/0074-search-a-2d-matrix",
