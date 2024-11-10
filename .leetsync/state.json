@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1731272051,
+  "lastSyncTimestamp": 1731272317,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -25,6 +25,31 @@
         }
       },
       "title": "Add Digits"
+    },
+    "consecutive-numbers": {
+      "folder": "solutions/0180-consecutive-numbers",
+      "languages": {
+        "oraclesql": {
+          "approaches": [
+            {
+              "hash": "0374df163f218fb86b6e4d7d8aee55adb4f92db44dddc0af4ba8ceca8ea02bd1",
+              "memoryLabel": "0.0B",
+              "memoryMb": 0,
+              "name": "solution",
+              "path": "solutions/0180-consecutive-numbers/solution.sql",
+              "reason": "Only submission.",
+              "runtimeLabel": "751 ms",
+              "runtimeMs": 751,
+              "submissionId": "1449014362",
+              "timestamp": 1731272060
+            }
+          ],
+          "seenHashes": [
+            "0374df163f218fb86b6e4d7d8aee55adb4f92db44dddc0af4ba8ceca8ea02bd1"
+          ]
+        }
+      },
+      "title": "Consecutive Numbers"
     },
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",

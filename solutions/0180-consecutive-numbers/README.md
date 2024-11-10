@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/consecutive-numbers/">Consecutive Numbers</a></h2>
+
 <p>Table: <code>Logs</code></p>
 
 <pre>
@@ -44,3 +46,8 @@ Logs table:
 +-----------------+
 <strong>Explanation:</strong> 1 is the only number that appears consecutively for at least three times.
 </pre>
+
+
+## Approaches
+
+- **solution** (oraclesql) - [solution.sql](solution.sql) - 751 ms, 0.0B - Only submission.
