@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/second-highest-salary/">Second Highest Salary</a></h2>
+
 <p>Table: <code>Employee</code></p>
 
 <pre>
@@ -55,3 +57,8 @@ Employee table:
 | null                |
 +---------------------+
 </pre>
+
+
+## Approaches
+
+- **solution** (oraclesql) - [solution.sql](solution.sql) - 649 ms, 0.0B - Only submission.

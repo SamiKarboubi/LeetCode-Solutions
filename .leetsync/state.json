@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1731269909,
+  "lastSyncTimestamp": 1731272051,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -692,6 +692,31 @@
         }
       },
       "title": "Search a 2D Matrix"
+    },
+    "second-highest-salary": {
+      "folder": "solutions/0176-second-highest-salary",
+      "languages": {
+        "oraclesql": {
+          "approaches": [
+            {
+              "hash": "340da73331fff76dbbdf1e30f01fb1f76ab92506bf0fd2b6922a2f38382fac0a",
+              "memoryLabel": "0.0B",
+              "memoryMb": 0,
+              "name": "solution",
+              "path": "solutions/0176-second-highest-salary/solution.sql",
+              "reason": "Only submission.",
+              "runtimeLabel": "649 ms",
+              "runtimeMs": 649,
+              "submissionId": "1448993981",
+              "timestamp": 1731269910
+            }
+          ],
+          "seenHashes": [
+            "340da73331fff76dbbdf1e30f01fb1f76ab92506bf0fd2b6922a2f38382fac0a"
+          ]
+        }
+      },
+      "title": "Second Highest Salary"
     },
     "single-number": {
       "folder": "solutions/0136-single-number",
