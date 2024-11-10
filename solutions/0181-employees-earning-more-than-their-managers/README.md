@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/employees-earning-more-than-their-managers/">Employees Earning More Than Their Managers</a></h2>
+
 <p>Table: <code>Employee</code></p>
 
 <pre>
@@ -43,3 +45,8 @@ Employee table:
 +----------+
 <strong>Explanation:</strong> Joe is the only employee who earns more than his manager.
 </pre>
+
+
+## Approaches
+
+- **solution** (oraclesql) - [solution.sql](solution.sql) - 457 ms, 0.0B - Only submission.

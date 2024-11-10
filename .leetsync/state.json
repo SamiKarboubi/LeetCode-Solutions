@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1731272317,
+  "lastSyncTimestamp": 1731858315,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -50,6 +50,31 @@
         }
       },
       "title": "Consecutive Numbers"
+    },
+    "employees-earning-more-than-their-managers": {
+      "folder": "solutions/0181-employees-earning-more-than-their-managers",
+      "languages": {
+        "oraclesql": {
+          "approaches": [
+            {
+              "hash": "700367d6cab99c7c18d5f9e1df22ebb35b24f8fdc7a0b2f9019a63658a05fe10",
+              "memoryLabel": "0.0B",
+              "memoryMb": 0,
+              "name": "solution",
+              "path": "solutions/0181-employees-earning-more-than-their-managers/solution.sql",
+              "reason": "Only submission.",
+              "runtimeLabel": "457 ms",
+              "runtimeMs": 457,
+              "submissionId": "1449016735",
+              "timestamp": 1731272318
+            }
+          ],
+          "seenHashes": [
+            "700367d6cab99c7c18d5f9e1df22ebb35b24f8fdc7a0b2f9019a63658a05fe10"
+          ]
+        }
+      },
+      "title": "Employees Earning More Than Their Managers"
     },
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
