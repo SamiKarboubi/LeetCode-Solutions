@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1731858315,
+  "lastSyncTimestamp": 1731860222,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -297,6 +297,31 @@
         }
       },
       "title": "Letter Combinations of a Phone Number"
+    },
+    "managers-with-at-least-5-direct-reports": {
+      "folder": "solutions/0570-managers-with-at-least-5-direct-reports",
+      "languages": {
+        "oraclesql": {
+          "approaches": [
+            {
+              "hash": "14ae895c9782e470d556dfa4ea82d321607170074cce4deed2086739e9c531ac",
+              "memoryLabel": "0.0B",
+              "memoryMb": 0,
+              "name": "solution",
+              "path": "solutions/0570-managers-with-at-least-5-direct-reports/solution.sql",
+              "reason": "Only submission.",
+              "runtimeLabel": "604 ms",
+              "runtimeMs": 604,
+              "submissionId": "1455410391",
+              "timestamp": 1731858316
+            }
+          ],
+          "seenHashes": [
+            "14ae895c9782e470d556dfa4ea82d321607170074cce4deed2086739e9c531ac"
+          ]
+        }
+      },
+      "title": "Managers with at Least 5 Direct Reports"
     },
     "merge-intervals": {
       "folder": "solutions/0056-merge-intervals",

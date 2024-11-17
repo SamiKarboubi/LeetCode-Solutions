@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/managers-with-at-least-5-direct-reports/">Managers with at Least 5 Direct Reports</a></h2>
+
 <p>Table: <code>Employee</code></p>
 
 <pre>
@@ -46,3 +48,8 @@ Employee table:
 | John |
 +------+
 </pre>
+
+
+## Approaches
+
+- **solution** (oraclesql) - [solution.sql](solution.sql) - 604 ms, 0.0B - Only submission.
