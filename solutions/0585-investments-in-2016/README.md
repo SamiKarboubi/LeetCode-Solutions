@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/investments-in-2016/">Investments in 2016</a></h2>
+
 <p>Table: <code>Insurance</code></p>
 
 <pre>
@@ -58,3 +60,8 @@ The tiv_2015 value 10 is the same as the third and fourth records, and its locat
 The second record does not meet any of the two criteria. Its tiv_2015 is not like any other policyholders and its location is the same as the third record, which makes the third record fail, too.
 So, the result is the sum of tiv_2016 of the first and last record, which is 45.
 </pre>
+
+
+## Approaches
+
+- **solution** (oraclesql) - [solution.sql](solution.sql) - 979 ms, 0.0B - Only submission.

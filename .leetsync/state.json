@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1731860222,
+  "lastSyncTimestamp": 1732973995,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -253,6 +253,31 @@
         }
       },
       "title": "Integer to Roman"
+    },
+    "investments-in-2016": {
+      "folder": "solutions/0585-investments-in-2016",
+      "languages": {
+        "oraclesql": {
+          "approaches": [
+            {
+              "hash": "aaf40a683e72368940ab270324caf8ccccc705655d838a06395bfdf9c8926686",
+              "memoryLabel": "0.0B",
+              "memoryMb": 0,
+              "name": "solution",
+              "path": "solutions/0585-investments-in-2016/solution.sql",
+              "reason": "Only submission.",
+              "runtimeLabel": "979 ms",
+              "runtimeMs": 979,
+              "submissionId": "1455434937",
+              "timestamp": 1731860223
+            }
+          ],
+          "seenHashes": [
+            "aaf40a683e72368940ab270324caf8ccccc705655d838a06395bfdf9c8926686"
+          ]
+        }
+      },
+      "title": "Investments in 2016"
     },
     "letter-combinations-of-a-phone-number": {
       "folder": "solutions/0017-letter-combinations-of-a-phone-number",
