@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733612225,
+  "lastSyncTimestamp": 1733614653,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -380,6 +380,31 @@
         }
       },
       "title": "Letter Combinations of a Phone Number"
+    },
+    "linked-list-components": {
+      "folder": "solutions/0835-linked-list-components",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "265278e6f670c1da38584f83b83868728356d3ed19db31a70f8a8e836602efa8",
+              "memoryLabel": "14 MB",
+              "memoryMb": 14,
+              "name": "solution",
+              "path": "solutions/0835-linked-list-components/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473008116",
+              "timestamp": 1733612226
+            }
+          ],
+          "seenHashes": [
+            "265278e6f670c1da38584f83b83868728356d3ed19db31a70f8a8e836602efa8"
+          ]
+        }
+      },
+      "title": "Linked List Components"
     },
     "linked-list-cycle": {
       "folder": "solutions/0141-linked-list-cycle",

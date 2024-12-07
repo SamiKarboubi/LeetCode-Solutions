@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/linked-list-components/">Linked List Components</a></h2>
+
 <p>You are given the <code>head</code> of a linked list containing unique integer values and an integer array <code>nums</code> that is a subset of the linked list values.</p>
 
 <p>Return the number of <strong>connected</strong> <strong>components</strong> in <code>nums</code>. A connected component is a non-empty, maximal sequence of <strong>consecutive</strong> nodes in the linked list such that every node&#39;s value belongs to nums.</p>
@@ -31,3 +33,8 @@
 	<li><code>0 &lt;= nums[i] &lt; n</code></li>
 	<li>All the values of <code>nums</code> are <strong>unique</strong>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (c) - [solution.c](solution.c) - 0 ms, 14 MB - Only submission.
