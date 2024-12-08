@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/balanced-binary-tree/">Balanced Binary Tree</a></h2>
+
 <p>Given a binary tree, determine if it is <span data-keyword="height-balanced"><strong>height-balanced</strong></span>.</p>
 
 <p>&nbsp;</p>
@@ -29,3 +31,8 @@
 	<li>The number of nodes in the tree is in the range <code>[0, 5000]</code>.</li>
 	<li><code>-10<sup>4</sup> &lt;= Node.val &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (c) - [solution.c](solution.c) - 0 ms, 12.4 MB - Only submission.

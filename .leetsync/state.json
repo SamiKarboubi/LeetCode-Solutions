@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733653411,
+  "lastSyncTimestamp": 1733654506,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -83,6 +83,31 @@
         }
       },
       "title": "Add Digits"
+    },
+    "balanced-binary-tree": {
+      "folder": "solutions/0110-balanced-binary-tree",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "81390279d8ad11f4496f3906df116a69a3e4d4c55f7c6da168c5c9b80dfb8e2a",
+              "memoryLabel": "12.4 MB",
+              "memoryMb": 12.4,
+              "name": "solution",
+              "path": "solutions/0110-balanced-binary-tree/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473399959",
+              "timestamp": 1733653412
+            }
+          ],
+          "seenHashes": [
+            "81390279d8ad11f4496f3906df116a69a3e4d4c55f7c6da168c5c9b80dfb8e2a"
+          ]
+        }
+      },
+      "title": "Balanced Binary Tree"
     },
     "consecutive-numbers": {
       "folder": "solutions/0180-consecutive-numbers",
