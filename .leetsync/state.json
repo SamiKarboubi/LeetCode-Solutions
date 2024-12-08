@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733681580,
+  "lastSyncTimestamp": 1733684579,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -108,6 +108,31 @@
         }
       },
       "title": "Balanced Binary Tree"
+    },
+    "binary-tree-tilt": {
+      "folder": "solutions/0563-binary-tree-tilt",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "a7465a4e5ad3e163cef2a18347783212636408e89bccc4232363b580a0e83c58",
+              "memoryLabel": "13.7 MB",
+              "memoryMb": 13.7,
+              "name": "solution",
+              "path": "solutions/0563-binary-tree-tilt/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "9 ms",
+              "runtimeMs": 9,
+              "submissionId": "1473700025",
+              "timestamp": 1733681581
+            }
+          ],
+          "seenHashes": [
+            "a7465a4e5ad3e163cef2a18347783212636408e89bccc4232363b580a0e83c58"
+          ]
+        }
+      },
+      "title": "Binary Tree Tilt"
     },
     "consecutive-numbers": {
       "folder": "solutions/0180-consecutive-numbers",
