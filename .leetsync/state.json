@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733684579,
+  "lastSyncTimestamp": 1733906909,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1230,6 +1230,31 @@
         }
       },
       "title": "Single Number"
+    },
+    "subtree-of-another-tree": {
+      "folder": "solutions/0572-subtree-of-another-tree",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "cb5c2a13d1ffce3f39e6106de136e6170687d55454d911586e305c454b9b5a56",
+              "memoryLabel": "14.6 MB",
+              "memoryMb": 14.6,
+              "name": "solution",
+              "path": "solutions/0572-subtree-of-another-tree/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473734271",
+              "timestamp": 1733684580
+            }
+          ],
+          "seenHashes": [
+            "cb5c2a13d1ffce3f39e6106de136e6170687d55454d911586e305c454b9b5a56"
+          ]
+        }
+      },
+      "title": "Subtree of Another Tree"
     },
     "symmetric-tree": {
       "folder": "solutions/0101-symmetric-tree",
