@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733906909,
+  "lastSyncTimestamp": 1733908899,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -588,6 +588,31 @@
         }
       },
       "title": "Linked List Cycle"
+    },
+    "linked-list-cycle-ii": {
+      "folder": "solutions/0142-linked-list-cycle-ii",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "2df27b148cce2e9e36f5d52ebc5c220143d4c967ba47ef1979e3c847f038777e",
+              "memoryLabel": "10.4 MB",
+              "memoryMb": 10.4,
+              "name": "solution",
+              "path": "solutions/0142-linked-list-cycle-ii/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "9 ms",
+              "runtimeMs": 9,
+              "submissionId": "1475978681",
+              "timestamp": 1733906910
+            }
+          ],
+          "seenHashes": [
+            "2df27b148cce2e9e36f5d52ebc5c220143d4c967ba47ef1979e3c847f038777e"
+          ]
+        }
+      },
+      "title": "Linked List Cycle II"
     },
     "managers-with-at-least-5-direct-reports": {
       "folder": "solutions/0570-managers-with-at-least-5-direct-reports",
