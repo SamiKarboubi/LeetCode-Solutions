@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733908899,
+  "lastSyncTimestamp": 1734293716,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -773,6 +773,31 @@
         }
       },
       "title": "Palindrome Number"
+    },
+    "partition-list": {
+      "folder": "solutions/0086-partition-list",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "5f29bc76f5d5aacb9bbe286bdc04dbe5078a4a86ea0a272e22ca093d5711fb3d",
+              "memoryLabel": "10 MB",
+              "memoryMb": 10,
+              "name": "solution",
+              "path": "solutions/0086-partition-list/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1475999442",
+              "timestamp": 1733908900
+            }
+          ],
+          "seenHashes": [
+            "5f29bc76f5d5aacb9bbe286bdc04dbe5078a4a86ea0a272e22ca093d5711fb3d"
+          ]
+        }
+      },
+      "title": "Partition List"
     },
     "permutations": {
       "folder": "solutions/0046-permutations",
