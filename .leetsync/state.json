@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768855783,
+  "lastSyncTimestamp": 1768908689,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -985,6 +985,32 @@
         }
       },
       "title": "Plus One"
+    },
+    "remove-duplicates-from-sorted-array": {
+      "folder": "solutions/0026-remove-duplicates-from-sorted-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f1d4076acf3bf6323a65e306416f8c06bfd709ae414e96c9ace2e227af8edfe1",
+              "memoryLabel": "20.5 MB",
+              "memoryMb": 20.5,
+              "name": "two-pointers",
+              "path": "solutions/0026-remove-duplicates-from-sorted-array/solution.py",
+              "reason": "Both use the same in-place two-pointer scan with O(n) time and O(1) space; 1890350115 is faster and cleaner with a single for loop and no index arithmetic on i+1.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1890350115",
+              "timestamp": 1768855894
+            }
+          ],
+          "seenHashes": [
+            "1d2ca5865702480b80a8add74085c974fe89a724f8ef689265b7f4d29121a189",
+            "f1d4076acf3bf6323a65e306416f8c06bfd709ae414e96c9ace2e227af8edfe1"
+          ]
+        }
+      },
+      "title": "Remove Duplicates from Sorted Array"
     },
     "remove-element": {
       "folder": "solutions/0027-remove-element",
