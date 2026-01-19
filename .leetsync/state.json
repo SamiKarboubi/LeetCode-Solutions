@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768829065,
+  "lastSyncTimestamp": 1768855783,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -985,6 +985,31 @@
         }
       },
       "title": "Plus One"
+    },
+    "remove-element": {
+      "folder": "solutions/0027-remove-element",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "dd62533c3d0b3a02fa1376e395e8ef88e2c7d650dedda841f73b405953b8d752",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0027-remove-element/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1889876749",
+              "timestamp": 1768829066
+            }
+          ],
+          "seenHashes": [
+            "dd62533c3d0b3a02fa1376e395e8ef88e2c7d650dedda841f73b405953b8d752"
+          ]
+        }
+      },
+      "title": "Remove Element"
     },
     "remove-linked-list-elements": {
       "folder": "solutions/0203-remove-linked-list-elements",
