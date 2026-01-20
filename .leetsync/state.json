@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768948873,
+  "lastSyncTimestamp": 1768951722,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1260,6 +1260,31 @@
         }
       },
       "title": "Roman to Integer"
+    },
+    "rotate-array": {
+      "folder": "solutions/0189-rotate-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a7845d6269f05629393cb64ab194950da1e55d1bfdd2feb5c70e6b1ec975c0e9",
+              "memoryLabel": "27.1 MB",
+              "memoryMb": 27.1,
+              "name": "solution",
+              "path": "solutions/0189-rotate-array/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "1891536906",
+              "timestamp": 1768948874
+            }
+          ],
+          "seenHashes": [
+            "a7845d6269f05629393cb64ab194950da1e55d1bfdd2feb5c70e6b1ec975c0e9"
+          ]
+        }
+      },
+      "title": "Rotate Array"
     },
     "rotate-list": {
       "folder": "solutions/0061-rotate-list",
