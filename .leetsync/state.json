@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768908689,
+  "lastSyncTimestamp": 1768911502,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1011,6 +1011,32 @@
         }
       },
       "title": "Remove Duplicates from Sorted Array"
+    },
+    "remove-duplicates-from-sorted-array-ii": {
+      "folder": "solutions/0080-remove-duplicates-from-sorted-array-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e2801c14fca19655d7f2cf69ba88659b2fd8abbee9f1e8e11a2200093f70cb0d",
+              "memoryLabel": "22.4 MB",
+              "memoryMb": 22.4,
+              "name": "two-pointers",
+              "path": "solutions/0080-remove-duplicates-from-sorted-array-ii/solution.py",
+              "reason": "Both use the same in-place two-pointer overwrite in O(n) time, but 1890941717 is slightly faster, simpler (no special case for short arrays), and more recent.",
+              "runtimeLabel": "78 ms",
+              "runtimeMs": 78,
+              "submissionId": "1890941717",
+              "timestamp": 1768908928
+            }
+          ],
+          "seenHashes": [
+            "0d9cdcabfb1b3abedb1fce37ca76296ca8d7086795c81e511c798ce6760e4fb2",
+            "e2801c14fca19655d7f2cf69ba88659b2fd8abbee9f1e8e11a2200093f70cb0d"
+          ]
+        }
+      },
+      "title": "Remove Duplicates from Sorted Array II"
     },
     "remove-element": {
       "folder": "solutions/0027-remove-element",
