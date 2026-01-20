@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/majority-element/">Majority Element</a></h2>
+
 <p>Given an array <code>nums</code> of size <code>n</code>, return <em>the majority element</em>.</p>
 
 <p>The majority element is the element that appears more than <code>&lfloor;n / 2&rfloor;</code> times. You may assume that the majority element always exists in the array.</p>
@@ -22,3 +24,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow-up:</strong> Could you solve the problem in linear time and in <code>O(1)</code> space?
+
+## Approaches
+
+- **boyer-moore-voting** (python3) - [solution.py](solution.py) - 4 ms, 21.4 MB - Both use the same Boyer-Moore voting algorithm with equal memory; 1890977072 is faster (4 ms vs 9 ms) and more concise.

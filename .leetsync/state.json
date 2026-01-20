@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768911502,
+  "lastSyncTimestamp": 1768948873,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -659,6 +659,32 @@
         }
       },
       "title": "Longest Substring Without Repeating Characters"
+    },
+    "majority-element": {
+      "folder": "solutions/0169-majority-element",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c249028d1fc723344e6b9486d28e3c1b793f84a923dcb6b9a850891560d5f33d",
+              "memoryLabel": "21.4 MB",
+              "memoryMb": 21.4,
+              "name": "boyer-moore-voting",
+              "path": "solutions/0169-majority-element/solution.py",
+              "reason": "Both use the same Boyer-Moore voting algorithm with equal memory; 1890977072 is faster (4 ms vs 9 ms) and more concise.",
+              "runtimeLabel": "4 ms",
+              "runtimeMs": 4,
+              "submissionId": "1890977072",
+              "timestamp": 1768911837
+            }
+          ],
+          "seenHashes": [
+            "7de2db53aa85de956adf58d64cd090ec85cd863ce8abe67df57ee10b5cc26116",
+            "c249028d1fc723344e6b9486d28e3c1b793f84a923dcb6b9a850891560d5f33d"
+          ]
+        }
+      },
+      "title": "Majority Element"
     },
     "managers-with-at-least-5-direct-reports": {
       "folder": "solutions/0570-managers-with-at-least-5-direct-reports",
