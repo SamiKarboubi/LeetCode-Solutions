@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769019873,
+  "lastSyncTimestamp": 1769110059,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -566,6 +566,31 @@
         }
       },
       "title": "Jump Game"
+    },
+    "jump-game-ii": {
+      "folder": "solutions/0045-jump-game-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e4a0b60a373fa0b8dcd00622c621c0dbe1f5db289f204129633e21b94e0d69f0",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "solution",
+              "path": "solutions/0045-jump-game-ii/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "1892507446",
+              "timestamp": 1769019874
+            }
+          ],
+          "seenHashes": [
+            "e4a0b60a373fa0b8dcd00622c621c0dbe1f5db289f204129633e21b94e0d69f0"
+          ]
+        }
+      },
+      "title": "Jump Game II"
     },
     "letter-combinations-of-a-phone-number": {
       "folder": "solutions/0017-letter-combinations-of-a-phone-number",

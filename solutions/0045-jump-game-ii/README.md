@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/jump-game-ii/">Jump Game II</a></h2>
+
 <p>You are given a <strong>0-indexed</strong> array of integers <code>nums</code> of length <code>n</code>. You are initially positioned at&nbsp;index 0.</p>
 
 <p>Each element <code>nums[i]</code> represents the maximum length of a forward jump from index <code>i</code>. In other words, if you are at index <code>i</code>, you can jump to any index <code>(i + j)</code>&nbsp;where:</p>
@@ -33,3 +35,8 @@
 	<li><code>0 &lt;= nums[i] &lt;= 1000</code></li>
 	<li>It&#39;s guaranteed that you can reach <code>nums[n - 1]</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 2 ms, 20.3 MB - Only submission.
