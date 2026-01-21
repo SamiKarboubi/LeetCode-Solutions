@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768991064,
+  "lastSyncTimestamp": 1768999931,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -137,6 +137,44 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock"
+    },
+    "best-time-to-buy-and-sell-stock-ii": {
+      "folder": "solutions/0122-best-time-to-buy-and-sell-stock-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "cf653190553182685f10ea04c9d1d3255b3cb165d052ce02203cdaddfb1f6b4c",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "valley-peak-tracking",
+              "path": "solutions/0122-best-time-to-buy-and-sell-stock-ii/valley-peak-tracking.py",
+              "reason": "Only version of the single-pass min-price segment approach.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "1892021422",
+              "timestamp": 1768991065
+            },
+            {
+              "hash": "08ecd6e2ef818531fcbf6e30a22a0ef0de214e5a71fee176f3787743883c12e2",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "sum-of-gains",
+              "path": "solutions/0122-best-time-to-buy-and-sell-stock-ii/sum-of-gains.py",
+              "reason": "Only version of the single-pass sum of consecutive positive differences; it is also much simpler.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1892023800",
+              "timestamp": 1768991237
+            }
+          ],
+          "seenHashes": [
+            "cf653190553182685f10ea04c9d1d3255b3cb165d052ce02203cdaddfb1f6b4c",
+            "08ecd6e2ef818531fcbf6e30a22a0ef0de214e5a71fee176f3787743883c12e2"
+          ]
+        }
+      },
+      "title": "Best Time to Buy and Sell Stock II"
     },
     "binary-tree-tilt": {
       "folder": "solutions/0563-binary-tree-tilt",
