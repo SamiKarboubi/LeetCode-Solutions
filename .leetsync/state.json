@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1726362188,
+  "lastSyncTimestamp": 1726495865,
   "problems": {
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
@@ -44,6 +44,51 @@
         }
       },
       "title": "Palindrome Number"
+    },
+    "roman-to-integer": {
+      "folder": "solutions/0013-roman-to-integer",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "d6f38faff18c51cf2ebaca02f1463092b77628cfc75d0f382946d378df806fb4",
+              "memoryLabel": "11.6 MB",
+              "memoryMb": 11.6,
+              "name": "solution",
+              "path": "solutions/0013-roman-to-integer/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "30 ms",
+              "runtimeMs": 30,
+              "submissionId": "1390442328",
+              "timestamp": 1726362189
+            }
+          ],
+          "seenHashes": [
+            "d6f38faff18c51cf2ebaca02f1463092b77628cfc75d0f382946d378df806fb4"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "14422c88b25433f34e409858adb1b15b1c39abdf842e3487fb864a873895396b",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "hash-map-single-pass",
+              "path": "solutions/0013-roman-to-integer/solution.py",
+              "reason": "Both use the same one-pass hash map with subtractive rule; 1893752317 is faster (2ms vs 8ms) and equally clear.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "1893752317",
+              "timestamp": 1769118673
+            }
+          ],
+          "seenHashes": [
+            "738d6d3cd609b81e3de1cc18ef5e206cda49330b8dbfc11a02a5d94dc7b2fa16",
+            "14422c88b25433f34e409858adb1b15b1c39abdf842e3487fb864a873895396b"
+          ]
+        }
+      },
+      "title": "Roman to Integer"
     },
     "two-sum": {
       "folder": "solutions/0001-two-sum",

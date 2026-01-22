@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/roman-to-integer/">Roman to Integer</a></h2>
+
 <p>Roman numerals are represented by seven different symbols:&nbsp;<code>I</code>, <code>V</code>, <code>X</code>, <code>L</code>, <code>C</code>, <code>D</code> and <code>M</code>.</p>
 
 <pre>
@@ -55,3 +57,9 @@ M             1000</pre>
 	<li><code>s</code> contains only&nbsp;the characters <code>(&#39;I&#39;, &#39;V&#39;, &#39;X&#39;, &#39;L&#39;, &#39;C&#39;, &#39;D&#39;, &#39;M&#39;)</code>.</li>
 	<li>It is <strong>guaranteed</strong>&nbsp;that <code>s</code> is a valid roman numeral in the range <code>[1, 3999]</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 30 ms, 11.6 MB - Only submission.
+- **hash-map-single-pass** (python3) - [solution.py](solution.py) - 2 ms, 19.4 MB - Both use the same one-pass hash map with subtractive rule; 1893752317 is faster (2ms vs 8ms) and equally clear.
