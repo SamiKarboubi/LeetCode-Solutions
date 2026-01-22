@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769113234,
+  "lastSyncTimestamp": 1769119117,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -453,6 +453,32 @@
         }
       },
       "title": "H-Index"
+    },
+    "insert-delete-getrandom-o1": {
+      "folder": "solutions/0380-insert-delete-getrandom-o1",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "43ae7ba5fb2d6ac2bbad93fed1ff51fc429534e911899c610c3a1a59b222ab9e",
+              "memoryLabel": "56.9 MB",
+              "memoryMb": 56.9,
+              "name": "array-hash-map",
+              "path": "solutions/0380-insert-delete-getrandom-o1/solution.py",
+              "reason": "Both use the same array plus hash map with swap-remove and have identical runtime and memory, but 1893712518 is clearer with named temporaries and no repeated indexing, and it is more recent.",
+              "runtimeLabel": "92 ms",
+              "runtimeMs": 92,
+              "submissionId": "1893712518",
+              "timestamp": 1769113503
+            }
+          ],
+          "seenHashes": [
+            "c5756a0091bddcf3c4f113385dea56e8c4d7f2195d409fc019301d59473743e2",
+            "43ae7ba5fb2d6ac2bbad93fed1ff51fc429534e911899c610c3a1a59b222ab9e"
+          ]
+        }
+      },
+      "title": "Insert Delete GetRandom O(1)"
     },
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
