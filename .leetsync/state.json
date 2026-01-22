@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769119117,
+  "lastSyncTimestamp": 1769124556,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -642,6 +642,44 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "length-of-last-word": {
+      "folder": "solutions/0058-length-of-last-word",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "85f8941f3b9244638c074615ebec80b9d45b021c5a3bd9d1f5090d3b323eef4c",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "string-split",
+              "path": "solutions/0058-length-of-last-word/string-split.py",
+              "reason": "Uses an idiomatic one-line split, runs in the same 0 ms as the alternative, and is far simpler to read.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1893755503",
+              "timestamp": 1769119118
+            },
+            {
+              "hash": "adb112d51237a99ab00752a47c79675b249d829614798ef0f0da583967329b82",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "reverse-scan",
+              "path": "solutions/0058-length-of-last-word/reverse-scan.py",
+              "reason": "Only version of the backward character-scan approach, so it is the best by default despite its less idiomatic French variable name.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1893757236",
+              "timestamp": 1769119378
+            }
+          ],
+          "seenHashes": [
+            "85f8941f3b9244638c074615ebec80b9d45b021c5a3bd9d1f5090d3b323eef4c",
+            "adb112d51237a99ab00752a47c79675b249d829614798ef0f0da583967329b82"
+          ]
+        }
+      },
+      "title": "Length of Last Word"
     },
     "letter-combinations-of-a-phone-number": {
       "folder": "solutions/0017-letter-combinations-of-a-phone-number",
