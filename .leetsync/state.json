@@ -1,6 +1,50 @@
 {
-  "lastSyncTimestamp": 1727097789,
+  "lastSyncTimestamp": 1727098654,
   "problems": {
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "folder": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "0d2b4817b89bb818a124ce8c21f65730000f34f6846ae07909d6ed6481a18f59",
+              "memoryLabel": "11.7 MB",
+              "memoryMb": 11.7,
+              "name": "solution",
+              "path": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "18 ms",
+              "runtimeMs": 18,
+              "submissionId": "1399588507",
+              "timestamp": 1727097790
+            }
+          ],
+          "seenHashes": [
+            "0d2b4817b89bb818a124ce8c21f65730000f34f6846ae07909d6ed6481a18f59"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "58c5f49af6f86205067cbad00e7aa23dea74b508025efd7481e439f3593fe385",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1893760392",
+              "timestamp": 1769119842
+            }
+          ],
+          "seenHashes": [
+            "58c5f49af6f86205067cbad00e7aa23dea74b508025efd7481e439f3593fe385"
+          ]
+        }
+      },
+      "title": "Find the Index of the First Occurrence in a String"
+    },
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
       "languages": {

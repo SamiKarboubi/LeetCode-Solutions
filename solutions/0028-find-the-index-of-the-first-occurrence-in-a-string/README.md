@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/">Find the Index of the First Occurrence in a String</a></h2>
+
 <p>Given two strings <code>needle</code> and <code>haystack</code>, return the index of the first occurrence of <code>needle</code> in <code>haystack</code>, or <code>-1</code> if <code>needle</code> is not part of <code>haystack</code>.</p>
 
 <p>&nbsp;</p>
@@ -25,3 +27,9 @@ The first occurrence is at index 0, so we return 0.
 	<li><code>1 &lt;= haystack.length, needle.length &lt;= 10<sup>4</sup></code></li>
 	<li><code>haystack</code> and <code>needle</code> consist of only lowercase English characters.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 18 ms, 11.7 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.5 MB - Only submission.
