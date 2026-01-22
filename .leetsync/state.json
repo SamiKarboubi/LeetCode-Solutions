@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769110059,
+  "lastSyncTimestamp": 1769113234,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -428,6 +428,31 @@
         }
       },
       "title": "Group Anagrams"
+    },
+    "h-index": {
+      "folder": "solutions/0274-h-index",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a81f431d7fe8587eddd9cfe67ef743c288605eb29bd28000d0fa7e92e22e02da",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0274-h-index/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1893676509",
+              "timestamp": 1769110060
+            }
+          ],
+          "seenHashes": [
+            "a81f431d7fe8587eddd9cfe67ef743c288605eb29bd28000d0fa7e92e22e02da"
+          ]
+        }
+      },
+      "title": "H-Index"
     },
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
