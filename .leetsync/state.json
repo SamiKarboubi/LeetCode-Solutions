@@ -1,6 +1,50 @@
 {
-  "lastSyncTimestamp": 1726495865,
+  "lastSyncTimestamp": 1726613907,
   "problems": {
+    "integer-to-roman": {
+      "folder": "solutions/0012-integer-to-roman",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "a3083baf7066f8f88d8e4d408fe5ad506c508aaa89355cff3620e57387130969",
+              "memoryLabel": "11.8 MB",
+              "memoryMb": 11.8,
+              "name": "solution",
+              "path": "solutions/0012-integer-to-roman/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "15 ms",
+              "runtimeMs": 15,
+              "submissionId": "1392157467",
+              "timestamp": 1726495866
+            }
+          ],
+          "seenHashes": [
+            "a3083baf7066f8f88d8e4d408fe5ad506c508aaa89355cff3620e57387130969"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "738317a205fd7f00d2b86308e346cc307f30c043ec0d31d2fe3cf803aef5ff4c",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0012-integer-to-roman/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1894721764",
+              "timestamp": 1769198707
+            }
+          ],
+          "seenHashes": [
+            "738317a205fd7f00d2b86308e346cc307f30c043ec0d31d2fe3cf803aef5ff4c"
+          ]
+        }
+      },
+      "title": "Integer to Roman"
+    },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
       "languages": {
