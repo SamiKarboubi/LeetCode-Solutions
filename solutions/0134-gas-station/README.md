@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/gas-station/">Gas Station</a></h2>
+
 <p>There are <code>n</code> gas stations along a circular route, where the amount of gas at the <code>i<sup>th</sup></code> station is <code>gas[i]</code>.</p>
 
 <p>You have a car with an unlimited gas tank and it costs <code>cost[i]</code> of gas to travel from the <code>i<sup>th</sup></code> station to its next <code>(i + 1)<sup>th</sup></code> station. You begin the journey with an empty tank at one of the gas stations.</p>
@@ -43,3 +45,8 @@ Therefore, you can&#39;t travel around the circuit once no matter where you star
 	<li><code>0 &lt;= gas[i], cost[i] &lt;= 10<sup>4</sup></code></li>
 	<li>The input is generated such that the answer is unique.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 11 ms, 26.2 MB - Only submission.
