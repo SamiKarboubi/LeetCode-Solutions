@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769551741,
+  "lastSyncTimestamp": 1769600148,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1998,6 +1998,31 @@
         }
       },
       "title": "Two Sum"
+    },
+    "two-sum-ii-input-array-is-sorted": {
+      "folder": "solutions/0167-two-sum-ii---input-array-is-sorted",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "65cc6f782649b18ef85fb3f398a91febe116123f0a5b8069e3336c3ddb2be52f",
+              "memoryLabel": "20.8 MB",
+              "memoryMb": 20.8,
+              "name": "solution",
+              "path": "solutions/0167-two-sum-ii---input-array-is-sorted/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1899151966",
+              "timestamp": 1769551761
+            }
+          ],
+          "seenHashes": [
+            "65cc6f782649b18ef85fb3f398a91febe116123f0a5b8069e3336c3ddb2be52f"
+          ]
+        }
+      },
+      "title": "Two Sum II - Input Array Is Sorted"
     },
     "uncommon-words-from-two-sentences": {
       "folder": "solutions/0920-uncommon-words-from-two-sentences",
