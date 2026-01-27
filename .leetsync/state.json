@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769538487,
+  "lastSyncTimestamp": 1769549199,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2116,6 +2116,31 @@
         }
       },
       "title": "Valid Parentheses"
+    },
+    "zigzag-conversion": {
+      "folder": "solutions/0006-zigzag-conversion",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "b27bc4bf75a4aa438866fee1f04f103b285ea36f52ecc911b56210b758a2c368",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "solution",
+              "path": "solutions/0006-zigzag-conversion/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "16 ms",
+              "runtimeMs": 16,
+              "submissionId": "1898999143",
+              "timestamp": 1769538494
+            }
+          ],
+          "seenHashes": [
+            "b27bc4bf75a4aa438866fee1f04f103b285ea36f52ecc911b56210b758a2c368"
+          ]
+        }
+      },
+      "title": "Zigzag Conversion"
     }
   },
   "version": 1
