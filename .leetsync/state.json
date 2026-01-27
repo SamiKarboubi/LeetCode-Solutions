@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769550116,
+  "lastSyncTimestamp": 1769551741,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -617,6 +617,31 @@
         }
       },
       "title": "Investments in 2016"
+    },
+    "is-subsequence": {
+      "folder": "solutions/0392-is-subsequence",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "b5ad1c1f41fab181d3ca92964781425956fd4bf16361dc855c844cc955476d06",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0392-is-subsequence/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1899140048",
+              "timestamp": 1769550117
+            }
+          ],
+          "seenHashes": [
+            "b5ad1c1f41fab181d3ca92964781425956fd4bf16361dc855c844cc955476d06"
+          ]
+        }
+      },
+      "title": "Is Subsequence"
     },
     "jump-game": {
       "folder": "solutions/0055-jump-game",
