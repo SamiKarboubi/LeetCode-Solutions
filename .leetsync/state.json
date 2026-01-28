@@ -1,6 +1,64 @@
 {
-  "lastSyncTimestamp": 1732973995,
+  "lastSyncTimestamp": 1733609915,
   "problems": {
+    "3sum": {
+      "folder": "solutions/0015-3sum",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "851447a64a0ca3f93e04a56f768d7abc422eef7e7624ee8423b55ecf722c9390",
+              "memoryLabel": "18.4 MB",
+              "memoryMb": 18.4,
+              "name": "hash-map-per-pivot",
+              "path": "solutions/0015-3sum/hash-map-per-pivot.py",
+              "reason": "Only version of the per-pivot hash-map approach, so it is the best by default.",
+              "runtimeLabel": "6445 ms",
+              "runtimeMs": 6445,
+              "submissionId": "1466518183",
+              "timestamp": 1732973996
+            },
+            {
+              "hash": "0f2d572e174d3e17726cf0965f254c5607bd684fb22d69e077032aba5e3fe665",
+              "memoryLabel": "18.2 MB",
+              "memoryMb": 18.2,
+              "name": "two-pointers",
+              "path": "solutions/0015-3sum/two-pointers.py",
+              "reason": "Both use the same sorted two-pointer method and their runtimes are within noise, but 1466570755 is cleaner with no French comments or clutter.",
+              "runtimeLabel": "795 ms",
+              "runtimeMs": 795,
+              "submissionId": "1466570755",
+              "timestamp": 1732979170
+            }
+          ],
+          "seenHashes": [
+            "851447a64a0ca3f93e04a56f768d7abc422eef7e7624ee8423b55ecf722c9390",
+            "1535d194ff9089318724a3307f2770e19fa722d33a3c5dc308015501b2571c6f",
+            "0f2d572e174d3e17726cf0965f254c5607bd684fb22d69e077032aba5e3fe665"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a7f84e2021edb706e284ee27e67a2f454ee0fb7ba57113bbd9f790931258a999",
+              "memoryLabel": "22.4 MB",
+              "memoryMb": 22.4,
+              "name": "solution",
+              "path": "solutions/0015-3sum/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "637 ms",
+              "runtimeMs": 637,
+              "submissionId": "1900114752",
+              "timestamp": 1769622908
+            }
+          ],
+          "seenHashes": [
+            "a7f84e2021edb706e284ee27e67a2f454ee0fb7ba57113bbd9f790931258a999"
+          ]
+        }
+      },
+      "title": "3Sum"
+    },
     "add-digits": {
       "folder": "solutions/0258-add-digits",
       "languages": {

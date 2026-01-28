@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/3sum/">3Sum</a></h2>
+
 <p>Given an integer array nums, return all the triplets <code>[nums[i], nums[j], nums[k]]</code> such that <code>i != j</code>, <code>i != k</code>, and <code>j != k</code>, and <code>nums[i] + nums[j] + nums[k] == 0</code>.</p>
 
 <p>Notice that the solution set must not contain duplicate triplets.</p>
@@ -39,3 +41,10 @@ Notice that the order of the output and the order of the triplets does not matte
 	<li><code>3 &lt;= nums.length &lt;= 3000</code></li>
 	<li><code>-10<sup>5</sup> &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **hash-map-per-pivot** (python) - [hash-map-per-pivot.py](hash-map-per-pivot.py) - 6445 ms, 18.4 MB - Only version of the per-pivot hash-map approach, so it is the best by default.
+- **two-pointers** (python) - [two-pointers.py](two-pointers.py) - 795 ms, 18.2 MB - Both use the same sorted two-pointer method and their runtimes are within noise, but 1466570755 is cleaner with no French comments or clutter.
+- **solution** (python3) - [solution.py](solution.py) - 637 ms, 22.4 MB - Only submission.
