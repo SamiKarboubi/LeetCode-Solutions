@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769600148,
+  "lastSyncTimestamp": 1769724771,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -225,6 +225,32 @@
         }
       },
       "title": "Consecutive Numbers"
+    },
+    "container-with-most-water": {
+      "folder": "solutions/0011-container-with-most-water",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "aac5dce54ee4488c54924e51245411defbf0d56a601bb647b342bb6b45eef1e0",
+              "memoryLabel": "29.7 MB",
+              "memoryMb": 29.7,
+              "name": "two-pointers",
+              "path": "solutions/0011-container-with-most-water/solution.py",
+              "reason": "Same two-pointer approach with similar performance; 1899706408 is slightly faster and avoids the repeated min call, and it is the most recent.",
+              "runtimeLabel": "57 ms",
+              "runtimeMs": 57,
+              "submissionId": "1899706408",
+              "timestamp": 1769600188
+            }
+          ],
+          "seenHashes": [
+            "523d7048b4f27446fe79c9111dba1cda822d674d7f06bcf5c6ee351146025e0d",
+            "aac5dce54ee4488c54924e51245411defbf0d56a601bb647b342bb6b45eef1e0"
+          ]
+        }
+      },
+      "title": "Container With Most Water"
     },
     "count-complete-tree-nodes": {
       "folder": "solutions/0222-count-complete-tree-nodes",

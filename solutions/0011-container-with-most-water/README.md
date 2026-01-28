@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/container-with-most-water/">Container With Most Water</a></h2>
+
 <p>You are given an integer array <code>height</code> of length <code>n</code>. There are <code>n</code> vertical lines drawn such that the two endpoints of the <code>i<sup>th</sup></code> line are <code>(i, 0)</code> and <code>(i, height[i])</code>.</p>
 
 <p>Find two lines that together with the x-axis form a container, such that the container contains the most water.</p>
@@ -30,3 +32,8 @@
 	<li><code>2 &lt;= n &lt;= 10<sup>5</sup></code></li>
 	<li><code>0 &lt;= height[i] &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **two-pointers** (python3) - [solution.py](solution.py) - 57 ms, 29.7 MB - Same two-pointer approach with similar performance; 1899706408 is slightly faster and avoids the repeated min call, and it is the most recent.
