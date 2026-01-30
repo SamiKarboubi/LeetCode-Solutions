@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769796872,
+  "lastSyncTimestamp": 1769846936,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -200,6 +200,32 @@
         }
       },
       "title": "Binary Tree Tilt"
+    },
+    "candy": {
+      "folder": "solutions/0135-candy",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c6160f0db3bb0eed1026c1476cd4993b98da34448f1284de14004f938b48a2cd",
+              "memoryLabel": "21.5 MB",
+              "memoryMb": 21.5,
+              "name": "two-pass-array",
+              "path": "solutions/0135-candy/solution.py",
+              "reason": "Both use the same two-pass array approach, but 1902299358 is faster (18ms vs 23ms) and cleaner, with a clear range loop and a max update.",
+              "runtimeLabel": "18 ms",
+              "runtimeMs": 18,
+              "submissionId": "1902299358",
+              "timestamp": 1769796999
+            }
+          ],
+          "seenHashes": [
+            "8f84eed29b2f93083782ac64f81daa9737fe24aa198296cf42ad69182bd08713",
+            "c6160f0db3bb0eed1026c1476cd4993b98da34448f1284de14004f938b48a2cd"
+          ]
+        }
+      },
+      "title": "Candy"
     },
     "consecutive-numbers": {
       "folder": "solutions/0180-consecutive-numbers",

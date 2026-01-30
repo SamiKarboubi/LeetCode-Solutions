@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/candy/">Candy</a></h2>
+
 <p>There are <code>n</code> children standing in a line.</p>
 
 <p>Each child is assigned a rating value given in the integer array <code>ratings</code>.</p>
@@ -36,3 +38,8 @@ The third child gets 1 candy because it satisfies the above two conditions.
 	<li><code>1 &lt;= n == ratings.length &lt;= 5 * 10<sup>4</sup></code></li>
 	<li><code>0 &lt;= ratings[i] &lt;= 5 * 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **two-pass-array** (python3) - [solution.py](solution.py) - 18 ms, 21.5 MB - Both use the same two-pass array approach, but 1902299358 is faster (18ms vs 23ms) and cleaner, with a clear range loop and a max update.
