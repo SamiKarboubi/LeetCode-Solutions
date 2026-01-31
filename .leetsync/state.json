@@ -1,0 +1,64 @@
+{
+  "lastSyncTimestamp": 1721748969,
+  "problems": {
+    "two-sum": {
+      "folder": "solutions/0001-two-sum",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "2f3fb767433dce67c2f61c9451caaa807131d4441444918719d5740c3af69f79",
+              "memoryLabel": "13.1 MB",
+              "memoryMb": 13.1,
+              "name": "brute-force",
+              "path": "solutions/0001-two-sum/brute-force.py",
+              "reason": "Both are nested-loop O(n^2) scans; 1466121798 is cleaner with a docstring and a clear loop, though 1327784605 has a stray print and odd indentation, and 1466121798 is more recent.",
+              "runtimeLabel": "5033 ms",
+              "runtimeMs": 5033,
+              "submissionId": "1466121798",
+              "timestamp": 1732922428
+            },
+            {
+              "hash": "f7b3b6302b5c033c2832926a42b7a9e201a7b6c7735f12f0f29b9a2959db9011",
+              "memoryLabel": "12.7 MB",
+              "memoryMb": 12.7,
+              "name": "hash-map",
+              "path": "solutions/0001-two-sum/hash-map.py",
+              "reason": "Only one-pass hash map version, so it is the best by default.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "1466124012",
+              "timestamp": 1732922819
+            }
+          ],
+          "seenHashes": [
+            "9999db3cfbac7bac5cfaf966ba4cdb7730dc13431472ee47c3935696681a7cfc",
+            "2f3fb767433dce67c2f61c9451caaa807131d4441444918719d5740c3af69f79",
+            "f7b3b6302b5c033c2832926a42b7a9e201a7b6c7735f12f0f29b9a2959db9011"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a39cdff3affa06139e912fb16976122422b6671547aa01e9421e66a1ff411b0b",
+              "memoryLabel": "20.7 MB",
+              "memoryMb": 20.7,
+              "name": "solution",
+              "path": "solutions/0001-two-sum/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1903555739",
+              "timestamp": 1769887822
+            }
+          ],
+          "seenHashes": [
+            "a39cdff3affa06139e912fb16976122422b6671547aa01e9421e66a1ff411b0b"
+          ]
+        }
+      },
+      "title": "Two Sum"
+    }
+  },
+  "version": 1
+}
