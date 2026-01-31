@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769876670,
+  "lastSyncTimestamp": 1769892995,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1176,6 +1176,33 @@
         }
       },
       "title": "Merge Two Sorted Lists"
+    },
+    "minimum-size-subarray-sum": {
+      "folder": "solutions/0209-minimum-size-subarray-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "6bac31eec8fa6c054aeb6fd7fce43e18aa1a43804c29cfabfd6fa074d2263e01",
+              "memoryLabel": "30.5 MB",
+              "memoryMb": 30.5,
+              "name": "sliding-window",
+              "path": "solutions/0209-minimum-size-subarray-sum/solution.py",
+              "reason": "All three use the same two-pointer sliding window; 1903358371 ties for the fastest runtime (7 ms) with clearer names (left, right, curr_sum, ans) and no redundant upfront sum check.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "1903358371",
+              "timestamp": 1769876786
+            }
+          ],
+          "seenHashes": [
+            "7be4bcaa684bc358e763e5d33c9bcfa71ebb806a453a006b8f5a9b4b358f9788",
+            "6bac31eec8fa6c054aeb6fd7fce43e18aa1a43804c29cfabfd6fa074d2263e01",
+            "8f064d0f1f12adcfb6382e4c551de8bb3bc7dc294cf0f231e24d0101de9bc967"
+          ]
+        }
+      },
+      "title": "Minimum Size Subarray Sum"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",

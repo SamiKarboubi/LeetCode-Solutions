@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-size-subarray-sum/">Minimum Size Subarray Sum</a></h2>
+
 <p>Given an array of positive integers <code>nums</code> and a positive integer <code>target</code>, return <em>the <strong>minimal length</strong> of a </em><span data-keyword="subarray-nonempty"><em>subarray</em></span><em> whose sum is greater than or equal to</em> <code>target</code>. If there is no such subarray, return <code>0</code> instead.</p>
 
 <p>&nbsp;</p>
@@ -34,3 +36,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution of which the time complexity is <code>O(n log(n))</code>.
+
+## Approaches
+
+- **sliding-window** (python3) - [solution.py](solution.py) - 7 ms, 30.5 MB - All three use the same two-pointer sliding window; 1903358371 ties for the fastest runtime (7 ms) with clearer names (left, right, curr_sum, ans) and no redundant upfront sum check.
