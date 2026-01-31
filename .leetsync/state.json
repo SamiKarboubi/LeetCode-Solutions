@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1735751958,
+  "lastSyncTimestamp": 1768825590,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -613,6 +613,52 @@
         }
       },
       "title": "Linked List Cycle II"
+    },
+    "longest-substring-without-repeating-characters": {
+      "folder": "solutions/0003-longest-substring-without-repeating-characters",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "35b41332a83df2416b249f9df88d6344c00500c8349cc1de1934491c60941a05",
+              "memoryLabel": "42.6 MB",
+              "memoryMb": 42.6,
+              "name": "list-slicing-windows",
+              "path": "solutions/0003-longest-substring-without-repeating-characters/solution.py",
+              "reason": "All three use the same approach of keeping a list of candidate windows and slicing after the repeated character; 1494484394 is the fastest (56ms vs 69ms and 293ms) and the cleanest, with no dead code.",
+              "runtimeLabel": "56 ms",
+              "runtimeMs": 56,
+              "submissionId": "1494484394",
+              "timestamp": 1735766802
+            }
+          ],
+          "seenHashes": [
+            "cc49d71a5746dd2c4e7aa26f179ce81ee57867b4c975338a77d22c5bc0fbc4ae",
+            "35b41332a83df2416b249f9df88d6344c00500c8349cc1de1934491c60941a05",
+            "e632eaa347cb0c76c7e87d84033edea8ab6bd5aaaad49d7990b8d2121ea79709"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9294952fbff1cd3d90dcec2abde1d35daf78d0486a9e23a0b193ea9e31aeff66",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0003-longest-substring-without-repeating-characters/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "9 ms",
+              "runtimeMs": 9,
+              "submissionId": "1903532967",
+              "timestamp": 1769885974
+            }
+          ],
+          "seenHashes": [
+            "9294952fbff1cd3d90dcec2abde1d35daf78d0486a9e23a0b193ea9e31aeff66"
+          ]
+        }
+      },
+      "title": "Longest Substring Without Repeating Characters"
     },
     "managers-with-at-least-5-direct-reports": {
       "folder": "solutions/0570-managers-with-at-least-5-direct-reports",
