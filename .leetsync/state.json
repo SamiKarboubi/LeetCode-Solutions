@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769846936,
+  "lastSyncTimestamp": 1769876670,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2017,6 +2017,32 @@
         }
       },
       "title": "Text Justification"
+    },
+    "trapping-rain-water": {
+      "folder": "solutions/0042-trapping-rain-water",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "2d23bf94d58178150a2912b8ec5cb950b961cd62b5a4e2cc9763a6d49f1d9ab4",
+              "memoryLabel": "21.1 MB",
+              "memoryMb": 21.1,
+              "name": "two-pointers",
+              "path": "solutions/0042-trapping-rain-water/solution.py",
+              "reason": "Both use the same two-pointer O(n) approach; 1902772631 is faster and cleaner with max() and tuple assignment.",
+              "runtimeLabel": "6 ms",
+              "runtimeMs": 6,
+              "submissionId": "1902772631",
+              "timestamp": 1769847040
+            }
+          ],
+          "seenHashes": [
+            "62ec52215c3f8b8443527e3804240be19a051e07a192e6793b33333b4d8d41cc",
+            "2d23bf94d58178150a2912b8ec5cb950b961cd62b5a4e2cc9763a6d49f1d9ab4"
+          ]
+        }
+      },
+      "title": "Trapping Rain Water"
     },
     "two-sum": {
       "folder": "solutions/0001-two-sum",

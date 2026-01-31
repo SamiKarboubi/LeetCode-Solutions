@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/trapping-rain-water/">Trapping Rain Water</a></h2>
+
 <p>Given <code>n</code> non-negative integers representing an elevation map where the width of each bar is <code>1</code>, compute how much water it can trap after raining.</p>
 
 <p>&nbsp;</p>
@@ -24,3 +26,8 @@
 	<li><code>1 &lt;= n &lt;= 2 * 10<sup>4</sup></code></li>
 	<li><code>0 &lt;= height[i] &lt;= 10<sup>5</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **two-pointers** (python3) - [solution.py](solution.py) - 6 ms, 21.1 MB - Both use the same two-pointer O(n) approach; 1902772631 is faster and cleaner with max() and tuple assignment.
