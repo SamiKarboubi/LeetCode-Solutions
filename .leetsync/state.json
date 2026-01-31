@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769892995,
+  "lastSyncTimestamp": 1769947057,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1410,6 +1410,32 @@
         }
       },
       "title": "Product of Array Except Self"
+    },
+    "ransom-note": {
+      "folder": "solutions/0383-ransom-note",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a62ffcc09836fbb308bbe342a3c18d73e317400f9090dba5ac4e53af33367b0d",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "hash-map",
+              "path": "solutions/0383-ransom-note/solution.py",
+              "reason": "Both use the same one-pass counting hash map approach with similar runtime, but 1903607316 is faster, more concise, and cleaner without trailing whitespace or redundant branching.",
+              "runtimeLabel": "23 ms",
+              "runtimeMs": 23,
+              "submissionId": "1903607316",
+              "timestamp": 1769893102
+            }
+          ],
+          "seenHashes": [
+            "95ba6f4001ff51ae0cf39468ce457da58996612613b63339c3aa47f05f2585fd",
+            "a62ffcc09836fbb308bbe342a3c18d73e317400f9090dba5ac4e53af33367b0d"
+          ]
+        }
+      },
+      "title": "Ransom Note"
     },
     "remove-duplicates-from-sorted-array": {
       "folder": "solutions/0026-remove-duplicates-from-sorted-array",
