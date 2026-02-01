@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/isomorphic-strings/">Isomorphic Strings</a></h2>
+
 <p>Given two strings <code>s</code> and <code>t</code>, <em>determine if they are isomorphic</em>.</p>
 
 <p>Two strings <code>s</code> and <code>t</code> are isomorphic if the characters in <code>s</code> can be replaced to get <code>t</code>.</p>
@@ -50,3 +52,8 @@
 	<li><code>t.length == s.length</code></li>
 	<li><code>s</code> and <code>t</code> consist of any valid ascii character.</li>
 </ul>
+
+
+## Approaches
+
+- **two-hash-maps** (python3) - [solution.py](solution.py) - 3 ms, 19.2 MB - Both use the same two-map one-pass mapping with equal memory; 1904297043 is faster (3ms vs 7ms) and clearly structured, so it is preferred.
