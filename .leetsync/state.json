@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770049672,
+  "lastSyncTimestamp": 1770065959,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1229,6 +1229,31 @@
         }
       },
       "title": "Minimum Size Subarray Sum"
+    },
+    "minimum-window-substring": {
+      "folder": "solutions/0076-minimum-window-substring",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d4f414ab9f409c43a5d1465082abf4430d513b9a904207f38f7897adb2cb487c",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "solution",
+              "path": "solutions/0076-minimum-window-substring/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "119 ms",
+              "runtimeMs": 119,
+              "submissionId": "1905679011",
+              "timestamp": 1770049688
+            }
+          ],
+          "seenHashes": [
+            "d4f414ab9f409c43a5d1465082abf4430d513b9a904207f38f7897adb2cb487c"
+          ]
+        }
+      },
+      "title": "Minimum Window Substring"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
