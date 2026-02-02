@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/longest-consecutive-sequence/">Longest Consecutive Sequence</a></h2>
+
 <p>Given an unsorted array of integers <code>nums</code>, return <em>the length of the longest consecutive elements sequence.</em></p>
 
 <p>You must write an algorithm that runs in&nbsp;<code>O(n)</code>&nbsp;time.</p>
@@ -32,3 +34,8 @@
 	<li><code>0 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
 	<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **hash-set-sequence-starts** (python3) - [solution.py](solution.py) - 56 ms, 36.6 MB - Both use the same hash set scan from sequence starts with near-identical runtime and memory; 1905983544 is cleaner since it has no French comment and is the most recent.

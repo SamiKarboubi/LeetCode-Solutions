@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770065959,
+  "lastSyncTimestamp": 1770249238,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -986,6 +986,32 @@
         }
       },
       "title": "Longest Common Prefix"
+    },
+    "longest-consecutive-sequence": {
+      "folder": "solutions/0128-longest-consecutive-sequence",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "2abd3933f496b6fff41cc8867e8a82d3c383ac7a427a380f59e9d64fff6926d6",
+              "memoryLabel": "36.6 MB",
+              "memoryMb": 36.6,
+              "name": "hash-set-sequence-starts",
+              "path": "solutions/0128-longest-consecutive-sequence/solution.py",
+              "reason": "Both use the same hash set scan from sequence starts with near-identical runtime and memory; 1905983544 is cleaner since it has no French comment and is the most recent.",
+              "runtimeLabel": "56 ms",
+              "runtimeMs": 56,
+              "submissionId": "1905983544",
+              "timestamp": 1770066879
+            }
+          ],
+          "seenHashes": [
+            "25615334fc006e41c1fab560414f3759e240d4cfc8833a5a618aa8988c9cf9eb",
+            "2abd3933f496b6fff41cc8867e8a82d3c383ac7a427a380f59e9d64fff6926d6"
+          ]
+        }
+      },
+      "title": "Longest Consecutive Sequence"
     },
     "longest-substring-without-repeating-characters": {
       "folder": "solutions/0003-longest-substring-without-repeating-characters",
