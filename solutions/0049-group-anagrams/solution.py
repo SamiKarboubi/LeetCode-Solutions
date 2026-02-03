@@ -1,9 +1,20 @@
-class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        result = {}
+class Solution(object):
+    def groupAnagrams(self, strs):
+        """
+        :type strs: List[str]
+        :rtype: List[List[str]]
+        """
+        anagram={}
         for s in strs:
-            key = "".join(sorted(s))
-            if key not in result:
-                result[key] = []
-            result[key].append(s)
-        return  list(result.values())
+            sorted_s="".join(sorted(s))
+            if sorted_s not in anagram:
+                anagram[sorted_s]=[]
+            anagram[sorted_s].append(s)
+        return list(anagram.values())
+
+
+
+                
+
+
+                

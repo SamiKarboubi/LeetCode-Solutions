@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/group-anagrams/">Group Anagrams</a></h2>
+
 <p>Given an array of strings <code>strs</code>, group the <span data-keyword="anagram">anagrams</span> together. You can return the answer in <strong>any order</strong>.</p>
 
 <p>&nbsp;</p>
@@ -41,3 +43,9 @@
 	<li><code>0 &lt;= strs[i].length &lt;= 100</code></li>
 	<li><code>strs[i]</code> consists of lowercase English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 70 ms, 15.7 MB - Only submission.
+- **sorted-key-hash-map** (python3) - [solution.py](solution.py) - 13 ms, 22 MB - Both use the same sorted-string key hash map grouping; 1906618218 is faster and cleaner by computing the key once.

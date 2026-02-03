@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727637530,
+  "lastSyncTimestamp": 1727724202,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -89,6 +89,51 @@
         }
       },
       "title": "Find the Index of the First Occurrence in a String"
+    },
+    "group-anagrams": {
+      "folder": "solutions/0049-group-anagrams",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "b6542e0b144cf9f4535ca83c2f784d3aa1b642bd3f8a1d554763c7129744415d",
+              "memoryLabel": "15.7 MB",
+              "memoryMb": 15.7,
+              "name": "solution",
+              "path": "solutions/0049-group-anagrams/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "70 ms",
+              "runtimeMs": 70,
+              "submissionId": "1406419198",
+              "timestamp": 1727637531
+            }
+          ],
+          "seenHashes": [
+            "b6542e0b144cf9f4535ca83c2f784d3aa1b642bd3f8a1d554763c7129744415d"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e38161699f5c4b8f12a864dd6a92407fc866f670cb95d2e0d6a2237b3c93dab2",
+              "memoryLabel": "22 MB",
+              "memoryMb": 22,
+              "name": "sorted-key-hash-map",
+              "path": "solutions/0049-group-anagrams/solution.py",
+              "reason": "Both use the same sorted-string key hash map grouping; 1906618218 is faster and cleaner by computing the key once.",
+              "runtimeLabel": "13 ms",
+              "runtimeMs": 13,
+              "submissionId": "1906618218",
+              "timestamp": 1770117879
+            }
+          ],
+          "seenHashes": [
+            "4c32e82288cadc86f2c87ec45e3c7b8b7780f0755baab8577e7690b14590beb1",
+            "e38161699f5c4b8f12a864dd6a92407fc866f670cb95d2e0d6a2237b3c93dab2"
+          ]
+        }
+      },
+      "title": "Group Anagrams"
     },
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
