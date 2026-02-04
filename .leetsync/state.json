@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770249238,
+  "lastSyncTimestamp": 1770317664,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2009,6 +2009,31 @@
         }
       },
       "title": "Second Highest Salary"
+    },
+    "simplify-path": {
+      "folder": "solutions/0071-simplify-path",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9bdbc934c5d0b712c24fe7d46c164df1de24b41bc18e1243f2dbde524d7e7193",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0071-simplify-path/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1908511208",
+              "timestamp": 1770249239
+            }
+          ],
+          "seenHashes": [
+            "9bdbc934c5d0b712c24fe7d46c164df1de24b41bc18e1243f2dbde524d7e7193"
+          ]
+        }
+      },
+      "title": "Simplify Path"
     },
     "single-number": {
       "folder": "solutions/0136-single-number",

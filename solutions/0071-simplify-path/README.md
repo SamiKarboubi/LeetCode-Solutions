@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/simplify-path/">Simplify Path</a></h2>
+
 <p>You are given an <em>absolute</em> path for a Unix-style file system, which always begins with a slash <code>&#39;/&#39;</code>. Your task is to transform this absolute path into its <strong>simplified canonical path</strong>.</p>
 
 <p>The <em>rules</em> of a Unix-style file system are as follows:</p>
@@ -89,3 +91,8 @@
 	<li><code>path</code> consists of English letters, digits, period <code>&#39;.&#39;</code>, slash <code>&#39;/&#39;</code> or <code>&#39;_&#39;</code>.</li>
 	<li><code>path</code> is a valid absolute Unix path.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.5 MB - Only submission.
