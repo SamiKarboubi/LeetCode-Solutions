@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770317664,
+  "lastSyncTimestamp": 1770465383,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2103,6 +2103,32 @@
         }
       },
       "title": "Subtree of Another Tree"
+    },
+    "summary-ranges": {
+      "folder": "solutions/0228-summary-ranges",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "efddfbda6b758b97099d818f0218afb93e5ccdf0a0597f206449566c8bb544cc",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "linear-scan",
+              "path": "solutions/0228-summary-ranges/solution.py",
+              "reason": "Both use the same single-pass range-tracking scan with equal runtime, but 1909510723 is cleaner (no redundant duplicate-skip branch, f-strings), uses less memory, and is more recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1909510723",
+              "timestamp": 1770317711
+            }
+          ],
+          "seenHashes": [
+            "60adf83735d29690ce9880912576a36f8fc9ab7ce4a9baf9537ae423d8ad7696",
+            "efddfbda6b758b97099d818f0218afb93e5ccdf0a0597f206449566c8bb544cc"
+          ]
+        }
+      },
+      "title": "Summary Ranges"
     },
     "symmetric-tree": {
       "folder": "solutions/0101-symmetric-tree",

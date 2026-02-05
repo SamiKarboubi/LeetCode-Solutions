@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/summary-ranges/">Summary Ranges</a></h2>
+
 <p>You are given a <strong>sorted unique</strong> integer array <code>nums</code>.</p>
 
 <p>A <strong>range</strong> <code>[a,b]</code> is the set of all integers from <code>a</code> to <code>b</code> (inclusive).</p>
@@ -44,3 +46,8 @@
 	<li>All the values of <code>nums</code> are <strong>unique</strong>.</li>
 	<li><code>nums</code> is sorted in ascending order.</li>
 </ul>
+
+
+## Approaches
+
+- **linear-scan** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Both use the same single-pass range-tracking scan with equal runtime, but 1909510723 is cleaner (no redundant duplicate-skip branch, f-strings), uses less memory, and is more recent.
