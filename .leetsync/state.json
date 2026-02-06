@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727724202,
+  "lastSyncTimestamp": 1728147851,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -222,6 +222,52 @@
         }
       },
       "title": "Letter Combinations of a Phone Number"
+    },
+    "merge-intervals": {
+      "folder": "solutions/0056-merge-intervals",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "6ffe467216220183d81ce7c295a6453e5bd263cf92685818bcc72deb3d5c69e9",
+              "memoryLabel": "15.9 MB",
+              "memoryMb": 15.9,
+              "name": "sort-and-merge",
+              "path": "solutions/0056-merge-intervals/solution.py",
+              "reason": "Both use sort by start then a single linear merge; 1496728474 is far faster (8ms vs 103ms) and cleaner, with no unnecessary empty-input guard or docstring.",
+              "runtimeLabel": "8 ms",
+              "runtimeMs": 8,
+              "submissionId": "1496728474",
+              "timestamp": 1735940744
+            }
+          ],
+          "seenHashes": [
+            "26ba82b2a75daa508bbc918f48342566d7d2aca2d8109a8c2b88138269b28774",
+            "6ffe467216220183d81ce7c295a6453e5bd263cf92685818bcc72deb3d5c69e9"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9cc01823b335ebdb931c69d40c00a1220778654e3df974db2ab3c1e4a2008a56",
+              "memoryLabel": "23.2 MB",
+              "memoryMb": 23.2,
+              "name": "sort-and-sweep",
+              "path": "solutions/0056-merge-intervals/solution.py",
+              "reason": "Both sort by start and sweep with the same merging logic; 1910408147 is faster, uses less memory, and is cleaner with tuple unpacking and max.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1910408147",
+              "timestamp": 1770392680
+            }
+          ],
+          "seenHashes": [
+            "44a30fb728789253009dcd84d6769039434ca6339887213ee3ba3b0bba54d18a",
+            "9cc01823b335ebdb931c69d40c00a1220778654e3df974db2ab3c1e4a2008a56"
+          ]
+        }
+      },
+      "title": "Merge Intervals"
     },
     "merge-two-sorted-lists": {
       "folder": "solutions/0021-merge-two-sorted-lists",
