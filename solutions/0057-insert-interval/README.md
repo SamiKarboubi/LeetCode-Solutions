@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/insert-interval/">Insert Interval</a></h2>
+
 <p>You are given an array of non-overlapping intervals <code>intervals</code> where <code>intervals[i] = [start<sub>i</sub>, end<sub>i</sub>]</code> represent the start and the end of the <code>i<sup>th</sup></code> interval and <code>intervals</code> is sorted in ascending order by <code>start<sub>i</sub></code>. You are also given an interval <code>newInterval = [start, end]</code> that represents the start and end of another interval.</p>
 
 <p>Two intervals are considered overlapping if they share <strong>at least</strong> one point.</p>
@@ -35,3 +37,8 @@
 	<li><code>newInterval.length == 2</code></li>
 	<li><code>0 &lt;= start &lt;= end &lt;= 10<sup>5</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **linear-scan-merge** (python3) - [solution.py](solution.py) - 0 ms, 21.4 MB - Both use the same single-pass linear merge with identical runtime and memory; 1911233110 is cleaner with tuple unpacking and no stray blank lines.

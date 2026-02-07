@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770465383,
+  "lastSyncTimestamp": 1770570958,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -556,6 +556,32 @@
         }
       },
       "title": "Insert Delete GetRandom O(1)"
+    },
+    "insert-interval": {
+      "folder": "solutions/0057-insert-interval",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d95e6ac35e42aa564bc99d427bb85d2bbb29ea0c37dfb652b767ce1ed3b00252",
+              "memoryLabel": "21.4 MB",
+              "memoryMb": 21.4,
+              "name": "linear-scan-merge",
+              "path": "solutions/0057-insert-interval/solution.py",
+              "reason": "Both use the same single-pass linear merge with identical runtime and memory; 1911233110 is cleaner with tuple unpacking and no stray blank lines.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1911233110",
+              "timestamp": 1770465429
+            }
+          ],
+          "seenHashes": [
+            "ba127e22c93f8b8b79f43dcdece5e29f38690ebc33145ce5d378299f490080b6",
+            "d95e6ac35e42aa564bc99d427bb85d2bbb29ea0c37dfb652b767ce1ed3b00252"
+          ]
+        }
+      },
+      "title": "Insert Interval"
     },
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
