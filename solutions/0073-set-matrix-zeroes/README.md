@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/set-matrix-zeroes/">Set Matrix Zeroes</a></h2>
+
 <p>Given an <code>m x n</code> integer matrix <code>matrix</code>, if an element is <code>0</code>, set its entire row and column to <code>0</code>&#39;s.</p>
 
 <p>You must do it <a href="https://en.wikipedia.org/wiki/In-place_algorithm" target="_blank">in place</a>.</p>
@@ -35,3 +37,8 @@
 	<li>A simple improvement uses <code>O(m + n)</code> space, but still not the best solution.</li>
 	<li>Could you devise a constant space solution?</li>
 </ul>
+
+
+## Approaches
+
+- **first-row-col-markers** (python3) - [solution.py](solution.py) - 0 ms, 20.1 MB - Both use the same O(1) extra-space first-row/first-column marker technique, but 1912731593 runs in 0 ms versus 7 ms and has cleaner, more explicit code without the redundant tuple assignment.

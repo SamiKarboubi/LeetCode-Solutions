@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770573932,
+  "lastSyncTimestamp": 1770760611,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2061,6 +2061,32 @@
         }
       },
       "title": "Second Highest Salary"
+    },
+    "set-matrix-zeroes": {
+      "folder": "solutions/0073-set-matrix-zeroes",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "2ad48b454b176bd141ad606c4621d82962c2d57d2311f703aa8350fed8cf3ccf",
+              "memoryLabel": "20.1 MB",
+              "memoryMb": 20.1,
+              "name": "first-row-col-markers",
+              "path": "solutions/0073-set-matrix-zeroes/solution.py",
+              "reason": "Both use the same O(1) extra-space first-row/first-column marker technique, but 1912731593 runs in 0 ms versus 7 ms and has cleaner, more explicit code without the redundant tuple assignment.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1912731593",
+              "timestamp": 1770573958
+            }
+          ],
+          "seenHashes": [
+            "25130b9aa9ccc2dde48d97ff6acf1feb204bfbd60ca4ba127092fad9e5087c5b",
+            "2ad48b454b176bd141ad606c4621d82962c2d57d2311f703aa8350fed8cf3ccf"
+          ]
+        }
+      },
+      "title": "Set Matrix Zeroes"
     },
     "simplify-path": {
       "folder": "solutions/0071-simplify-path",
