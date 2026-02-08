@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770570958,
+  "lastSyncTimestamp": 1770573932,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1838,6 +1838,32 @@
         }
       },
       "title": "Rotate Array"
+    },
+    "rotate-image": {
+      "folder": "solutions/0048-rotate-image",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "dcf231aa596a7bac0be63a12d055b6da298bcf8e5a9799b86fbbb7429136492b",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "transpose-then-reverse",
+              "path": "solutions/0048-rotate-image/solution.py",
+              "reason": "Both use the same in-place transpose followed by row reversal with identical performance, but 1912676871 is cleaner (uses n once, only the needed loop bounds, and reverse() instead of slicing).",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1912676871",
+              "timestamp": 1770571009
+            }
+          ],
+          "seenHashes": [
+            "7d7894397525a7cd1f566609c309e9deba5132489a88cb2e2d1d3fe98b9dc67e",
+            "dcf231aa596a7bac0be63a12d055b6da298bcf8e5a9799b86fbbb7429136492b"
+          ]
+        }
+      },
+      "title": "Rotate Image"
     },
     "rotate-list": {
       "folder": "solutions/0061-rotate-list",
