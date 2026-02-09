@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/linked-list-cycle/">Linked List Cycle</a></h2>
+
 <p>Given <code>head</code>, the head of a linked list, determine if the linked list has a cycle in it.</p>
 
 <p>There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the&nbsp;<code>next</code>&nbsp;pointer. Internally, <code>pos</code>&nbsp;is used to denote the index of the node that&nbsp;tail&#39;s&nbsp;<code>next</code>&nbsp;pointer is connected to.&nbsp;<strong>Note that&nbsp;<code>pos</code>&nbsp;is not passed as a parameter</strong>.</p>
@@ -40,3 +42,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Can you solve it using <code>O(1)</code> (i.e. constant) memory?</p>
+
+
+## Approaches
+
+- **solution** (c) - [solution.c](solution.c) - 14 ms, 11.3 MB - Only submission.
+- **two-pointers** (python3) - [solution.py](solution.py) - 53 ms, 22.6 MB - Both use the same slow/fast floyd cycle detection; 1913383429 is clearer with concise names and a simpler loop condition.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733609915,
+  "lastSyncTimestamp": 1733612225,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -380,6 +380,51 @@
         }
       },
       "title": "Letter Combinations of a Phone Number"
+    },
+    "linked-list-cycle": {
+      "folder": "solutions/0141-linked-list-cycle",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "046149a413e8383a00f0cce51fdbf67ca643d16a7d73d0f7610dcc2ec7dc7de3",
+              "memoryLabel": "11.3 MB",
+              "memoryMb": 11.3,
+              "name": "solution",
+              "path": "solutions/0141-linked-list-cycle/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "14 ms",
+              "runtimeMs": 14,
+              "submissionId": "1472993581",
+              "timestamp": 1733609916
+            }
+          ],
+          "seenHashes": [
+            "046149a413e8383a00f0cce51fdbf67ca643d16a7d73d0f7610dcc2ec7dc7de3"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9ee66eb16fc4f91857c6c1f41a3c3e7a8db01c68811681420105c1120164ba6c",
+              "memoryLabel": "22.6 MB",
+              "memoryMb": 22.6,
+              "name": "two-pointers",
+              "path": "solutions/0141-linked-list-cycle/solution.py",
+              "reason": "Both use the same slow/fast floyd cycle detection; 1913383429 is clearer with concise names and a simpler loop condition.",
+              "runtimeLabel": "53 ms",
+              "runtimeMs": 53,
+              "submissionId": "1913383429",
+              "timestamp": 1770634461
+            }
+          ],
+          "seenHashes": [
+            "45068a287dfe4c2e5e6c17ae8a6caa46cdbcdac9740118c922c195da08944c84",
+            "9ee66eb16fc4f91857c6c1f41a3c3e7a8db01c68811681420105c1120164ba6c"
+          ]
+        }
+      },
+      "title": "Linked List Cycle"
     },
     "managers-with-at-least-5-direct-reports": {
       "folder": "solutions/0570-managers-with-at-least-5-direct-reports",
