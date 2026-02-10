@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/remove-nth-node-from-end-of-list/">Remove Nth Node From End of List</a></h2>
+
 <p>Given the <code>head</code> of a linked list, remove the <code>n<sup>th</sup></code> node from the end of the list and return its head.</p>
 
 <p>&nbsp;</p>
@@ -34,3 +36,8 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Could you do this in one pass?</p>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.4 MB - Only submission.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770760611,
+  "lastSyncTimestamp": 1770802844,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1642,6 +1642,31 @@
         }
       },
       "title": "Remove Linked List Elements"
+    },
+    "remove-nth-node-from-end-of-list": {
+      "folder": "solutions/0019-remove-nth-node-from-end-of-list",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "7ec5fa4b00522750aafe0d969bba7afe301ea2c268471757be76a6699968b40c",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0019-remove-nth-node-from-end-of-list/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1915167635",
+              "timestamp": 1770760652
+            }
+          ],
+          "seenHashes": [
+            "7ec5fa4b00522750aafe0d969bba7afe301ea2c268471757be76a6699968b40c"
+          ]
+        }
+      },
+      "title": "Remove Nth Node From End of List"
     },
     "reverse-linked-list": {
       "folder": "solutions/0206-reverse-linked-list",
