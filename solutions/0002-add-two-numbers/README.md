@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/add-two-numbers/">Add Two Numbers</a></h2>
+
 <p>You are given two <strong>non-empty</strong> linked lists representing two non-negative integers. The digits are stored in <strong>reverse order</strong>, and each of their nodes contains a single digit. Add the two numbers and return the sum&nbsp;as a linked list.</p>
 
 <p>You may assume the two numbers do not contain any leading zero, except the number 0 itself.</p>
@@ -33,3 +35,8 @@
 	<li><code>0 &lt;= Node.val &lt;= 9</code></li>
 	<li>It is guaranteed that the list represents a number that does not have leading zeros.</li>
 </ul>
+
+
+## Approaches
+
+- **linked-list-carry-sum** (python3) - [solution.py](solution.py) - 0 ms, 19.4 MB - All three use the same single-pass carry traversal; 1915645650 has equal runtime, the cleanest structure (carry folded into the loop condition and computed with floor division), and is the most recent.

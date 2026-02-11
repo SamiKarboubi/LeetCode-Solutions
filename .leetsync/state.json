@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770802844,
+  "lastSyncTimestamp": 1770992352,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -83,6 +83,33 @@
         }
       },
       "title": "Add Digits"
+    },
+    "add-two-numbers": {
+      "folder": "solutions/0002-add-two-numbers",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c5d76c85c1b5c29d2a8484b7d346a3d966971b2b3c060b8d5eaf79b3e6267773",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "linked-list-carry-sum",
+              "path": "solutions/0002-add-two-numbers/solution.py",
+              "reason": "All three use the same single-pass carry traversal; 1915645650 has equal runtime, the cleanest structure (carry folded into the loop condition and computed with floor division), and is the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1915645650",
+              "timestamp": 1770803216
+            }
+          ],
+          "seenHashes": [
+            "98fc24d123b944624dc10043825c6a3e01a306c9c7192cafc87b56e6f19f6492",
+            "860aa2a50b3c16bbfa5d8be642ff64de9a8216c9b1750b302f585535a88b52c3",
+            "c5d76c85c1b5c29d2a8484b7d346a3d966971b2b3c060b8d5eaf79b3e6267773"
+          ]
+        }
+      },
+      "title": "Add Two Numbers"
     },
     "balanced-binary-tree": {
       "folder": "solutions/0110-balanced-binary-tree",
