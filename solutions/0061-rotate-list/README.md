@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/rotate-list/">Rotate List</a></h2>
+
 <p>Given the <code>head</code> of a linked&nbsp;list, rotate the list to the right by <code>k</code> places.</p>
 
 <p>&nbsp;</p>
@@ -23,3 +25,10 @@
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 	<li><code>0 &lt;= k &lt;= 2 * 10<sup>9</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 18 ms, 11.6 MB - Only submission.
+- **brute-force-rotation** (python3) - [brute-force-rotation.py](brute-force-rotation.py) - 3 ms, 19.5 MB - Only version of the repeated single-step rotation approach, which is O(k·n) and the slower of the two.
+- **circular-list-cut** (python3) - [circular-list-cut.py](circular-list-cut.py) - 0 ms, 19.5 MB - Only version of the close-into-ring-then-cut approach, which runs in O(n) time and is the faster of the two.

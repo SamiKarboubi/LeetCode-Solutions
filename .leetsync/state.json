@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727299111,
+  "lastSyncTimestamp": 1727382229,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -266,6 +266,63 @@
         }
       },
       "title": "Roman to Integer"
+    },
+    "rotate-list": {
+      "folder": "solutions/0061-rotate-list",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "ba6bd99aa4aab01ae4a4ce1591d59bcbbfe19498f44bd58ba9144c419e02bb5e",
+              "memoryLabel": "11.6 MB",
+              "memoryMb": 11.6,
+              "name": "solution",
+              "path": "solutions/0061-rotate-list/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "18 ms",
+              "runtimeMs": 18,
+              "submissionId": "1402297675",
+              "timestamp": 1727299112
+            }
+          ],
+          "seenHashes": [
+            "ba6bd99aa4aab01ae4a4ce1591d59bcbbfe19498f44bd58ba9144c419e02bb5e"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "0ee879c75a22fdc9cf5584afcfe493a95d0a596e80d2804fca8b55e931ddaf73",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "brute-force-rotation",
+              "path": "solutions/0061-rotate-list/brute-force-rotation.py",
+              "reason": "Only version of the repeated single-step rotation approach, which is O(k·n) and the slower of the two.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1917145874",
+              "timestamp": 1770913220
+            },
+            {
+              "hash": "d9182495f9d0f58080ee86b6fc2603f6cad8946718987428dceda29fefe25986",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "circular-list-cut",
+              "path": "solutions/0061-rotate-list/circular-list-cut.py",
+              "reason": "Only version of the close-into-ring-then-cut approach, which runs in O(n) time and is the faster of the two.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1917157151",
+              "timestamp": 1770913802
+            }
+          ],
+          "seenHashes": [
+            "0ee879c75a22fdc9cf5584afcfe493a95d0a596e80d2804fca8b55e931ddaf73",
+            "d9182495f9d0f58080ee86b6fc2603f6cad8946718987428dceda29fefe25986"
+          ]
+        }
+      },
+      "title": "Rotate List"
     },
     "search-a-2d-matrix": {
       "folder": "solutions/0074-search-a-2d-matrix",
