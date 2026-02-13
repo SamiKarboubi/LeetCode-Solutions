@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1770992352,
+  "lastSyncTimestamp": 1771087139,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1618,6 +1618,32 @@
         }
       },
       "title": "Remove Duplicates from Sorted Array II"
+    },
+    "remove-duplicates-from-sorted-list-ii": {
+      "folder": "solutions/0082-remove-duplicates-from-sorted-list-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "2311348871e0d5ff5cf91760f1d2963589e43fa25f412e9acc7f8408b4fec9c3",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "linked-list-one-pass",
+              "path": "solutions/0082-remove-duplicates-from-sorted-list-ii/solution.py",
+              "reason": "Both use the same single-pass dummy-node traversal with identical runtime, and 1918067648 is simpler and more recent, with less memory-measurement noise to distinguish them.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1918067648",
+              "timestamp": 1770992662
+            }
+          ],
+          "seenHashes": [
+            "b99d10b042d0dae36bd0988069925403f3e55e9c9d5f3687fe2d774be38bd876",
+            "2311348871e0d5ff5cf91760f1d2963589e43fa25f412e9acc7f8408b4fec9c3"
+          ]
+        }
+      },
+      "title": "Remove Duplicates from Sorted List II"
     },
     "remove-element": {
       "folder": "solutions/0027-remove-element",

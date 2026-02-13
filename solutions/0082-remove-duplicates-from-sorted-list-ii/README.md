@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/">Remove Duplicates from Sorted List II</a></h2>
+
 <p>You are given the <code>head</code> of a <strong>sorted</strong> linked list.</p>
 
 <p>Delete all nodes that have <strong>duplicate</strong> numbers, leaving only <strong>distinct</strong> numbers from the original list.</p>
@@ -27,3 +29,8 @@
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 	<li>The list is guaranteed to be <strong>sorted</strong> in ascending order.</li>
 </ul>
+
+
+## Approaches
+
+- **linked-list-one-pass** (python3) - [solution.py](solution.py) - 0 ms, 19.4 MB - Both use the same single-pass dummy-node traversal with identical runtime, and 1918067648 is simpler and more recent, with less memory-measurement noise to distinguish them.
