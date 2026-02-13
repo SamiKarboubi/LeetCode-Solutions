@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733614653,
+  "lastSyncTimestamp": 1733652215,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -749,6 +749,63 @@
         }
       },
       "title": "Remove Linked List Elements"
+    },
+    "reverse-linked-list-ii": {
+      "folder": "solutions/0092-reverse-linked-list-ii",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "167f1acf421fa79c002e48559d1c66fc0dc81ad4cb6d879554915440ee9c89d0",
+              "memoryLabel": "8.9 MB",
+              "memoryMb": 8.9,
+              "name": "solution",
+              "path": "solutions/0092-reverse-linked-list-ii/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473023174",
+              "timestamp": 1733614654
+            }
+          ],
+          "seenHashes": [
+            "167f1acf421fa79c002e48559d1c66fc0dc81ad4cb6d879554915440ee9c89d0"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "b03b6fe5715566624b232cc7f664316160bf7ee0e8e282b9a94ac19fa500f614",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "in-place-splice",
+              "path": "solutions/0092-reverse-linked-list-ii/in-place-splice.py",
+              "reason": "Only submission using the move-nodes-to-front splicing technique in one pass.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1917923826",
+              "timestamp": 1770980667
+            },
+            {
+              "hash": "709f5af651f179b1cd3e9cf3da32d0e68b1d7c30ea7ff5c10f66804968f6b1f7",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "reverse-then-relink",
+              "path": "solutions/0092-reverse-linked-list-ii/reverse-then-relink.py",
+              "reason": "Only submission that reverses the sublist with three pointers and then relinks its ends.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1917941798",
+              "timestamp": 1770982282
+            }
+          ],
+          "seenHashes": [
+            "b03b6fe5715566624b232cc7f664316160bf7ee0e8e282b9a94ac19fa500f614",
+            "709f5af651f179b1cd3e9cf3da32d0e68b1d7c30ea7ff5c10f66804968f6b1f7"
+          ]
+        }
+      },
+      "title": "Reverse Linked List II"
     },
     "roman-to-integer": {
       "folder": "solutions/0013-roman-to-integer",
