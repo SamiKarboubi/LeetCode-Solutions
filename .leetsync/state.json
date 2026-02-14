@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771100811,
+  "lastSyncTimestamp": 1771149313,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1307,6 +1307,44 @@
         }
       },
       "title": "Merge Two Sorted Lists"
+    },
+    "min-stack": {
+      "folder": "solutions/0155-min-stack",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d1adab9ee8ef7888808f950cdd07aee3d9f31fd7cc376185d2e85e4d4de87a92",
+              "memoryLabel": "24 MB",
+              "memoryMb": 24,
+              "name": "min-tracking-pairs",
+              "path": "solutions/0155-min-stack/min-tracking-pairs.py",
+              "reason": "Stores value and running minimum together in one stack of dicts, O(1) per operation but with extra dict overhead.",
+              "runtimeLabel": "9 ms",
+              "runtimeMs": 9,
+              "submissionId": "1919394482",
+              "timestamp": 1771100824
+            },
+            {
+              "hash": "1b9346df8862d33181d894b360b4e038a3f14697c7af766c2598e61b593b9749",
+              "memoryLabel": "22.4 MB",
+              "memoryMb": 22.4,
+              "name": "parallel-min-stack",
+              "path": "solutions/0155-min-stack/parallel-min-stack.py",
+              "reason": "Keeps a separate min stack alongside the value stack, same O(1) complexity, faster and lighter with cleaner structure.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "1919397046",
+              "timestamp": 1771101164
+            }
+          ],
+          "seenHashes": [
+            "d1adab9ee8ef7888808f950cdd07aee3d9f31fd7cc376185d2e85e4d4de87a92",
+            "1b9346df8862d33181d894b360b4e038a3f14697c7af766c2598e61b593b9749"
+          ]
+        }
+      },
+      "title": "Min Stack"
     },
     "minimum-size-subarray-sum": {
       "folder": "solutions/0209-minimum-size-subarray-sum",

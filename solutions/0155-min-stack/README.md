@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/min-stack/">Min Stack</a></h2>
+
 <p>Design a stack that supports push, pop, top, and retrieving the minimum element in constant time.</p>
 
 <p>Implement the <code>MinStack</code> class:</p>
@@ -42,3 +44,9 @@ minStack.getMin(); // return -2
 	<li>Methods <code>pop</code>, <code>top</code> and <code>getMin</code> operations will always be called on <strong>non-empty</strong> stacks.</li>
 	<li>At most <code>3 * 10<sup>4</sup></code> calls will be made to <code>push</code>, <code>pop</code>, <code>top</code>, and <code>getMin</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **min-tracking-pairs** (python3) - [min-tracking-pairs.py](min-tracking-pairs.py) - 9 ms, 24 MB - Stores value and running minimum together in one stack of dicts, O(1) per operation but with extra dict overhead.
+- **parallel-min-stack** (python3) - [parallel-min-stack.py](parallel-min-stack.py) - 7 ms, 22.4 MB - Keeps a separate min stack alongside the value stack, same O(1) complexity, faster and lighter with cleaner structure.
