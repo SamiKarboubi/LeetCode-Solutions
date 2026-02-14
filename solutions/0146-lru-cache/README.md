@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/lru-cache/">LRU Cache</a></h2>
+
 <p>Design a data structure that follows the constraints of a <strong><a href="https://en.wikipedia.org/wiki/Cache_replacement_policies#LRU" target="_blank">Least Recently Used (LRU) cache</a></strong>.</p>
 
 <p>Implement the <code>LRUCache</code> class:</p>
@@ -42,3 +44,8 @@ lRUCache.get(4);    // return 4
 	<li><code>0 &lt;= value &lt;= 10<sup>5</sup></code></li>
 	<li>At most <code>2 * 10<sup>5</sup></code> calls will be made to <code>get</code> and <code>put</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **hash-map-linked-list** (python3) - [solution.py](solution.py) - 87 ms, 79 MB - Both use the same hash map plus doubly linked list with O(1) operations; 1919209660 runs about 11% faster (87ms vs 98ms), which outweighs the slightly cleaner structure of 1919211432.

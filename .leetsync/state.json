@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771087139,
+  "lastSyncTimestamp": 1771100811,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1111,6 +1111,32 @@
         }
       },
       "title": "Longest Substring Without Repeating Characters"
+    },
+    "lru-cache": {
+      "folder": "solutions/0146-lru-cache",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e94ff4971ba421a64da733a538e5967db67417e05c27a9b637318cf00fe72f0e",
+              "memoryLabel": "79 MB",
+              "memoryMb": 79,
+              "name": "hash-map-linked-list",
+              "path": "solutions/0146-lru-cache/solution.py",
+              "reason": "Both use the same hash map plus doubly linked list with O(1) operations; 1919209660 runs about 11% faster (87ms vs 98ms), which outweighs the slightly cleaner structure of 1919211432.",
+              "runtimeLabel": "87 ms",
+              "runtimeMs": 87,
+              "submissionId": "1919209660",
+              "timestamp": 1771087140
+            }
+          ],
+          "seenHashes": [
+            "e94ff4971ba421a64da733a538e5967db67417e05c27a9b637318cf00fe72f0e",
+            "6f4d756e15fcb6dc6564197e78cc63a5ce341406fe617fa807734944e513602a"
+          ]
+        }
+      },
+      "title": "LRU Cache"
     },
     "majority-element": {
       "folder": "solutions/0169-majority-element",
