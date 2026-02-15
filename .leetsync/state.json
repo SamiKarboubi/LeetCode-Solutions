@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771149313,
+  "lastSyncTimestamp": 1771238281,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1188,6 +1188,31 @@
         }
       },
       "title": "Managers with at Least 5 Direct Reports"
+    },
+    "maximum-depth-of-binary-tree": {
+      "folder": "solutions/0104-maximum-depth-of-binary-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "cd540aac76b4ced5af9d1003924a9136bbc9169d95db2ceb6336db88da8c85b1",
+              "memoryLabel": "20.5 MB",
+              "memoryMb": 20.5,
+              "name": "solution",
+              "path": "solutions/0104-maximum-depth-of-binary-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1919932747",
+              "timestamp": 1771149314
+            }
+          ],
+          "seenHashes": [
+            "cd540aac76b4ced5af9d1003924a9136bbc9169d95db2ceb6336db88da8c85b1"
+          ]
+        }
+      },
+      "title": "Maximum Depth of Binary Tree"
     },
     "merge-intervals": {
       "folder": "solutions/0056-merge-intervals",
