@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/invert-binary-tree/">Invert Binary Tree</a></h2>
+
 <p>Given the <code>root</code> of a binary tree, invert the tree, and return <em>its root</em>.</p>
 
 <p>&nbsp;</p>
@@ -29,3 +31,9 @@
 	<li>The number of nodes in the tree is in the range <code>[0, 100]</code>.</li>
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (c) - [solution.c](solution.c) - 0 ms, 8.9 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.4 MB - Only submission.

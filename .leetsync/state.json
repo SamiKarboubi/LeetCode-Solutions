@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733652215,
+  "lastSyncTimestamp": 1733653411,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -311,6 +311,50 @@
         }
       },
       "title": "Integer to Roman"
+    },
+    "invert-binary-tree": {
+      "folder": "solutions/0226-invert-binary-tree",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "3cd41c766fb1156761f815e6333fce0dc648d147f99854738982b9d58be9d0ff",
+              "memoryLabel": "8.9 MB",
+              "memoryMb": 8.9,
+              "name": "solution",
+              "path": "solutions/0226-invert-binary-tree/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473389231",
+              "timestamp": 1733652216
+            }
+          ],
+          "seenHashes": [
+            "3cd41c766fb1156761f815e6333fce0dc648d147f99854738982b9d58be9d0ff"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "271fb2bd24a57decb642ca75895b377f953f996711e7189e4745b35e37a59796",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0226-invert-binary-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1919973889",
+              "timestamp": 1771152648
+            }
+          ],
+          "seenHashes": [
+            "271fb2bd24a57decb642ca75895b377f953f996711e7189e4745b35e37a59796"
+          ]
+        }
+      },
+      "title": "Invert Binary Tree"
     },
     "investments-in-2016": {
       "folder": "solutions/0585-investments-in-2016",
