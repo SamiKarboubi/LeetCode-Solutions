@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733654506,
+  "lastSyncTimestamp": 1733655199,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1115,6 +1115,50 @@
         }
       },
       "title": "Single Number"
+    },
+    "symmetric-tree": {
+      "folder": "solutions/0101-symmetric-tree",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "43bb8d28f47b8817e0da4fd8836bb1ae9a6ea4244dd4d0fc5741e96c519e1e96",
+              "memoryLabel": "10.1 MB",
+              "memoryMb": 10.1,
+              "name": "solution",
+              "path": "solutions/0101-symmetric-tree/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473409750",
+              "timestamp": 1733654507
+            }
+          ],
+          "seenHashes": [
+            "43bb8d28f47b8817e0da4fd8836bb1ae9a6ea4244dd4d0fc5741e96c519e1e96"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3b65876188756d9934dd1a81abc39af9a4a52d757e7dc427016280bd8471788a",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0101-symmetric-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1919990169",
+              "timestamp": 1771153959
+            }
+          ],
+          "seenHashes": [
+            "3b65876188756d9934dd1a81abc39af9a4a52d757e7dc427016280bd8471788a"
+          ]
+        }
+      },
+      "title": "Symmetric Tree"
     },
     "two-sum": {
       "folder": "solutions/0001-two-sum",
