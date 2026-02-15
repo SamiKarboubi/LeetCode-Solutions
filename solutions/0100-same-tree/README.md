@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/same-tree/">Same Tree</a></h2>
+
 <p>Given the roots of two binary trees <code>p</code> and <code>q</code>, write a function to check if they are the same or not.</p>
 
 <p>Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.</p>
@@ -31,3 +33,9 @@
 	<li>The number of nodes in both trees is in the range <code>[0, 100]</code>.</li>
 	<li><code>-10<sup>4</sup> &lt;= Node.val &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **recursive-dfs** (c) - [solution.c](solution.c) - 0 ms, 8.3 MB - Both are the same recursive comparison with identical runtime and memory; 1473416631 is simpler with a combined null check and is the most recent.
+- **recursive-dfs** (python3) - [solution.py](solution.py) - 0 ms, 19.2 MB - Both are the same recursive comparison; 1919969177 is simpler with a single null check and no redundant branches.

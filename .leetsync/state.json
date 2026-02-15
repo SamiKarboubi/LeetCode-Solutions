@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733655199,
+  "lastSyncTimestamp": 1733679712,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -977,6 +977,52 @@
         }
       },
       "title": "Rotate List"
+    },
+    "same-tree": {
+      "folder": "solutions/0100-same-tree",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "6e107811083a8263a5464508b089d66061f6d0461d93c52d3081adc4abf3104e",
+              "memoryLabel": "8.3 MB",
+              "memoryMb": 8.3,
+              "name": "recursive-dfs",
+              "path": "solutions/0100-same-tree/solution.c",
+              "reason": "Both are the same recursive comparison with identical runtime and memory; 1473416631 is simpler with a combined null check and is the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473416631",
+              "timestamp": 1733655247
+            }
+          ],
+          "seenHashes": [
+            "e4fc85a834e84963f75241a359823838987e1aebe461efa6e0300c97b12080fb",
+            "6e107811083a8263a5464508b089d66061f6d0461d93c52d3081adc4abf3104e"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e0eeb2ed1fed6b6e3008848a2162d16d8185d1dff146d8ef46550b3348e6edb4",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "recursive-dfs",
+              "path": "solutions/0100-same-tree/solution.py",
+              "reason": "Both are the same recursive comparison; 1919969177 is simpler with a single null check and no redundant branches.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1919969177",
+              "timestamp": 1771152271
+            }
+          ],
+          "seenHashes": [
+            "51b58d604dba58ed82f59dae71c017c6b39d863b6b2dbdd3c96f2101c549dccb",
+            "e0eeb2ed1fed6b6e3008848a2162d16d8185d1dff146d8ef46550b3348e6edb4"
+          ]
+        }
+      },
+      "title": "Same Tree"
     },
     "score-of-a-string": {
       "folder": "solutions/3379-score-of-a-string",
