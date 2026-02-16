@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1733679712,
+  "lastSyncTimestamp": 1733681580,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -133,6 +133,50 @@
         }
       },
       "title": "Consecutive Numbers"
+    },
+    "count-complete-tree-nodes": {
+      "folder": "solutions/0222-count-complete-tree-nodes",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "d588c6baf90dfde4ec6fbb7aa1a04988f659c778b0310924993d397c9a6c6f11",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "solution",
+              "path": "solutions/0222-count-complete-tree-nodes/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1473676485",
+              "timestamp": 1733679713
+            }
+          ],
+          "seenHashes": [
+            "d588c6baf90dfde4ec6fbb7aa1a04988f659c778b0310924993d397c9a6c6f11"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "4d8b5d054119fa0f9e88cfc5b59022d6598dfbe98c3f7044b07e850036693033",
+              "memoryLabel": "23.8 MB",
+              "memoryMb": 23.8,
+              "name": "solution",
+              "path": "solutions/0222-count-complete-tree-nodes/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1920926330",
+              "timestamp": 1771237571
+            }
+          ],
+          "seenHashes": [
+            "4d8b5d054119fa0f9e88cfc5b59022d6598dfbe98c3f7044b07e850036693033"
+          ]
+        }
+      },
+      "title": "Count Complete Tree Nodes"
     },
     "employees-earning-more-than-their-managers": {
       "folder": "solutions/0181-employees-earning-more-than-their-managers",
