@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771238281,
+  "lastSyncTimestamp": 1771259497,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1491,6 +1491,31 @@
         }
       },
       "title": "Partition List"
+    },
+    "path-sum": {
+      "folder": "solutions/0112-path-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "fcc931d7b8747a6ad434b467ce51f57c078014d43ed06d24ea7d14ab7e0ad244",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "solution",
+              "path": "solutions/0112-path-sum/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1920936110",
+              "timestamp": 1771238282
+            }
+          ],
+          "seenHashes": [
+            "fcc931d7b8747a6ad434b467ce51f57c078014d43ed06d24ea7d14ab7e0ad244"
+          ]
+        }
+      },
+      "title": "Path Sum"
     },
     "permutations": {
       "folder": "solutions/0046-permutations",
