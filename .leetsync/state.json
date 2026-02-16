@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771259497,
+  "lastSyncTimestamp": 1771342309,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -278,6 +278,31 @@
         }
       },
       "title": "Consecutive Numbers"
+    },
+    "construct-binary-tree-from-preorder-and-inorder-traversal": {
+      "folder": "solutions/0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d80be76939b180c40b08cc70d02e19b8a3ac827d3ec4c7a4ef9053005ef83fe7",
+              "memoryLabel": "21 MB",
+              "memoryMb": 21,
+              "name": "solution",
+              "path": "solutions/0105-construct-binary-tree-from-preorder-and-inorder-traversal/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1921248902",
+              "timestamp": 1771259498
+            }
+          ],
+          "seenHashes": [
+            "d80be76939b180c40b08cc70d02e19b8a3ac827d3ec4c7a4ef9053005ef83fe7"
+          ]
+        }
+      },
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal"
     },
     "container-with-most-water": {
       "folder": "solutions/0011-container-with-most-water",
