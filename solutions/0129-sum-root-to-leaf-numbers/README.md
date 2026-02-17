@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/sum-root-to-leaf-numbers/">Sum Root to Leaf Numbers</a></h2>
+
 <p>You are given the <code>root</code> of a binary tree containing digits from <code>0</code> to <code>9</code> only.</p>
 
 <p>Each root-to-leaf path in the tree represents a number.</p>
@@ -42,3 +44,8 @@ Therefore, sum = 495 + 491 + 40 = <code>1026</code>.
 	<li><code>0 &lt;= Node.val &lt;= 9</code></li>
 	<li>The depth of the tree will not exceed <code>10</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **dfs-recursion** (python3) - [solution.py](solution.py) - 0 ms, 19.5 MB - Both use the same recursive DFS carrying the path number, but 1922288930 is cleaner: it handles a null root in the base case and avoids the special-cased single-child branches.
