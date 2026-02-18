@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771455004,
+  "lastSyncTimestamp": 1771502801,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -487,6 +487,31 @@
         }
       },
       "title": "Find the Index of the First Occurrence in a String"
+    },
+    "flatten-binary-tree-to-linked-list": {
+      "folder": "solutions/0114-flatten-binary-tree-to-linked-list",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f7df983541229f91d5662a91d1512606249b7085a41af44f791eade1589b81ba",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0114-flatten-binary-tree-to-linked-list/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1923773749",
+              "timestamp": 1771455005
+            }
+          ],
+          "seenHashes": [
+            "f7df983541229f91d5662a91d1512606249b7085a41af44f791eade1589b81ba"
+          ]
+        }
+      },
+      "title": "Flatten Binary Tree to Linked List"
     },
     "gas-station": {
       "folder": "solutions/0134-gas-station",

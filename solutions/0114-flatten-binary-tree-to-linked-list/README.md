@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/flatten-binary-tree-to-linked-list/">Flatten Binary Tree to Linked List</a></h2>
+
 <p>Given the <code>root</code> of a binary tree, flatten the tree into a &quot;linked list&quot;:</p>
 
 <ul>
@@ -37,3 +39,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Can you flatten the tree in-place (with <code>O(1)</code> extra space)?
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.5 MB - Only submission.
