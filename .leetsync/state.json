@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771502801,
+  "lastSyncTimestamp": 1771760519,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1161,6 +1161,32 @@
         }
       },
       "title": "Longest Substring Without Repeating Characters"
+    },
+    "lowest-common-ancestor-of-a-binary-tree": {
+      "folder": "solutions/0236-lowest-common-ancestor-of-a-binary-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3ce094ec53b4ab993becb264cff4fe8b26e2a6453da0ed60c04ea296ba163510",
+              "memoryLabel": "24.7 MB",
+              "memoryMb": 24.7,
+              "name": "recursive-dfs",
+              "path": "solutions/0236-lowest-common-ancestor-of-a-binary-tree/solution.py",
+              "reason": "Same recursive DFS approach with similar runtime; 1924333526 is more concise with the base cases merged and no redundant branches.",
+              "runtimeLabel": "61 ms",
+              "runtimeMs": 61,
+              "submissionId": "1924333526",
+              "timestamp": 1771502870
+            }
+          ],
+          "seenHashes": [
+            "71e98ddecdf56f545ff9aec56afa7a7821d083a73868eb3a14bcec86e9cd30dd",
+            "3ce094ec53b4ab993becb264cff4fe8b26e2a6453da0ed60c04ea296ba163510"
+          ]
+        }
+      },
+      "title": "Lowest Common Ancestor of a Binary Tree"
     },
     "lru-cache": {
       "folder": "solutions/0146-lru-cache",

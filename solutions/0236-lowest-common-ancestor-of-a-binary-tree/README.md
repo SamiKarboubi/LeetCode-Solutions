@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/">Lowest Common Ancestor of a Binary Tree</a></h2>
+
 <p>Given a binary tree, find the lowest common ancestor (LCA) of two given nodes in the tree.</p>
 
 <p>According to the <a href="https://en.wikipedia.org/wiki/Lowest_common_ancestor" target="_blank">definition of LCA on Wikipedia</a>: &ldquo;The lowest common ancestor is defined between two nodes <code>p</code> and <code>q</code> as the lowest node in <code>T</code> that has both <code>p</code> and <code>q</code> as descendants (where we allow <b>a node to be a descendant of itself</b>).&rdquo;</p>
@@ -36,3 +38,8 @@
 	<li><code>p != q</code></li>
 	<li><code>p</code> and <code>q</code> will exist in the tree.</li>
 </ul>
+
+
+## Approaches
+
+- **recursive-dfs** (python3) - [solution.py](solution.py) - 61 ms, 24.7 MB - Same recursive DFS approach with similar runtime; 1924333526 is more concise with the base cases merged and no redundant branches.
