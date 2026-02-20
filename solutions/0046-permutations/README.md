@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/permutations/">Permutations</a></h2>
+
 <p>Given an array <code>nums</code> of distinct integers, return all the possible <span data-keyword="permutation-array">permutations</span>. You can return the answer in <strong>any order</strong>.</p>
 
 <p>&nbsp;</p>
@@ -19,3 +21,9 @@
 	<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>
 	<li>All the integers of <code>nums</code> are <strong>unique</strong>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 23 ms, 11.8 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.6 MB - Only submission.

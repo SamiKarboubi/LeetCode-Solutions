@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727542906,
+  "lastSyncTimestamp": 1727544737,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -266,6 +266,50 @@
         }
       },
       "title": "Palindrome Number"
+    },
+    "permutations": {
+      "folder": "solutions/0046-permutations",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "2804bad3646fa329f4f71234e59f542876f92ec4ec0719fffa2ceafa766d9fb6",
+              "memoryLabel": "11.8 MB",
+              "memoryMb": 11.8,
+              "name": "solution",
+              "path": "solutions/0046-permutations/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "23 ms",
+              "runtimeMs": 23,
+              "submissionId": "1405192022",
+              "timestamp": 1727542928
+            }
+          ],
+          "seenHashes": [
+            "2804bad3646fa329f4f71234e59f542876f92ec4ec0719fffa2ceafa766d9fb6"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f4ad6251c0b171a947a5f54d39345baf56542690cc4803804199fab178a4942e",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "solution",
+              "path": "solutions/0046-permutations/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1925795202",
+              "timestamp": 1771626504
+            }
+          ],
+          "seenHashes": [
+            "f4ad6251c0b171a947a5f54d39345baf56542690cc4803804199fab178a4942e"
+          ]
+        }
+      },
+      "title": "Permutations"
     },
     "remove-linked-list-elements": {
       "folder": "solutions/0203-remove-linked-list-elements",
