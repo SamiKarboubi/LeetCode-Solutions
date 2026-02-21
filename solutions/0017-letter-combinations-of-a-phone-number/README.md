@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/letter-combinations-of-a-phone-number/">Letter Combinations of a Phone Number</a></h2>
+
 <p>Given a string containing digits from <code>2-9</code> inclusive, return all possible letter combinations that the number could represent. Return the answer in <strong>any order</strong>.</p>
 
 <p>A mapping of digits to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.</p>
@@ -24,3 +26,9 @@
 	<li><code>1 &lt;= digits.length &lt;= 4</code></li>
 	<li><code>digits[i]</code> is a digit in the range <code>[&#39;2&#39;, &#39;9&#39;]</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 11 ms, 11.8 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.6 MB - Only submission.

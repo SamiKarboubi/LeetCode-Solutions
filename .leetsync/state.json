@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1726616706,
+  "lastSyncTimestamp": 1727097789,
   "problems": {
     "integer-to-roman": {
       "folder": "solutions/0012-integer-to-roman",
@@ -44,6 +44,50 @@
         }
       },
       "title": "Integer to Roman"
+    },
+    "letter-combinations-of-a-phone-number": {
+      "folder": "solutions/0017-letter-combinations-of-a-phone-number",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "63319ae5e7a0bb2b448d903ced3d40001025c18f589022fb474b944f7d919d15",
+              "memoryLabel": "11.8 MB",
+              "memoryMb": 11.8,
+              "name": "solution",
+              "path": "solutions/0017-letter-combinations-of-a-phone-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "11 ms",
+              "runtimeMs": 11,
+              "submissionId": "1393774956",
+              "timestamp": 1726616707
+            }
+          ],
+          "seenHashes": [
+            "63319ae5e7a0bb2b448d903ced3d40001025c18f589022fb474b944f7d919d15"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8efcb78f1c008e4e2a12fe398c7129e8cda39145666c525b625de9a0a3bd5978",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "solution",
+              "path": "solutions/0017-letter-combinations-of-a-phone-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1926428595",
+              "timestamp": 1771685688
+            }
+          ],
+          "seenHashes": [
+            "8efcb78f1c008e4e2a12fe398c7129e8cda39145666c525b625de9a0a3bd5978"
+          ]
+        }
+      },
+      "title": "Letter Combinations of a Phone Number"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
