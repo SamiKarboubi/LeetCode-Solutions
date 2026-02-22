@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771760519,
+  "lastSyncTimestamp": 1771768613,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -110,6 +110,32 @@
         }
       },
       "title": "Add Two Numbers"
+    },
+    "average-of-levels-in-binary-tree": {
+      "folder": "solutions/0637-average-of-levels-in-binary-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e8dfc0970ff6d39c3f9c8e1486eabe4308834991e7ac4c9defef86758f2fce36",
+              "memoryLabel": "33.7 MB",
+              "memoryMb": 33.7,
+              "name": "bfs-level-order",
+              "path": "solutions/0637-average-of-levels-in-binary-tree/solution.py",
+              "reason": "Both use the same level-order BFS, but 1927382862 is faster, avoids numpy and per-node level tracking, and is simpler to read.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1927382862",
+              "timestamp": 1771760784
+            }
+          ],
+          "seenHashes": [
+            "9a1624f0636846c9f3f1bbea992498ca7d4c21a3a5d4925e800c839966b05e6a",
+            "e8dfc0970ff6d39c3f9c8e1486eabe4308834991e7ac4c9defef86758f2fce36"
+          ]
+        }
+      },
+      "title": "Average of Levels in Binary Tree"
     },
     "balanced-binary-tree": {
       "folder": "solutions/0110-balanced-binary-tree",

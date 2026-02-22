@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/average-of-levels-in-binary-tree/">Average of Levels in Binary Tree</a></h2>
+
 Given the <code>root</code> of a binary tree, return <em>the average value of the nodes on each level in the form of an array</em>. Answers within <code>10<sup>-5</sup></code> of the actual answer will be accepted.
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
@@ -23,3 +25,8 @@ Hence return [3, 14.5, 11].
 	<li>The number of nodes in the tree is in the range <code>[1, 10<sup>4</sup>]</code>.</li>
 	<li><code>-2<sup>31</sup> &lt;= Node.val &lt;= 2<sup>31</sup> - 1</code></li>
 </ul>
+
+
+## Approaches
+
+- **bfs-level-order** (python3) - [solution.py](solution.py) - 0 ms, 33.7 MB - Both use the same level-order BFS, but 1927382862 is faster, avoids numpy and per-node level tracking, and is simpler to read.
