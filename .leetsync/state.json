@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771768613,
+  "lastSyncTimestamp": 1771769777,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -228,6 +228,31 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock II"
+    },
+    "binary-tree-right-side-view": {
+      "folder": "solutions/0199-binary-tree-right-side-view",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e0bb0f2c8c79cbbb7a6647edd7be43eaa4c6e30076f932a29eceb5fb195f2a24",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0199-binary-tree-right-side-view/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1927484624",
+              "timestamp": 1771768614
+            }
+          ],
+          "seenHashes": [
+            "e0bb0f2c8c79cbbb7a6647edd7be43eaa4c6e30076f932a29eceb5fb195f2a24"
+          ]
+        }
+      },
+      "title": "Binary Tree Right Side View"
     },
     "binary-tree-tilt": {
       "folder": "solutions/0563-binary-tree-tilt",
