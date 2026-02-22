@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771769777,
+  "lastSyncTimestamp": 1771863826,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -278,6 +278,31 @@
         }
       },
       "title": "Binary Tree Tilt"
+    },
+    "binary-tree-zigzag-level-order-traversal": {
+      "folder": "solutions/0103-binary-tree-zigzag-level-order-traversal",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f895cc2c9bf8a4056879b1905b0f3f442c96370ceda673720b2ab7b0644e4767",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0103-binary-tree-zigzag-level-order-traversal/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1927500745",
+              "timestamp": 1771769778
+            }
+          ],
+          "seenHashes": [
+            "f895cc2c9bf8a4056879b1905b0f3f442c96370ceda673720b2ab7b0644e4767"
+          ]
+        }
+      },
+      "title": "Binary Tree Zigzag Level Order Traversal"
     },
     "candy": {
       "folder": "solutions/0135-candy",
