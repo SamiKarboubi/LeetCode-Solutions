@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-absolute-difference-in-bst/">Minimum Absolute Difference in BST</a></h2>
+
 <p>Given the <code>root</code> of a Binary Search Tree (BST), return <em>the minimum absolute difference between the values of any two different nodes in the tree</em>.</p>
 
 <p>&nbsp;</p>
@@ -25,3 +27,8 @@
 
 <p>&nbsp;</p>
 <p><strong>Note:</strong> This question is the same as 783: <a href="https://leetcode.com/problems/minimum-distance-between-bst-nodes/" target="_blank">https://leetcode.com/problems/minimum-distance-between-bst-nodes/</a></p>
+
+
+## Approaches
+
+- **inorder-dfs** (python3) - [solution.py](solution.py) - 2 ms, 21.1 MB - Both are recursive in-order traversals tracking the previous value; 1928732732 is faster (2 ms vs 3 ms), uses clearer state via self.prev and self.min, and is more recent.

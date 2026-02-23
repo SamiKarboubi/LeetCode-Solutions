@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771863826,
+  "lastSyncTimestamp": 1771934393,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1522,6 +1522,32 @@
         }
       },
       "title": "Min Stack"
+    },
+    "minimum-absolute-difference-in-bst": {
+      "folder": "solutions/0530-minimum-absolute-difference-in-bst",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "41792e0d22ea2cc3d80746c98cd0fbfa7892c1fb7a0b77d16fc15a5057c14135",
+              "memoryLabel": "21.1 MB",
+              "memoryMb": 21.1,
+              "name": "inorder-dfs",
+              "path": "solutions/0530-minimum-absolute-difference-in-bst/solution.py",
+              "reason": "Both are recursive in-order traversals tracking the previous value; 1928732732 is faster (2 ms vs 3 ms), uses clearer state via self.prev and self.min, and is more recent.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "1928732732",
+              "timestamp": 1771864588
+            }
+          ],
+          "seenHashes": [
+            "e8ec07d200946f841c5f15d6a5503c4eaa9c5d315f9142a693b0dc539932e175",
+            "41792e0d22ea2cc3d80746c98cd0fbfa7892c1fb7a0b77d16fc15a5057c14135"
+          ]
+        }
+      },
+      "title": "Minimum Absolute Difference in BST"
     },
     "minimum-size-subarray-sum": {
       "folder": "solutions/0209-minimum-size-subarray-sum",
