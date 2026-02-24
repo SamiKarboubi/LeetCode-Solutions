@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/validate-binary-search-tree/">Validate Binary Search Tree</a></h2>
+
 <p>Given the <code>root</code> of a binary tree, <em>determine if it is a valid binary search tree (BST)</em>.</p>
 
 <p>A <strong>valid BST</strong> is defined as follows:</p>
@@ -31,3 +33,8 @@
 	<li>The number of nodes in the tree is in the range <code>[1, 10<sup>4</sup>]</code>.</li>
 	<li><code>-2<sup>31</sup> &lt;= Node.val &lt;= 2<sup>31</sup> - 1</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 20.9 MB - Only submission.

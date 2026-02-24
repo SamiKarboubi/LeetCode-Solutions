@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771941422,
+  "lastSyncTimestamp": 1772023098,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3001,6 +3001,31 @@
         }
       },
       "title": "Valid Parentheses"
+    },
+    "validate-binary-search-tree": {
+      "folder": "solutions/0098-validate-binary-search-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "68f49fbb016599c4e0ff6cdfb4b806870be7d56156a3a7b0ba8cf1c288e3c19f",
+              "memoryLabel": "20.9 MB",
+              "memoryMb": 20.9,
+              "name": "solution",
+              "path": "solutions/0098-validate-binary-search-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1929699571",
+              "timestamp": 1771941437
+            }
+          ],
+          "seenHashes": [
+            "68f49fbb016599c4e0ff6cdfb4b806870be7d56156a3a7b0ba8cf1c288e3c19f"
+          ]
+        }
+      },
+      "title": "Validate Binary Search Tree"
     },
     "zigzag-conversion": {
       "folder": "solutions/0006-zigzag-conversion",
