@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/kth-smallest-element-in-a-bst/">Kth Smallest Element in a BST</a></h2>
+
 <p>Given the <code>root</code> of a binary search tree, and an integer <code>k</code>, return <em>the</em> <code>k<sup>th</sup></code> <em>smallest value (<strong>1-indexed</strong>) of all the values of the nodes in the tree</em>.</p>
 
 <p>&nbsp;</p>
@@ -26,3 +28,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If the BST is modified often (i.e., we can do insert and delete operations) and you need to find the kth smallest frequently, how would you optimize?</p>
+
+
+## Approaches
+
+- **inorder-list** (python3) - [inorder-list.py](inorder-list.py) - 0 ms, 22.6 MB - Only submission that collects all inorder values into a list, which uses O(n) extra space.
+- **inorder-counter** (python3) - [inorder-counter.py](inorder-counter.py) - 0 ms, 22.2 MB - Only submission that counts during inorder traversal without storing a list, so its extra space is O(h); it is a different approach from the list-based one.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1771934393,
+  "lastSyncTimestamp": 1771941422,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -949,6 +949,44 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "kth-smallest-element-in-a-bst": {
+      "folder": "solutions/0230-kth-smallest-element-in-a-bst",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3d5f4fd9e7972a901439f45411d966773319be8c061db694633e67791aacf7e6",
+              "memoryLabel": "22.6 MB",
+              "memoryMb": 22.6,
+              "name": "inorder-list",
+              "path": "solutions/0230-kth-smallest-element-in-a-bst/inorder-list.py",
+              "reason": "Only submission that collects all inorder values into a list, which uses O(n) extra space.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1929599346",
+              "timestamp": 1771934394
+            },
+            {
+              "hash": "8e42b48ed829d10f20069c1d6b0bedebd0d4fdb6d998c8ef147aebb62cbb775b",
+              "memoryLabel": "22.2 MB",
+              "memoryMb": 22.2,
+              "name": "inorder-counter",
+              "path": "solutions/0230-kth-smallest-element-in-a-bst/inorder-counter.py",
+              "reason": "Only submission that counts during inorder traversal without storing a list, so its extra space is O(h); it is a different approach from the list-based one.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1929629087",
+              "timestamp": 1771936812
+            }
+          ],
+          "seenHashes": [
+            "3d5f4fd9e7972a901439f45411d966773319be8c061db694633e67791aacf7e6",
+            "8e42b48ed829d10f20069c1d6b0bedebd0d4fdb6d998c8ef147aebb62cbb775b"
+          ]
+        }
+      },
+      "title": "Kth Smallest Element in a BST"
     },
     "length-of-last-word": {
       "folder": "solutions/0058-length-of-last-word",
