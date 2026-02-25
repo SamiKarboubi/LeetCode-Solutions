@@ -1,7 +1,6 @@
 class Solution:
     def solve(self, board: List[List[str]]) -> None:
-        if not board or not board[0]:
-            return
+    
         rows, cols = len(board), len(board[0])
         marked = set()
 
@@ -18,7 +17,7 @@ class Solution:
 
         for r in range(rows):
             for c in range(cols):
-                if (r == 0 or c == 0 or r == rows - 1 or c == cols - 1) and board[r][c] == "O":
+                if r == 0 or c == 0 or r == rows - 1 or c == cols - 1:
                     dfs(r,c)
 
         for r in range(rows):

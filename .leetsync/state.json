@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772030263,
+  "lastSyncTimestamp": 1772122929,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2666,6 +2666,32 @@
         }
       },
       "title": "Summary Ranges"
+    },
+    "surrounded-regions": {
+      "folder": "solutions/0130-surrounded-regions",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ae6f7dc2107db3d1b43cd07aa7e8c2e36c90d1f567ef029dfaacecbb9d30a5e3",
+              "memoryLabel": "23 MB",
+              "memoryMb": 23,
+              "name": "dfs-border-marking",
+              "path": "solutions/0130-surrounded-regions/solution.py",
+              "reason": "Both use the same DFS from border cells with a marked set; 1930865801 is faster by runtime and 1930867644 is only marginally simpler, so the earlier-listed faster version is chosen.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1930865801",
+              "timestamp": 1772030264
+            }
+          ],
+          "seenHashes": [
+            "ae6f7dc2107db3d1b43cd07aa7e8c2e36c90d1f567ef029dfaacecbb9d30a5e3",
+            "207591141d259d8f89aff5eb09ceb8ce8bb5c1840a633d5ef2fa2e8be213741f"
+          ]
+        }
+      },
+      "title": "Surrounded Regions"
     },
     "symmetric-tree": {
       "folder": "solutions/0101-symmetric-tree",

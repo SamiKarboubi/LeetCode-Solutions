@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/surrounded-regions/">Surrounded Regions</a></h2>
+
 <p>You are given an <code>m x n</code> matrix <code>board</code> containing <strong>letters</strong> <code>&#39;X&#39;</code> and <code>&#39;O&#39;</code>, <strong>capture regions</strong> that are <strong>surrounded</strong>:</p>
 
 <ul>
@@ -38,3 +40,8 @@
 	<li><code>1 &lt;= m, n &lt;= 200</code></li>
 	<li><code>board[i][j]</code> is <code>&#39;X&#39;</code> or <code>&#39;O&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **dfs-border-marking** (python3) - [solution.py](solution.py) - 3 ms, 23 MB - Both use the same DFS from border cells with a marked set; 1930865801 is faster by runtime and 1930867644 is only marginally simpler, so the earlier-listed faster version is chosen.
