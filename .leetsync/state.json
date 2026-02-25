@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772023098,
+  "lastSyncTimestamp": 1772030263,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1638,6 +1638,31 @@
         }
       },
       "title": "Minimum Window Substring"
+    },
+    "number-of-islands": {
+      "folder": "solutions/0200-number-of-islands",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "7bfc160c0c36b1aef657f72e0ce0b524be93afa5bb3650355bcc5d598b9c24cc",
+              "memoryLabel": "31.2 MB",
+              "memoryMb": 31.2,
+              "name": "solution",
+              "path": "solutions/0200-number-of-islands/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "259 ms",
+              "runtimeMs": 259,
+              "submissionId": "1930764310",
+              "timestamp": 1772023255
+            }
+          ],
+          "seenHashes": [
+            "7bfc160c0c36b1aef657f72e0ce0b524be93afa5bb3650355bcc5d598b9c24cc"
+          ]
+        }
+      },
+      "title": "Number of Islands"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",

@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/number-of-islands/">Number of Islands</a></h2>
+
 <p>Given an <code>m x n</code> 2D binary grid <code>grid</code> which represents a map of <code>&#39;1&#39;</code>s (land) and <code>&#39;0&#39;</code>s (water), return <em>the number of islands</em>.</p>
 
 <p>An <strong>island</strong> is surrounded by water and is formed by connecting adjacent lands horizontally or vertically. You may assume all four edges of the grid are all surrounded by water.</p>
@@ -36,3 +38,8 @@
 	<li><code>1 &lt;= m, n &lt;= 300</code></li>
 	<li><code>grid[i][j]</code> is <code>&#39;0&#39;</code> or <code>&#39;1&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 259 ms, 31.2 MB - Only submission.
