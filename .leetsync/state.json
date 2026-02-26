@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772135692,
+  "lastSyncTimestamp": 1772194391,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -500,6 +500,31 @@
         }
       },
       "title": "Employees Earning More Than Their Managers"
+    },
+    "evaluate-division": {
+      "folder": "solutions/0399-evaluate-division",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3d21a566ea8ab8073312a5047134c79bca49789d50f0bc3faa48e28e47fc74f7",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "solution",
+              "path": "solutions/0399-evaluate-division/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1932187424",
+              "timestamp": 1772135693
+            }
+          ],
+          "seenHashes": [
+            "3d21a566ea8ab8073312a5047134c79bca49789d50f0bc3faa48e28e47fc74f7"
+          ]
+        }
+      },
+      "title": "Evaluate Division"
     },
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
