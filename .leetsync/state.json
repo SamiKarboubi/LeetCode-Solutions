@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772122929,
+  "lastSyncTimestamp": 1772135692,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -449,6 +449,32 @@
         }
       },
       "title": "Count Complete Tree Nodes"
+    },
+    "course-schedule": {
+      "folder": "solutions/0207-course-schedule",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "2a5f1d1e56a2ff71f43ea79817c5dd5b4455f0e9f3f0d24f3793aa7f56d70bff",
+              "memoryLabel": "20.4 MB",
+              "memoryMb": 20.4,
+              "name": "kahn-topological-sort",
+              "path": "solutions/0207-course-schedule/solution.py",
+              "reason": "Both use Kahn's BFS topological sort with identical complexity and runtime; 1931987035 has a slightly faster runtime (2ms vs 7ms) despite the same memory, though 1931988832 is marginally cleaner, the runtime difference favors 1931987035.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "1931987035",
+              "timestamp": 1772122930
+            }
+          ],
+          "seenHashes": [
+            "2a5f1d1e56a2ff71f43ea79817c5dd5b4455f0e9f3f0d24f3793aa7f56d70bff",
+            "5529cacd5019c55bdbf03c29572e1fbdc36896a9e3ed3b972933958d7950846d"
+          ]
+        }
+      },
+      "title": "Course Schedule"
     },
     "employees-earning-more-than-their-managers": {
       "folder": "solutions/0181-employees-earning-more-than-their-managers",

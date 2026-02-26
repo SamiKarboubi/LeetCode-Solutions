@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/course-schedule/">Course Schedule</a></h2>
+
 <p>There are a total of <code>numCourses</code> courses you have to take, labeled from <code>0</code> to <code>numCourses - 1</code>. You are given an array <code>prerequisites</code> where <code>prerequisites[i] = [a<sub>i</sub>, b<sub>i</sub>]</code> indicates that you <strong>must</strong> take course <code>b<sub>i</sub></code> first if you want to take course <code>a<sub>i</sub></code>.</p>
 
 <ul>
@@ -35,3 +37,8 @@ To take course 1 you should have finished course 0, and to take course 0 you sho
 	<li><code>0 &lt;= a<sub>i</sub>, b<sub>i</sub> &lt; numCourses</code></li>
 	<li>All the pairs prerequisites[i] are <strong>unique</strong>.</li>
 </ul>
+
+
+## Approaches
+
+- **kahn-topological-sort** (python3) - [solution.py](solution.py) - 2 ms, 20.4 MB - Both use Kahn's BFS topological sort with identical complexity and runtime; 1931987035 has a slightly faster runtime (2ms vs 7ms) despite the same memory, though 1931988832 is marginally cleaner, the runtime difference favors 1931987035.
