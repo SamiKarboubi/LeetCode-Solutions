@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772196963,
+  "lastSyncTimestamp": 1772231233,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3166,6 +3166,31 @@
         }
       },
       "title": "Validate Binary Search Tree"
+    },
+    "word-ladder": {
+      "folder": "solutions/0127-word-ladder",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "6d750758da7d0a6de3f3ebf6ef86f2d86b4eb8fe6f53da6969f40a066d46e0c5",
+              "memoryLabel": "20.6 MB",
+              "memoryMb": 20.6,
+              "name": "solution",
+              "path": "solutions/0127-word-ladder/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "287 ms",
+              "runtimeMs": 287,
+              "submissionId": "1932775630",
+              "timestamp": 1772196964
+            }
+          ],
+          "seenHashes": [
+            "6d750758da7d0a6de3f3ebf6ef86f2d86b4eb8fe6f53da6969f40a066d46e0c5"
+          ]
+        }
+      },
+      "title": "Word Ladder"
     },
     "zigzag-conversion": {
       "folder": "solutions/0006-zigzag-conversion",
