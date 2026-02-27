@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772231233,
+  "lastSyncTimestamp": 1772367239,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -734,6 +734,31 @@
         }
       },
       "title": "H-Index"
+    },
+    "implement-trie-prefix-tree": {
+      "folder": "solutions/0208-implement-trie-prefix-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f033354b4c2b8007bd11d3284fd48738f0d95832a10b64a2ef2e30513774e6c9",
+              "memoryLabel": "34.3 MB",
+              "memoryMb": 34.3,
+              "name": "solution",
+              "path": "solutions/0208-implement-trie-prefix-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "27 ms",
+              "runtimeMs": 27,
+              "submissionId": "1933141029",
+              "timestamp": 1772231234
+            }
+          ],
+          "seenHashes": [
+            "f033354b4c2b8007bd11d3284fd48738f0d95832a10b64a2ef2e30513774e6c9"
+          ]
+        }
+      },
+      "title": "Implement Trie (Prefix Tree)"
     },
     "insert-delete-getrandom-o1": {
       "folder": "solutions/0380-insert-delete-getrandom-o1",
