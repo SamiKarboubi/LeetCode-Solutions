@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-genetic-mutation/">Minimum Genetic Mutation</a></h2>
+
 <p>A gene string can be represented by an 8-character long string, with choices from <code>&#39;A&#39;</code>, <code>&#39;C&#39;</code>, <code>&#39;G&#39;</code>, and <code>&#39;T&#39;</code>.</p>
 
 <p>Suppose we need to investigate a mutation from a gene string <code>startGene</code> to a gene string <code>endGene</code> where one mutation is defined as one single character changed in the gene string.</p>
@@ -35,3 +37,9 @@
 	<li><code>startGene.length == endGene.length == bank[i].length == 8</code></li>
 	<li><code>startGene</code>, <code>endGene</code>, and <code>bank[i]</code> consist of only the characters <code>[&#39;A&#39;, &#39;C&#39;, &#39;G&#39;, &#39;T&#39;]</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **bfs-scan-bank** (python3) - [bfs-scan-bank.py](bfs-scan-bank.py) - 0 ms, 19.3 MB - Only version of the BFS that scans the whole bank for each node, so it is the sole candidate.
+- **bfs-gene-mutations** (python3) - [bfs-gene-mutations.py](bfs-gene-mutations.py) - 0 ms, 19.3 MB - BFS that generates the 32 single-letter mutations per gene and checks them in a set, which is a different complexity class from scanning the bank; it is the sole candidate.

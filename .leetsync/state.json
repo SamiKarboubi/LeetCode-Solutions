@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772194391,
+  "lastSyncTimestamp": 1772196963,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1637,6 +1637,44 @@
         }
       },
       "title": "Minimum Absolute Difference in BST"
+    },
+    "minimum-genetic-mutation": {
+      "folder": "solutions/0433-minimum-genetic-mutation",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "13e00b6a2cbbe1530316f8d5ec0c5e55f56bedebce48e7bf55cf9a4368abbc87",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "bfs-scan-bank",
+              "path": "solutions/0433-minimum-genetic-mutation/bfs-scan-bank.py",
+              "reason": "Only version of the BFS that scans the whole bank for each node, so it is the sole candidate.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1932749449",
+              "timestamp": 1772194392
+            },
+            {
+              "hash": "fc9b6c6add118f4e14391772958c8c998600b75c3ca3a7b2b33fce5bbddcae95",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "bfs-gene-mutations",
+              "path": "solutions/0433-minimum-genetic-mutation/bfs-gene-mutations.py",
+              "reason": "BFS that generates the 32 single-letter mutations per gene and checks them in a set, which is a different complexity class from scanning the bank; it is the sole candidate.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1932754548",
+              "timestamp": 1772194903
+            }
+          ],
+          "seenHashes": [
+            "13e00b6a2cbbe1530316f8d5ec0c5e55f56bedebce48e7bf55cf9a4368abbc87",
+            "fc9b6c6add118f4e14391772958c8c998600b75c3ca3a7b2b33fce5bbddcae95"
+          ]
+        }
+      },
+      "title": "Minimum Genetic Mutation"
     },
     "minimum-size-subarray-sum": {
       "folder": "solutions/0209-minimum-size-subarray-sum",
