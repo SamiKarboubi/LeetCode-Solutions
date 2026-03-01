@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/design-add-and-search-words-data-structure/">Design Add and Search Words Data Structure</a></h2>
+
 <p>Design a data structure that supports adding new words and finding if a string matches any previously added string.</p>
 
 <p>Implement the <code>WordDictionary</code> class:</p>
@@ -39,3 +41,8 @@ wordDictionary.search(&quot;b..&quot;); // return True
 	<li>There will be at most <code>2</code> dots in <code>word</code> for <code>search</code> queries.</li>
 	<li>At most <code>10<sup>4</sup></code> calls will be made to <code>addWord</code> and <code>search</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **trie-dfs-search** (python3) - [solution.py](solution.py) - 919 ms, 68.6 MB - Both use the same trie with DFS over wildcards; 1934706753 is cleaner with clear names and no redundant parent variable, and its runtime difference is within noise.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772367239,
+  "lastSyncTimestamp": 1772411680,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -475,6 +475,32 @@
         }
       },
       "title": "Course Schedule"
+    },
+    "design-add-and-search-words-data-structure": {
+      "folder": "solutions/0211-design-add-and-search-words-data-structure",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "94b30a5543a09e8ac769b6b0376e6afc93f5f5a8a8c2d3827528eb17c477fa2d",
+              "memoryLabel": "68.6 MB",
+              "memoryMb": 68.6,
+              "name": "trie-dfs-search",
+              "path": "solutions/0211-design-add-and-search-words-data-structure/solution.py",
+              "reason": "Both use the same trie with DFS over wildcards; 1934706753 is cleaner with clear names and no redundant parent variable, and its runtime difference is within noise.",
+              "runtimeLabel": "919 ms",
+              "runtimeMs": 919,
+              "submissionId": "1934706753",
+              "timestamp": 1772367315
+            }
+          ],
+          "seenHashes": [
+            "cc0e93627e1213f40ad5ef511a8975c5787d2547fcd12b2a5ed3ee1e6bd62649",
+            "94b30a5543a09e8ac769b6b0376e6afc93f5f5a8a8c2d3827528eb17c477fa2d"
+          ]
+        }
+      },
+      "title": "Design Add and Search Words Data Structure"
     },
     "employees-earning-more-than-their-managers": {
       "folder": "solutions/0181-employees-earning-more-than-their-managers",
