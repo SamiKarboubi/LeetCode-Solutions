@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772490236,
+  "lastSyncTimestamp": 1772547277,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -329,6 +329,31 @@
         }
       },
       "title": "Candy"
+    },
+    "combinations": {
+      "folder": "solutions/0077-combinations",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "85faae3d5ec368e82f51ed723d13b5f0b3cbaab77752a4370f1ca7a9be75fe85",
+              "memoryLabel": "62.7 MB",
+              "memoryMb": 62.7,
+              "name": "solution",
+              "path": "solutions/0077-combinations/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "111 ms",
+              "runtimeMs": 111,
+              "submissionId": "1936129886",
+              "timestamp": 1772490237
+            }
+          ],
+          "seenHashes": [
+            "85faae3d5ec368e82f51ed723d13b5f0b3cbaab77752a4370f1ca7a9be75fe85"
+          ]
+        }
+      },
+      "title": "Combinations"
     },
     "consecutive-numbers": {
       "folder": "solutions/0180-consecutive-numbers",
