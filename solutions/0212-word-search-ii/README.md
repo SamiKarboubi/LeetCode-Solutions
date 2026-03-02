@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/word-search-ii/">Word Search II</a></h2>
+
 <p>Given an <code>m x n</code> <code>board</code>&nbsp;of characters and a list of strings <code>words</code>, return <em>all words on the board</em>.</p>
 
 <p>Each word must be constructed from letters of sequentially adjacent cells, where <strong>adjacent cells</strong> are horizontally or vertically neighboring. The same letter cell may not be used more than once in a word.</p>
@@ -30,3 +32,8 @@
 	<li><code>words[i]</code> consists of lowercase English letters.</li>
 	<li>All the strings of <code>words</code> are unique.</li>
 </ul>
+
+
+## Approaches
+
+- **trie-dfs-backtracking** (python3) - [solution.py](solution.py) - 4763 ms, 21.1 MB - Both use the same trie plus DFS backtracking, but 1935182152 is faster and uses less memory, and it avoids the self attributes and extra parameters of the first version.

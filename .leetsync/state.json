@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772411680,
+  "lastSyncTimestamp": 1772490236,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3242,6 +3242,32 @@
         }
       },
       "title": "Word Ladder"
+    },
+    "word-search-ii": {
+      "folder": "solutions/0212-word-search-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "149e8d0b7a14737ebdc501637d991307c181c211e7094fb2ab23e3e0d09c23c9",
+              "memoryLabel": "21.1 MB",
+              "memoryMb": 21.1,
+              "name": "trie-dfs-backtracking",
+              "path": "solutions/0212-word-search-ii/solution.py",
+              "reason": "Both use the same trie plus DFS backtracking, but 1935182152 is faster and uses less memory, and it avoids the self attributes and extra parameters of the first version.",
+              "runtimeLabel": "4763 ms",
+              "runtimeMs": 4763,
+              "submissionId": "1935182152",
+              "timestamp": 1772411979
+            }
+          ],
+          "seenHashes": [
+            "9f34248637f75f19b24eed113a89140154a64560e0bd920094d07bb346e62901",
+            "149e8d0b7a14737ebdc501637d991307c181c211e7094fb2ab23e3e0d09c23c9"
+          ]
+        }
+      },
+      "title": "Word Search II"
     },
     "zigzag-conversion": {
       "folder": "solutions/0006-zigzag-conversion",
