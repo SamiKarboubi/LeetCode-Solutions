@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772547277,
+  "lastSyncTimestamp": 1772559249,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3267,6 +3267,33 @@
         }
       },
       "title": "Word Ladder"
+    },
+    "word-search": {
+      "folder": "solutions/0079-word-search",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "801e6ddd11796e28338a3e3b80130476222f2117727bb13ec5746d79a7640d67",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "backtracking-dfs",
+              "path": "solutions/0079-word-search/solution.py",
+              "reason": "All three use the same in-place backtracking DFS; 1936788569 is about 7x faster (502ms vs 3590ms) thanks to character-count pruning and early exit.",
+              "runtimeLabel": "502 ms",
+              "runtimeMs": 502,
+              "submissionId": "1936788569",
+              "timestamp": 1772547653
+            }
+          ],
+          "seenHashes": [
+            "4b5e56adc424c4569cb5e1829b1aa5974f9ba9c5a028b7659a8f8bd1133158d5",
+            "40626aedb0b07eb4f95aadba5ab58066bc720fd2eef7a34a485c574858c57d8c",
+            "801e6ddd11796e28338a3e3b80130476222f2117727bb13ec5746d79a7640d67"
+          ]
+        }
+      },
+      "title": "Word Search"
     },
     "word-search-ii": {
       "folder": "solutions/0212-word-search-ii",
