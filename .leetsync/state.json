@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772559249,
+  "lastSyncTimestamp": 1772653274,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -715,6 +715,32 @@
         }
       },
       "title": "Gas Station"
+    },
+    "generate-parentheses": {
+      "folder": "solutions/0022-generate-parentheses",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9df25ce371dbb1bad595bcdac3ff274fd68867d24a9b978438ba3e005b351a2b",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "backtracking-recursion",
+              "path": "solutions/0022-generate-parentheses/solution.py",
+              "reason": "Both use the same backtracking recursion with string concatenation and similar runtime; 1936982903 is cleaner, with a local result list, no dead act reassignment, and the most recent timestamp.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1936982903",
+              "timestamp": 1772559393
+            }
+          ],
+          "seenHashes": [
+            "586e65488956db87a4680c5ee0cfce3ac9e243913d58add9cf851b96a2daef67",
+            "9df25ce371dbb1bad595bcdac3ff274fd68867d24a9b978438ba3e005b351a2b"
+          ]
+        }
+      },
+      "title": "Generate Parentheses"
     },
     "group-anagrams": {
       "folder": "solutions/0049-group-anagrams",
