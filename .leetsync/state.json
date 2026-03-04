@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772653274,
+  "lastSyncTimestamp": 1772807824,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -329,6 +329,32 @@
         }
       },
       "title": "Candy"
+    },
+    "combination-sum": {
+      "folder": "solutions/0039-combination-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8bac8138b5ea34b53c17f00a99327ce2dfe245a79a3e9104343cd6c1a29840bd",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "backtracking",
+              "path": "solutions/0039-combination-sum/solution.py",
+              "reason": "Both use the same backtracking search, but 1938081757 is faster (5ms vs 7ms) because it sorts the candidates and prunes with an early break.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "1938081757",
+              "timestamp": 1772653410
+            }
+          ],
+          "seenHashes": [
+            "2b4aef2135c9e51160337dbd3db91e0312cfb8213725610b4a31f99612c301c4",
+            "8bac8138b5ea34b53c17f00a99327ce2dfe245a79a3e9104343cd6c1a29840bd"
+          ]
+        }
+      },
+      "title": "Combination Sum"
     },
     "combinations": {
       "folder": "solutions/0077-combinations",
