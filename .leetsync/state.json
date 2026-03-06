@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1772807824,
+  "lastSyncTimestamp": 1772995024,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -456,6 +456,31 @@
         }
       },
       "title": "Container With Most Water"
+    },
+    "convert-sorted-array-to-binary-search-tree": {
+      "folder": "solutions/0108-convert-sorted-array-to-binary-search-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a3cda859155bfdfb9773d482ae84a5ce05891bff87a4548ead0b7072a85dfa2d",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "solution",
+              "path": "solutions/0108-convert-sorted-array-to-binary-search-tree/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1939915078",
+              "timestamp": 1772807825
+            }
+          ],
+          "seenHashes": [
+            "a3cda859155bfdfb9773d482ae84a5ce05891bff87a4548ead0b7072a85dfa2d"
+          ]
+        }
+      },
+      "title": "Convert Sorted Array to Binary Search Tree"
     },
     "count-complete-tree-nodes": {
       "folder": "solutions/0222-count-complete-tree-nodes",
