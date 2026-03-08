@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/sort-list/">Sort List</a></h2>
+
 <p>Given the <code>head</code> of a linked list, return <em>the list after sorting it in <strong>ascending order</strong></em>.</p>
 
 <p>&nbsp;</p>
@@ -32,3 +34,8 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Can you sort the linked list in <code>O(n logn)</code> time and <code>O(1)</code> memory (i.e. constant space)?</p>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 183 ms, 40.9 MB - Only submission.
