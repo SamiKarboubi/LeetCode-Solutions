@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727284271,
+  "lastSyncTimestamp": 1727299111,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -266,6 +266,50 @@
         }
       },
       "title": "Roman to Integer"
+    },
+    "search-a-2d-matrix": {
+      "folder": "solutions/0074-search-a-2d-matrix",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "70ba405812ba3216daedb959ecf77e67e45705dc4237bd5807db5b8fe34ae34d",
+              "memoryLabel": "11.9 MB",
+              "memoryMb": 11.9,
+              "name": "solution",
+              "path": "solutions/0074-search-a-2d-matrix/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "19 ms",
+              "runtimeMs": 19,
+              "submissionId": "1402082307",
+              "timestamp": 1727284272
+            }
+          ],
+          "seenHashes": [
+            "70ba405812ba3216daedb959ecf77e67e45705dc4237bd5807db5b8fe34ae34d"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ce3ebe6ff72cff46c27e8054135c68cdb036683a7656f2a5c040fc3a2a4c42b9",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0074-search-a-2d-matrix/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1948376221",
+              "timestamp": 1773518602
+            }
+          ],
+          "seenHashes": [
+            "ce3ebe6ff72cff46c27e8054135c68cdb036683a7656f2a5c040fc3a2a4c42b9"
+          ]
+        }
+      },
+      "title": "Search a 2D Matrix"
     },
     "two-sum": {
       "folder": "solutions/0001-two-sum",

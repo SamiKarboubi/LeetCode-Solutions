@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/search-a-2d-matrix/">Search a 2D Matrix</a></h2>
+
 <p>You are given an <code>m x n</code> integer matrix <code>matrix</code> with the following two properties:</p>
 
 <ul>
@@ -33,3 +35,9 @@
 	<li><code>1 &lt;= m, n &lt;= 100</code></li>
 	<li><code>-10<sup>4</sup> &lt;= matrix[i][j], target &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 19 ms, 11.9 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.5 MB - Only submission.
