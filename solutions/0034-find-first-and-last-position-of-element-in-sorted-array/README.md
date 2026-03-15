@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/">Find First and Last Position of Element in Sorted Array</a></h2>
+
 <p>Given an array of integers <code>nums</code> sorted in non-decreasing order, find the starting and ending position of a given <code>target</code> value.</p>
 
 <p>If <code>target</code> is not found in the array, return <code>[-1, -1]</code>.</p>
@@ -24,3 +26,9 @@
 	<li><code>nums</code> is a non-decreasing array.</li>
 	<li><code>-10<sup>9</sup>&nbsp;&lt;= target&nbsp;&lt;= 10<sup>9</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 112 ms, 13.2 MB - Only submission.
+- **binary-search-two-pass** (python3) - [solution.py](solution.py) - 0 ms, 20.6 MB - Both use two binary searches for the first and last occurrence with identical runtime and memory, but 1949425814 narrows the second search to start at the found index and is the more recent version.

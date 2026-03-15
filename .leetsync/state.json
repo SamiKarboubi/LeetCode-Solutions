@@ -1,6 +1,51 @@
 {
-  "lastSyncTimestamp": 1727098654,
+  "lastSyncTimestamp": 1727284271,
   "problems": {
+    "find-first-and-last-position-of-element-in-sorted-array": {
+      "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "5e7792a6f8a5a03efcc9f60a7d4e3b77e3f4d7ce4a183202866018c9090ccc14",
+              "memoryLabel": "13.2 MB",
+              "memoryMb": 13.2,
+              "name": "solution",
+              "path": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "112 ms",
+              "runtimeMs": 112,
+              "submissionId": "1399601560",
+              "timestamp": 1727098655
+            }
+          ],
+          "seenHashes": [
+            "5e7792a6f8a5a03efcc9f60a7d4e3b77e3f4d7ce4a183202866018c9090ccc14"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d43f5366b1f6ad7d0e8c364c874a39d7a8de6d59d451a0e06c9e642f7d08c056",
+              "memoryLabel": "20.6 MB",
+              "memoryMb": 20.6,
+              "name": "binary-search-two-pass",
+              "path": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array/solution.py",
+              "reason": "Both use two binary searches for the first and last occurrence with identical runtime and memory, but 1949425814 narrows the second search to start at the found index and is the more recent version.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1949425814",
+              "timestamp": 1773601373
+            }
+          ],
+          "seenHashes": [
+            "3b1998418a39c133637363a2df4063222097be328c05f4cc3fc94c040f61bbae",
+            "d43f5366b1f6ad7d0e8c364c874a39d7a8de6d59d451a0e06c9e642f7d08c056"
+          ]
+        }
+      },
+      "title": "Find First and Last Position of Element in Sorted Array"
+    },
     "find-the-index-of-the-first-occurrence-in-a-string": {
       "folder": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string",
       "languages": {
