@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/find-peak-element/">Find Peak Element</a></h2>
+
 <p>A peak element is an element that is strictly greater than its neighbors.</p>
 
 <p>Given a <strong>0-indexed</strong> integer array <code>nums</code>, find a peak element, and return its index. If the array contains multiple peaks, return the index to <strong>any of the peaks</strong>.</p>
@@ -29,3 +31,8 @@
 	<li><code>-2<sup>31</sup> &lt;= nums[i] &lt;= 2<sup>31</sup> - 1</code></li>
 	<li><code>nums[i] != nums[i + 1]</code> for all valid <code>i</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Only submission.

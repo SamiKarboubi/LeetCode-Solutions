@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1773668128,
+  "lastSyncTimestamp": 1773832381,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -672,6 +672,31 @@
         }
       },
       "title": "Find First and Last Position of Element in Sorted Array"
+    },
+    "find-peak-element": {
+      "folder": "solutions/0162-find-peak-element",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ecb695e847dbf5076d262b10317d91971de49fb05f9c6cd4a3795d7b706147e1",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0162-find-peak-element/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1950085711",
+              "timestamp": 1773668129
+            }
+          ],
+          "seenHashes": [
+            "ecb695e847dbf5076d262b10317d91971de49fb05f9c6cd4a3795d7b706147e1"
+          ]
+        }
+      },
+      "title": "Find Peak Element"
     },
     "find-the-index-of-the-first-occurrence-in-a-string": {
       "folder": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string",
