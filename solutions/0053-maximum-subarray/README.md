@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximum-subarray/">Maximum Subarray</a></h2>
+
 <p>Given an integer array <code>nums</code>, find the <span data-keyword="subarray-nonempty">subarray</span> with the largest sum, and return <em>its sum</em>.</p>
 
 <p>&nbsp;</p>
@@ -35,3 +37,8 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution using the <strong>divide and conquer</strong> approach, which is more subtle.</p>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 34 ms, 31.2 MB - Only submission.

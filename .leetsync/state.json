@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1773832381,
+  "lastSyncTimestamp": 1773841484,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1632,6 +1632,31 @@
         }
       },
       "title": "Maximum Depth of Binary Tree"
+    },
+    "maximum-subarray": {
+      "folder": "solutions/0053-maximum-subarray",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "4e3e72d724c799529c32689f898efdcaa3adfa57e0fa223253b99e11603b166c",
+              "memoryLabel": "31.2 MB",
+              "memoryMb": 31.2,
+              "name": "solution",
+              "path": "solutions/0053-maximum-subarray/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "34 ms",
+              "runtimeMs": 34,
+              "submissionId": "1952034633",
+              "timestamp": 1773832382
+            }
+          ],
+          "seenHashes": [
+            "4e3e72d724c799529c32689f898efdcaa3adfa57e0fa223253b99e11603b166c"
+          ]
+        }
+      },
+      "title": "Maximum Subarray"
     },
     "merge-intervals": {
       "folder": "solutions/0056-merge-intervals",
