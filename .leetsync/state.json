@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1773841484,
+  "lastSyncTimestamp": 1774016025,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1178,6 +1178,46 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "kth-largest-element-in-an-array": {
+      "folder": "solutions/0215-kth-largest-element-in-an-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "56e64eb2999111b4bf2720d03f912b619cb76924bb8950e1e6ce38b83eea9918",
+              "memoryLabel": "31 MB",
+              "memoryMb": 31,
+              "name": "max-heap-extraction",
+              "path": "solutions/0215-kth-largest-element-in-an-array/max-heap-extraction.py",
+              "reason": "Both build a max-heap and extract k-1 times with near-identical runtime; 1952137573 is clearer with named helpers and a readable sift-down.",
+              "runtimeLabel": "663 ms",
+              "runtimeMs": 663,
+              "submissionId": "1952137573",
+              "timestamp": 1773841745
+            },
+            {
+              "hash": "02326a8fc5f3c83167cf34999841eca9073a996aec76f026e43e51c8d419b341",
+              "memoryLabel": "30.9 MB",
+              "memoryMb": 30.9,
+              "name": "min-heap-size-k",
+              "path": "solutions/0215-kth-largest-element-in-an-array/min-heap-size-k.py",
+              "reason": "Runtimes differ by only about 14ms, within noise, and 1952146033 has consistent English names while 1952145447 mixes French names and has stray whitespace.",
+              "runtimeLabel": "409 ms",
+              "runtimeMs": 409,
+              "submissionId": "1952146033",
+              "timestamp": 1773842364
+            }
+          ],
+          "seenHashes": [
+            "9c65c64cd3b76b1fdd7ed9c2feb845c9b9314b911fab8f2655fac6ce64ee7af9",
+            "56e64eb2999111b4bf2720d03f912b619cb76924bb8950e1e6ce38b83eea9918",
+            "59b7bc28d0513eeb48daf78494e5ef16b07f1c6e10096deff11f1b7eb99360b3",
+            "02326a8fc5f3c83167cf34999841eca9073a996aec76f026e43e51c8d419b341"
+          ]
+        }
+      },
+      "title": "Kth Largest Element in an Array"
     },
     "kth-smallest-element-in-a-bst": {
       "folder": "solutions/0230-kth-smallest-element-in-a-bst",
