@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774016025,
+  "lastSyncTimestamp": 1774121740,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -672,6 +672,31 @@
         }
       },
       "title": "Find First and Last Position of Element in Sorted Array"
+    },
+    "find-k-pairs-with-smallest-sums": {
+      "folder": "solutions/0373-find-k-pairs-with-smallest-sums",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "b01bdd9cade0bea3602339991ae43ed268167e8df3c050bdc1a673271957569b",
+              "memoryLabel": "39.8 MB",
+              "memoryMb": 39.8,
+              "name": "solution",
+              "path": "solutions/0373-find-k-pairs-with-smallest-sums/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "72 ms",
+              "runtimeMs": 72,
+              "submissionId": "1953979260",
+              "timestamp": 1774016026
+            }
+          ],
+          "seenHashes": [
+            "b01bdd9cade0bea3602339991ae43ed268167e8df3c050bdc1a673271957569b"
+          ]
+        }
+      },
+      "title": "Find K Pairs with Smallest Sums"
     },
     "find-peak-element": {
       "folder": "solutions/0162-find-peak-element",
