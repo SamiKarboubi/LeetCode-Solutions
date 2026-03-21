@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/reverse-bits/">Reverse Bits</a></h2>
+
 <p>Reverse bits of a given 32 bits signed integer.</p>
 
 <p>&nbsp;</p>
@@ -65,3 +67,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If this function is called many times, how would you optimize it?</p>
+
+
+## Approaches
+
+- **bit-array-reverse** (python3) - [bit-array-reverse.py](bit-array-reverse.py) - 47 ms, 19.1 MB - Only submission using a materialized bit list; it extracts bits into an array, reverses it, and rebuilds the integer.
+- **bit-shift-loop** (python3) - [bit-shift-loop.py](bit-shift-loop.py) - 49 ms, 19.1 MB - Only submission shifting bits one at a time into the result; it is shorter, faster, and uses no intermediate list.

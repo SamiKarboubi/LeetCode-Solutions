@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774124800,
+  "lastSyncTimestamp": 1774136184,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2457,6 +2457,44 @@
         }
       },
       "title": "Remove Nth Node From End of List"
+    },
+    "reverse-bits": {
+      "folder": "solutions/0190-reverse-bits",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f08011da0a98b4689282cecb8703206d42fd5a01f10ff32b4b085667f4513ffa",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "bit-array-reverse",
+              "path": "solutions/0190-reverse-bits/bit-array-reverse.py",
+              "reason": "Only submission using a materialized bit list; it extracts bits into an array, reverses it, and rebuilds the integer.",
+              "runtimeLabel": "47 ms",
+              "runtimeMs": 47,
+              "submissionId": "1955103743",
+              "timestamp": 1774124801
+            },
+            {
+              "hash": "f561df19c051e0f244491a42eb6de46a647a0993c3eb99a4784feab04e6d6a29",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "bit-shift-loop",
+              "path": "solutions/0190-reverse-bits/bit-shift-loop.py",
+              "reason": "Only submission shifting bits one at a time into the result; it is shorter, faster, and uses no intermediate list.",
+              "runtimeLabel": "49 ms",
+              "runtimeMs": 49,
+              "submissionId": "1955106643",
+              "timestamp": 1774125173
+            }
+          ],
+          "seenHashes": [
+            "f08011da0a98b4689282cecb8703206d42fd5a01f10ff32b4b085667f4513ffa",
+            "f561df19c051e0f244491a42eb6de46a647a0993c3eb99a4784feab04e6d6a29"
+          ]
+        }
+      },
+      "title": "Reverse Bits"
     },
     "reverse-linked-list": {
       "folder": "solutions/0206-reverse-linked-list",
