@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774136184,
+  "lastSyncTimestamp": 1774363451,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2020,6 +2020,31 @@
         }
       },
       "title": "Minimum Window Substring"
+    },
+    "number-of-1-bits": {
+      "folder": "solutions/0191-number-of-1-bits",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "4ccb24d560d90b8d4348aedd9f64e3c06fc040400935ea3f461924731689ce8a",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "solution",
+              "path": "solutions/0191-number-of-1-bits/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1955169456",
+              "timestamp": 1774136185
+            }
+          ],
+          "seenHashes": [
+            "4ccb24d560d90b8d4348aedd9f64e3c06fc040400935ea3f461924731689ce8a"
+          ]
+        }
+      },
+      "title": "Number of 1 Bits"
     },
     "number-of-islands": {
       "folder": "solutions/0200-number-of-islands",

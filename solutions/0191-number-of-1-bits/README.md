@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/number-of-1-bits/">Number of 1 Bits</a></h2>
+
 <p>Given a positive integer <code>n</code>, write a function that returns the number of <span data-keyword="set-bit">set bits</span> in its binary representation (also known as the <a href="http://en.wikipedia.org/wiki/Hamming_weight" target="_blank">Hamming weight</a>).</p>
 
 <p>&nbsp;</p>
@@ -46,3 +48,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> If this function is called many times, how would you optimize it?
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.2 MB - Only submission.
