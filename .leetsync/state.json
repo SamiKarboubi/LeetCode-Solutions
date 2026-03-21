@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774121740,
+  "lastSyncTimestamp": 1774124800,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -58,6 +58,31 @@
         }
       },
       "title": "3Sum"
+    },
+    "add-binary": {
+      "folder": "solutions/0067-add-binary",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "7867df741d0a99ed5730c75bf698ead354e2e51fa57ed5e06f13a121b1605f72",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0067-add-binary/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1955077440",
+              "timestamp": 1774121741
+            }
+          ],
+          "seenHashes": [
+            "7867df741d0a99ed5730c75bf698ead354e2e51fa57ed5e06f13a121b1605f72"
+          ]
+        }
+      },
+      "title": "Add Binary"
     },
     "add-digits": {
       "folder": "solutions/0258-add-digits",

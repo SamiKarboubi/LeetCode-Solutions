@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/add-binary/">Add Binary</a></h2>
+
 <p>Given two binary strings <code>a</code> and <code>b</code>, return <em>their sum as a binary string</em>.</p>
 
 <p>&nbsp;</p>
@@ -16,3 +18,8 @@
 	<li><code>a</code> and <code>b</code> consist&nbsp;only of <code>&#39;0&#39;</code> or <code>&#39;1&#39;</code> characters.</li>
 	<li>Each string does not contain leading zeros except for the zero itself.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 3 ms, 19.5 MB - Only submission.
