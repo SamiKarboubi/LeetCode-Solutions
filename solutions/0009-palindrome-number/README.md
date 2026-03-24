@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/palindrome-number/">Palindrome Number</a></h2>
+
 <p>Given an integer <code>x</code>, return <code>true</code> if <code>x</code> is a <span data-keyword="palindrome-integer"><strong>palindrome</strong></span>, and <code>false</code> otherwise.</p>
 
 <p>&nbsp;</p>
@@ -34,3 +36,8 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Could you solve it without converting the integer to a string?
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 40 ms, 11.8 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 5 ms, 19.3 MB - Only submission.

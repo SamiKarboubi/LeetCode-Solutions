@@ -1,6 +1,50 @@
 {
-  "lastSyncTimestamp": 1721748969,
+  "lastSyncTimestamp": 1726362188,
   "problems": {
+    "palindrome-number": {
+      "folder": "solutions/0009-palindrome-number",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "f68cc9e69f6d1d8c7372fab7990df85aa3fbc524df6b7ea08fe3cdb0f48e1ae3",
+              "memoryLabel": "11.8 MB",
+              "memoryMb": 11.8,
+              "name": "solution",
+              "path": "solutions/0009-palindrome-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "40 ms",
+              "runtimeMs": 40,
+              "submissionId": "1330808616",
+              "timestamp": 1721748970
+            }
+          ],
+          "seenHashes": [
+            "f68cc9e69f6d1d8c7372fab7990df85aa3fbc524df6b7ea08fe3cdb0f48e1ae3"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "7e693aab9b0c048bc694edf5bda0c92d3d00a51ca3ea1412b57c7b0a2ad7033c",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0009-palindrome-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "1957800854",
+              "timestamp": 1774359951
+            }
+          ],
+          "seenHashes": [
+            "7e693aab9b0c048bc694edf5bda0c92d3d00a51ca3ea1412b57c7b0a2ad7033c"
+          ]
+        }
+      },
+      "title": "Palindrome Number"
+    },
     "two-sum": {
       "folder": "solutions/0001-two-sum",
       "languages": {
