@@ -1,9 +1,14 @@
-class Solution:
-    def singleNumber(self, nums: List[int]) -> int:
-        
-
-        result = 0
+class Solution(object):
+    def singleNumber(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        unique=[]
         for num in nums:
-            result ^= num
-        return result
+            if num in unique:
+                unique.remove(num)
+            else:
+                unique.append(num)
+        return unique[0]
 

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1728150808,
+  "lastSyncTimestamp": 1728164101,
   "problems": {
     "add-digits": {
       "folder": "solutions/0258-add-digits",
@@ -623,6 +623,50 @@
         }
       },
       "title": "Search a 2D Matrix"
+    },
+    "single-number": {
+      "folder": "solutions/0136-single-number",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "7be5d3d466f6f2bcee7e145e23a638afeea47803e0df1e379f83f64a044c78ae",
+              "memoryLabel": "13.8 MB",
+              "memoryMb": 13.8,
+              "name": "solution",
+              "path": "solutions/0136-single-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "744 ms",
+              "runtimeMs": 744,
+              "submissionId": "1412846589",
+              "timestamp": 1728150809
+            }
+          ],
+          "seenHashes": [
+            "7be5d3d466f6f2bcee7e145e23a638afeea47803e0df1e379f83f64a044c78ae"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "5112c584771d49ee6aa659d830be410905e16cd759f0ca5f1aa30cedcd143f3b",
+              "memoryLabel": "21 MB",
+              "memoryMb": 21,
+              "name": "solution",
+              "path": "solutions/0136-single-number/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1957787344",
+              "timestamp": 1774359055
+            }
+          ],
+          "seenHashes": [
+            "5112c584771d49ee6aa659d830be410905e16cd759f0ca5f1aa30cedcd143f3b"
+          ]
+        }
+      },
+      "title": "Single Number"
     },
     "two-sum": {
       "folder": "solutions/0001-two-sum",

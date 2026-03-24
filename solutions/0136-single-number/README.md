@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/single-number/">Single Number</a></h2>
+
 <p>Given a <strong>non-empty</strong>&nbsp;array of integers <code>nums</code>, every element appears <em>twice</em> except for one. Find that single one.</p>
 
 <p>You must&nbsp;implement a solution with a linear runtime complexity and use&nbsp;only constant&nbsp;extra space.</p>
@@ -35,3 +37,9 @@
 	<li><code>-3 * 10<sup>4</sup> &lt;= nums[i] &lt;= 3 * 10<sup>4</sup></code></li>
 	<li>Each element in the array appears twice except for one element which appears only once.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 744 ms, 13.8 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 3 ms, 21 MB - Only submission.
