@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774363451,
+  "lastSyncTimestamp": 1774528526,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3086,6 +3086,31 @@
         }
       },
       "title": "Sort List"
+    },
+    "sqrtx": {
+      "folder": "solutions/0069-sqrtx",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c3691400f4a0eac3efca824267a47c78833fad7ea9ef8194ddb00fe2a0223b6a",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "solution",
+              "path": "solutions/0069-sqrtx/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "1957858459",
+              "timestamp": 1774363452
+            }
+          ],
+          "seenHashes": [
+            "c3691400f4a0eac3efca824267a47c78833fad7ea9ef8194ddb00fe2a0223b6a"
+          ]
+        }
+      },
+      "title": "Sqrt(x)"
     },
     "subtree-of-another-tree": {
       "folder": "solutions/0572-subtree-of-another-tree",
