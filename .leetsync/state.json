@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774528526,
+  "lastSyncTimestamp": 1774561197,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2277,6 +2277,31 @@
         }
       },
       "title": "Plus One"
+    },
+    "powx-n": {
+      "folder": "solutions/0050-powx-n",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "81645ba3d027f3955779c34128087f0acfee502fe417ebfea3fba8279c8bed08",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0050-powx-n/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1959892300",
+              "timestamp": 1774528527
+            }
+          ],
+          "seenHashes": [
+            "81645ba3d027f3955779c34128087f0acfee502fe417ebfea3fba8279c8bed08"
+          ]
+        }
+      },
+      "title": "Pow(x, n)"
     },
     "product-of-array-except-self": {
       "folder": "solutions/0238-product-of-array-except-self",

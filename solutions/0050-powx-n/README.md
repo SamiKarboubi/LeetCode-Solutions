@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/powx-n/">Pow(x, n)</a></h2>
+
 <p>Implement <a href="http://www.cplusplus.com/reference/valarray/pow/" target="_blank">pow(x, n)</a>, which calculates <code>x</code> raised to the power <code>n</code> (i.e., <code>x<sup>n</sup></code>).</p>
 
 <p>&nbsp;</p>
@@ -33,3 +35,8 @@
 	<li>Either <code>x</code> is not zero or <code>n &gt; 0</code>.</li>
 	<li><code>-10<sup>4</sup> &lt;= x<sup>n</sup> &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Only submission.
