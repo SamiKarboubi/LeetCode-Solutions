@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774614608,
+  "lastSyncTimestamp": 1774790328,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -963,6 +963,31 @@
         }
       },
       "title": "H-Index"
+    },
+    "house-robber": {
+      "folder": "solutions/0198-house-robber",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "fcb947e0d8eb95134203bb93e23902add729eaa300e12dc5d82acbf5c60e94a7",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0198-house-robber/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1960868623",
+              "timestamp": 1774614609
+            }
+          ],
+          "seenHashes": [
+            "fcb947e0d8eb95134203bb93e23902add729eaa300e12dc5d82acbf5c60e94a7"
+          ]
+        }
+      },
+      "title": "House Robber"
     },
     "implement-trie-prefix-tree": {
       "folder": "solutions/0208-implement-trie-prefix-tree",
