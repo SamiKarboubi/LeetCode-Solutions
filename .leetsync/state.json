@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774818522,
+  "lastSyncTimestamp": 1774866498,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1665,6 +1665,32 @@
         }
       },
       "title": "Longest Consecutive Sequence"
+    },
+    "longest-palindromic-substring": {
+      "folder": "solutions/0005-longest-palindromic-substring",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ce0a4dc81d0e5542a317510e492ed358fcc4761008512283357d668d5fe741a3",
+              "memoryLabel": "27.2 MB",
+              "memoryMb": 27.2,
+              "name": "dp-bottom-up",
+              "path": "solutions/0005-longest-palindromic-substring/solution.py",
+              "reason": "Both use the same O(n^2) length-ordered palindrome DP table, but 1963252330 is faster and cleaner, while 1963251574 has an unused isPalindrome helper.",
+              "runtimeLabel": "1733 ms",
+              "runtimeMs": 1733,
+              "submissionId": "1963252330",
+              "timestamp": 1774818636
+            }
+          ],
+          "seenHashes": [
+            "78aa05c6c02466e24d750e73743ee63ebcd267b45ef51c18172ad8d43bec5fff",
+            "ce0a4dc81d0e5542a317510e492ed358fcc4761008512283357d668d5fe741a3"
+          ]
+        }
+      },
+      "title": "Longest Palindromic Substring"
     },
     "longest-substring-without-repeating-characters": {
       "folder": "solutions/0003-longest-substring-without-repeating-characters",

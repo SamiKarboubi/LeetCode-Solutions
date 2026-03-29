@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/longest-palindromic-substring/">Longest Palindromic Substring</a></h2>
+
 <p>Given a string <code>s</code>, return <em>the longest</em> <span data-keyword="palindromic-string"><em>palindromic</em></span> <span data-keyword="substring-nonempty"><em>substring</em></span> in <code>s</code>.</p>
 
 <p>&nbsp;</p>
@@ -23,3 +25,8 @@
 	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
 	<li><code>s</code> consist of only digits and English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **dp-bottom-up** (python3) - [solution.py](solution.py) - 1733 ms, 27.2 MB - Both use the same O(n^2) length-ordered palindrome DP table, but 1963252330 is faster and cleaner, while 1963251574 has an unused isPalindrome helper.
