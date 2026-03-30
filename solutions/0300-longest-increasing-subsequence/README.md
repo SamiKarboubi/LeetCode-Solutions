@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/longest-increasing-subsequence/">Longest Increasing Subsequence</a></h2>
+
 <p>Given an integer array <code>nums</code>, return <em>the length of the longest <strong>strictly increasing </strong></em><span data-keyword="subsequence-array"><em><strong>subsequence</strong></em></span>.</p>
 
 <p>&nbsp;</p>
@@ -33,3 +35,8 @@
 
 <p>&nbsp;</p>
 <p><b>Follow up:</b>&nbsp;Can you come up with an algorithm that runs in&nbsp;<code>O(n log(n))</code> time complexity?</p>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 1264 ms, 19.4 MB - Only submission.
