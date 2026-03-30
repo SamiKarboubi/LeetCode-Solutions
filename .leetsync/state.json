@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774866498,
+  "lastSyncTimestamp": 1774906871,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -379,6 +379,31 @@
         }
       },
       "title": "Check if Strings Can be Made Equal With Operations I"
+    },
+    "check-if-strings-can-be-made-equal-with-operations-ii": {
+      "folder": "solutions/2978-check-if-strings-can-be-made-equal-with-operations-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f00ecefdd95588e7eaacd034f0604d968a915906bc5a54d508fdc43e2c7a85f4",
+              "memoryLabel": "19.9 MB",
+              "memoryMb": 19.9,
+              "name": "solution",
+              "path": "solutions/2978-check-if-strings-can-be-made-equal-with-operations-ii/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "169 ms",
+              "runtimeMs": 169,
+              "submissionId": "1963722387",
+              "timestamp": 1774866499
+            }
+          ],
+          "seenHashes": [
+            "f00ecefdd95588e7eaacd034f0604d968a915906bc5a54d508fdc43e2c7a85f4"
+          ]
+        }
+      },
+      "title": "Check if Strings Can be Made Equal With Operations II"
     },
     "climbing-stairs": {
       "folder": "solutions/0070-climbing-stairs",

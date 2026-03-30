@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/">Check if Strings Can be Made Equal With Operations II</a></h2>
+
 <p>You are given two strings <code>s1</code> and <code>s2</code>, both of length <code>n</code>, consisting of <strong>lowercase</strong> English letters.</p>
 
 <p>You can apply the following operation on <strong>any</strong> of the two strings <strong>any</strong> number of times:</p>
@@ -36,3 +38,8 @@
 	<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>
 	<li><code>s1</code> and <code>s2</code> consist only of lowercase English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 169 ms, 19.9 MB - Only submission.
