@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1779470656,
+  "lastSyncTimestamp": 1779754190,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3132,6 +3132,31 @@
         }
       },
       "title": "Search a 2D Matrix"
+    },
+    "search-in-rotated-sorted-array": {
+      "folder": "solutions/0033-search-in-rotated-sorted-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "65fe0879a426bbebd00288e065c81727e9d8cdb50eb567fb122cc6cb12966c9d",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/0033-search-in-rotated-sorted-array/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2010122210",
+              "timestamp": 1779470657
+            }
+          ],
+          "seenHashes": [
+            "65fe0879a426bbebd00288e065c81727e9d8cdb50eb567fb122cc6cb12966c9d"
+          ]
+        }
+      },
+      "title": "Search in Rotated Sorted Array"
     },
     "search-insert-position": {
       "folder": "solutions/0035-search-insert-position",
