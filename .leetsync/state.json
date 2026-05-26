@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1779754190,
+  "lastSyncTimestamp": 1779885595,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -667,6 +667,32 @@
         }
       },
       "title": "Count Complete Tree Nodes"
+    },
+    "count-the-number-of-special-characters-i": {
+      "folder": "solutions/3408-count-the-number-of-special-characters-i",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "b2bd5b01ec0a75a501730dea44287a5ec69a79ef99036e4c2a053df5d0732b9f",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "set-hash-map-count",
+              "path": "solutions/3408-count-the-number-of-special-characters-i/solution.py",
+              "reason": "Both use the same deduplicated set and lowercase hash-map counting with equal runtime and memory, so the more recent submission is chosen.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "2013078067",
+              "timestamp": 1779754248
+            }
+          ],
+          "seenHashes": [
+            "7f13e851227c0ed9046e4af339b89a61fb688e121e39fa3d89f9ad3f6763b95d",
+            "b2bd5b01ec0a75a501730dea44287a5ec69a79ef99036e4c2a053df5d0732b9f"
+          ]
+        }
+      },
+      "title": "Count the Number of Special Characters I"
     },
     "course-schedule": {
       "folder": "solutions/0207-course-schedule",

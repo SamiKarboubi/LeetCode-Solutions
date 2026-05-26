@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/count-the-number-of-special-characters-i/">Count the Number of Special Characters I</a></h2>
+
 <p>You are given a string <code>word</code>. A letter is called <strong>special</strong> if it appears <strong>both</strong> in lowercase and uppercase in <code>word</code>.</p>
 
 <p>Return the number of<em> </em><strong>special</strong> letters in<em> </em><code>word</code>.</p>
@@ -46,3 +48,8 @@
 	<li><code>1 &lt;= word.length &lt;= 50</code></li>
 	<li><code>word</code> consists of only lowercase and uppercase English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **set-hash-map-count** (python3) - [solution.py](solution.py) - 3 ms, 19.2 MB - Both use the same deduplicated set and lowercase hash-map counting with equal runtime and memory, so the more recent submission is chosen.
