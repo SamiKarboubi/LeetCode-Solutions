@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1779885595,
+  "lastSyncTimestamp": 1780076488,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -693,6 +693,45 @@
         }
       },
       "title": "Count the Number of Special Characters I"
+    },
+    "count-the-number-of-special-characters-ii": {
+      "folder": "solutions/3405-count-the-number-of-special-characters-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f0126b10f711724e74a62a7e58cd9c58425544f50050fe80b435d83e8e77efb4",
+              "memoryLabel": "21.5 MB",
+              "memoryMb": 21.5,
+              "name": "single-pass-state-hash-map",
+              "path": "solutions/3405-count-the-number-of-special-characters-ii/single-pass-state-hash-map.py",
+              "reason": "Same one-pass hash map state machine; 2014576971 is about 17% faster and reads more clearly with precomputed character checks.",
+              "runtimeLabel": "475 ms",
+              "runtimeMs": 475,
+              "submissionId": "2014576971",
+              "timestamp": 1779886164
+            },
+            {
+              "hash": "c3c00e180f5ca5b918cd02ae29059900a272b4e89798f53451b8744d9d9e4442",
+              "memoryLabel": "21.2 MB",
+              "memoryMb": 21.2,
+              "name": "first-upper-last-lower-index",
+              "path": "solutions/3405-count-the-number-of-special-characters-ii/first-upper-last-lower-index.py",
+              "reason": "Only submission using two index maps (last lowercase index, first uppercase index), a distinct approach.",
+              "runtimeLabel": "240 ms",
+              "runtimeMs": 240,
+              "submissionId": "2014915370",
+              "timestamp": 1779911586
+            }
+          ],
+          "seenHashes": [
+            "004654b715a6bd1977a42f180d0b033c544567f61960a927a95841cf106faa15",
+            "f0126b10f711724e74a62a7e58cd9c58425544f50050fe80b435d83e8e77efb4",
+            "c3c00e180f5ca5b918cd02ae29059900a272b4e89798f53451b8744d9d9e4442"
+          ]
+        }
+      },
+      "title": "Count the Number of Special Characters II"
     },
     "course-schedule": {
       "folder": "solutions/0207-course-schedule",

@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/count-the-number-of-special-characters-ii/">Count the Number of Special Characters II</a></h2>
+
 <p>You are given a string <code>word</code>. A letter&nbsp;<code>c</code> is called <strong>special</strong> if it appears <strong>both</strong> in lowercase and uppercase in <code>word</code>, and <strong>every</strong> lowercase occurrence of <code>c</code> appears before the <strong>first</strong> uppercase occurrence of <code>c</code>.</p>
 
 <p>Return the number of<em> </em><strong>special</strong> letters<em> </em>in<em> </em><code>word</code>.</p>
@@ -46,3 +48,9 @@
 	<li><code>1 &lt;= word.length &lt;= 2 * 10<sup>5</sup></code></li>
 	<li><code>word</code> consists of only lowercase and uppercase English letters.</li>
 </ul>
+
+
+## Approaches
+
+- **single-pass-state-hash-map** (python3) - [single-pass-state-hash-map.py](single-pass-state-hash-map.py) - 475 ms, 21.5 MB - Same one-pass hash map state machine; 2014576971 is about 17% faster and reads more clearly with precomputed character checks.
+- **first-upper-last-lower-index** (python3) - [first-upper-last-lower-index.py](first-upper-last-lower-index.py) - 240 ms, 21.2 MB - Only submission using two index maps (last lowercase index, first uppercase index), a distinct approach.
