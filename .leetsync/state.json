@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1780076488,
+  "lastSyncTimestamp": 1791128471,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2188,6 +2188,44 @@
         }
       },
       "title": "Minimum Absolute Difference in BST"
+    },
+    "minimum-element-after-replacement-with-digit-sum": {
+      "folder": "solutions/3606-minimum-element-after-replacement-with-digit-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "5915d0cadcf28801a347187701a39b2dc8fd32a41826599d1c262f467b174700",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "digit-sum-in-place",
+              "path": "solutions/3606-minimum-element-after-replacement-with-digit-sum/digit-sum-in-place.py",
+              "reason": "Only version of this approach that mutates the list with per-element digit sums and then takes min.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "2016651806",
+              "timestamp": 1780076489
+            },
+            {
+              "hash": "5f872cff9fe778598ef0b4b93fcb97cd18513856713cb440e6cf6d52c792cc37",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "digit-sum-running-min",
+              "path": "solutions/3606-minimum-element-after-replacement-with-digit-sum/digit-sum-running-min.py",
+              "reason": "Computes digit sums while tracking a running minimum, avoiding mutation of the input and running faster.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "2016670375",
+              "timestamp": 1780077792
+            }
+          ],
+          "seenHashes": [
+            "5915d0cadcf28801a347187701a39b2dc8fd32a41826599d1c262f467b174700",
+            "5f872cff9fe778598ef0b4b93fcb97cd18513856713cb440e6cf6d52c792cc37"
+          ]
+        }
+      },
+      "title": "Minimum Element After Replacement With Digit Sum"
     },
     "minimum-genetic-mutation": {
       "folder": "solutions/0433-minimum-genetic-mutation",

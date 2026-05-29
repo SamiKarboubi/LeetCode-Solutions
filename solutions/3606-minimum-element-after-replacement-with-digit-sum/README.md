@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/">Minimum Element After Replacement With Digit Sum</a></h2>
+
 <p>You are given an integer array <code>nums</code>.</p>
 
 <p>You replace each element in <code>nums</code> with the <strong>sum</strong> of its digits.</p>
@@ -48,3 +50,9 @@
 	<li><code>1 &lt;= nums.length &lt;= 100</code></li>
 	<li><code>1 &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **digit-sum-in-place** (python3) - [digit-sum-in-place.py](digit-sum-in-place.py) - 7 ms, 19.3 MB - Only version of this approach that mutates the list with per-element digit sums and then takes min.
+- **digit-sum-running-min** (python3) - [digit-sum-running-min.py](digit-sum-running-min.py) - 3 ms, 19.1 MB - Computes digit sums while tracking a running minimum, avoiding mutation of the input and running faster.
