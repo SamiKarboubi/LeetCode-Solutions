@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/valid-parenthesis-string/">Valid Parenthesis String</a></h2>
+
 <p>Given a string <code>s</code> containing only three types of characters: <code>&#39;(&#39;</code>, <code>&#39;)&#39;</code> and <code>&#39;*&#39;</code>, return <code>true</code> <em>if</em> <code>s</code> <em>is <strong>valid</strong></em>.</p>
 
 <p>The following rules define a <strong>valid</strong> string:</p>
@@ -45,3 +47,8 @@
 	<li><code>1 &lt;= s.length &lt;= 100</code></li>
 	<li><code>s[i]</code> is <code>&#39;(&#39;</code>, <code>&#39;)&#39;</code> or <code>&#39;*&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 4 ms, 19.3 MB - Only submission.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791128471,
+  "lastSyncTimestamp": 1791198292,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3920,6 +3920,31 @@
         }
       },
       "title": "Valid Parentheses"
+    },
+    "valid-parenthesis-string": {
+      "folder": "solutions/0678-valid-parenthesis-string",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ec2cf43eb40b4cc538907d7809d3c87322012640c22ede33bae742ec95f4d942",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0678-valid-parenthesis-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "4 ms",
+              "runtimeMs": 4,
+              "submissionId": "2162258503",
+              "timestamp": 1791128472
+            }
+          ],
+          "seenHashes": [
+            "ec2cf43eb40b4cc538907d7809d3c87322012640c22ede33bae742ec95f4d942"
+          ]
+        }
+      },
+      "title": "Valid Parenthesis String"
     },
     "validate-binary-search-tree": {
       "folder": "solutions/0098-validate-binary-search-tree",
