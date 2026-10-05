@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791198292,
+  "lastSyncTimestamp": 1791305888,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3191,6 +3191,31 @@
         }
       },
       "title": "Score of a String"
+    },
+    "score-of-parentheses": {
+      "folder": "solutions/0886-score-of-parentheses",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "5161fd485afbc7755e77fd8079d1fe5540ba214bcaf4feb385307fda93a33c5e",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "solution",
+              "path": "solutions/0886-score-of-parentheses/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2163044989",
+              "timestamp": 1791198293
+            }
+          ],
+          "seenHashes": [
+            "5161fd485afbc7755e77fd8079d1fe5540ba214bcaf4feb385307fda93a33c5e"
+          ]
+        }
+      },
+      "title": "Score of Parentheses"
     },
     "search-a-2d-matrix": {
       "folder": "solutions/0074-search-a-2d-matrix",

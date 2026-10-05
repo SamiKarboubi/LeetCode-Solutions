@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/score-of-parentheses/">Score of Parentheses</a></h2>
+
 <p>Given a balanced parentheses string <code>s</code>, return <em>the <strong>score</strong> of the string</em>.</p>
 
 <p>The <strong>score</strong> of a balanced parentheses string is based on the following rule:</p>
@@ -38,3 +40,8 @@
 	<li><code>s</code> consists of only <code>&#39;(&#39;</code> and <code>&#39;)&#39;</code>.</li>
 	<li><code>s</code> is a balanced parentheses string.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.1 MB - Only submission.
