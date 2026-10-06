@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791305888,
+  "lastSyncTimestamp": 1791379955,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2188,6 +2188,31 @@
         }
       },
       "title": "Minimum Absolute Difference in BST"
+    },
+    "minimum-add-to-make-parentheses-valid": {
+      "folder": "solutions/0957-minimum-add-to-make-parentheses-valid",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e4ea7d9cbe838c3c5d3934c541235856ed2a3d5add1d066207abc27ab38c8169",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "solution",
+              "path": "solutions/0957-minimum-add-to-make-parentheses-valid/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2164494746",
+              "timestamp": 1791305889
+            }
+          ],
+          "seenHashes": [
+            "e4ea7d9cbe838c3c5d3934c541235856ed2a3d5add1d066207abc27ab38c8169"
+          ]
+        }
+      },
+      "title": "Minimum Add to Make Parentheses Valid"
     },
     "minimum-element-after-replacement-with-digit-sum": {
       "folder": "solutions/3606-minimum-element-after-replacement-with-digit-sum",

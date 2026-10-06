@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/">Minimum Add to Make Parentheses Valid</a></h2>
+
 <p>A parentheses string is valid if and only if:</p>
 
 <ul>
@@ -36,3 +38,8 @@
 	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
 	<li><code>s[i]</code> is either <code>&#39;(&#39;</code> or <code>&#39;)&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.2 MB - Only submission.
