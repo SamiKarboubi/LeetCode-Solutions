@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/remove-invalid-parentheses/">Remove Invalid Parentheses</a></h2>
+
 <p>Given a string <code>s</code> that contains parentheses and letters, remove the minimum number of invalid parentheses to make the input string valid.</p>
 
 <p>Return <em>a list of <strong>unique strings</strong> that are valid with the minimum number of removals</em>. You may return the answer in <strong>any order</strong>.</p>
@@ -32,3 +34,8 @@
 	<li><code>s</code> consists of lowercase English letters and parentheses <code>&#39;(&#39;</code> and <code>&#39;)&#39;</code>.</li>
 	<li>There will be at most <code>20</code> parentheses in <code>s</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **bfs-level-order** (python3) - [solution.py](solution.py) - 103 ms, 21.1 MB - All three use the same level-order BFS over removals with a validity check; 2165331361 has runtime and memory on par with the others and the simplest validity check (a balance counter).
