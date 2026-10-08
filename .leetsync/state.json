@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791456377,
+  "lastSyncTimestamp": 1791572206,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2855,6 +2855,34 @@
         }
       },
       "title": "Remove Nth Node From End of List"
+    },
+    "remove-outermost-parentheses": {
+      "folder": "solutions/1078-remove-outermost-parentheses",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "4406a2afff074065e70de67147669016cc8a3770d0db2a5cc903e86d12564b40",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "balance-counter",
+              "path": "solutions/1078-remove-outermost-parentheses/solution.py",
+              "reason": "Ties for fastest at 3ms with 19.4MB, and it is the cleanest: a plain for loop with no dead code or commented-out code, unlike 2166244349.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "2166246148",
+              "timestamp": 1791457295
+            }
+          ],
+          "seenHashes": [
+            "42dbd9af7bf4f1e3b00ee26d3e5b076e6191086b220c41749b4a694abbf4baa9",
+            "e2095556994801ac6e07790ac3e1e24f6ae352806001455414236b19371308cb",
+            "4ed07c19d1e86e0b382ec23e403e8c6970f09dd3778c4eef9c6835226493a45d",
+            "4406a2afff074065e70de67147669016cc8a3770d0db2a5cc903e86d12564b40"
+          ]
+        }
+      },
+      "title": "Remove Outermost Parentheses"
     },
     "reverse-bits": {
       "folder": "solutions/0190-reverse-bits",

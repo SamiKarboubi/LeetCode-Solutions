@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/remove-outermost-parentheses/">Remove Outermost Parentheses</a></h2>
+
 <p>A valid parentheses string is either empty <code>&quot;&quot;</code>, <code>&quot;(&quot; + A + &quot;)&quot;</code>, or <code>A + B</code>, where <code>A</code> and <code>B</code> are valid parentheses strings, and <code>+</code> represents string concatenation.</p>
 
 <ul>
@@ -49,3 +51,8 @@ After removing outer parentheses of each part, this is &quot;&quot; + &quot;&quo
 	<li><code>s[i]</code> is either <code>&#39;(&#39;</code> or <code>&#39;)&#39;</code>.</li>
 	<li><code>s</code> is a valid parentheses string.</li>
 </ul>
+
+
+## Approaches
+
+- **balance-counter** (python3) - [solution.py](solution.py) - 3 ms, 19.4 MB - Ties for fastest at 3ms with 19.4MB, and it is the cleanest: a plain for loop with no dead code or commented-out code, unlike 2166244349.
