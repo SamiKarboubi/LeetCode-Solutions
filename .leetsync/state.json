@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791572206,
+  "lastSyncTimestamp": 1791651190,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2289,6 +2289,31 @@
         }
       },
       "title": "Minimum Genetic Mutation"
+    },
+    "minimum-insertions-to-balance-a-parentheses-string": {
+      "folder": "solutions/1648-minimum-insertions-to-balance-a-parentheses-string",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "11e42c18bef5672c32c46e5605a527f6e65ac0564f71bd08dff2e26b38b81c1b",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "solution",
+              "path": "solutions/1648-minimum-insertions-to-balance-a-parentheses-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "59 ms",
+              "runtimeMs": 59,
+              "submissionId": "2167610383",
+              "timestamp": 1791572207
+            }
+          ],
+          "seenHashes": [
+            "11e42c18bef5672c32c46e5605a527f6e65ac0564f71bd08dff2e26b38b81c1b"
+          ]
+        }
+      },
+      "title": "Minimum Insertions to Balance a Parentheses String"
     },
     "minimum-size-subarray-sum": {
       "folder": "solutions/0209-minimum-size-subarray-sum",
