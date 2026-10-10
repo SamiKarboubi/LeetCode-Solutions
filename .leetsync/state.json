@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791651190,
+  "lastSyncTimestamp": 1791719105,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2341,6 +2341,31 @@
         }
       },
       "title": "Minimum Size Subarray Sum"
+    },
+    "minimum-sum-of-squared-difference": {
+      "folder": "solutions/2418-minimum-sum-of-squared-difference",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "aeb3737e3703e8385cc6aee3db0113fde346845e07ad0e91a5624ee1ef3f559d",
+              "memoryLabel": "37.8 MB",
+              "memoryMb": 37.8,
+              "name": "solution",
+              "path": "solutions/2418-minimum-sum-of-squared-difference/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "155 ms",
+              "runtimeMs": 155,
+              "submissionId": "2168450390",
+              "timestamp": 1791651191
+            }
+          ],
+          "seenHashes": [
+            "aeb3737e3703e8385cc6aee3db0113fde346845e07ad0e91a5624ee1ef3f559d"
+          ]
+        }
+      },
+      "title": "Minimum Sum of Squared Difference"
     },
     "minimum-window-substring": {
       "folder": "solutions/0076-minimum-window-substring",
