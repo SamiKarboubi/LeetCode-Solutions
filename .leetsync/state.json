@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791719105,
+  "lastSyncTimestamp": 1791880890,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3637,6 +3637,33 @@
         }
       },
       "title": "Subtree of Another Tree"
+    },
+    "sum-of-squares-of-special-elements": {
+      "folder": "solutions/2844-sum-of-squares-of-special-elements-",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "1c15e8e9cf922b088ecfdbcd59fcfc177968a990e8313e0fe3e22cea3887588a",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "index-divisibility-loop",
+              "path": "solutions/2844-sum-of-squares-of-special-elements-/solution.py",
+              "reason": "All three iterate indices and sum squares where n is divisible by i+1; 2169225133 has the best runtime (0 ms), is as clear as the others, and is the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2169225133",
+              "timestamp": 1791719387
+            }
+          ],
+          "seenHashes": [
+            "031b2745548f003dce86909b158cae18c1e830804c5fbb501d5ec5f67c1592c1",
+            "f8e7f05296e67387b34d14d668069073863c56a378c6c111ce2ccb7bfeadd5da",
+            "1c15e8e9cf922b088ecfdbcd59fcfc177968a990e8313e0fe3e22cea3887588a"
+          ]
+        }
+      },
+      "title": "Sum of Squares of Special Elements "
     },
     "sum-root-to-leaf-numbers": {
       "folder": "solutions/0129-sum-root-to-leaf-numbers",
