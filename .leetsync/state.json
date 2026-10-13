@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1791880890,
+  "lastSyncTimestamp": 1792013786,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1955,6 +1955,32 @@
         }
       },
       "title": "Managers with at Least 5 Direct Reports"
+    },
+    "maximum-alternating-sum-of-squares": {
+      "folder": "solutions/4078-maximum-alternating-sum-of-squares",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "5475f1910c74d41b11fdf4f7bed903a2e3501235df2cf033199360d52ed1e318",
+              "memoryLabel": "32.7 MB",
+              "memoryMb": 32.7,
+              "name": "sort-and-pair",
+              "path": "solutions/4078-maximum-alternating-sum-of-squares/solution.py",
+              "reason": "Both sort by magnitude and sum the squared top half minus the bottom half; 2171003133 is faster (154 ms vs 186 ms) and much more concise.",
+              "runtimeLabel": "154 ms",
+              "runtimeMs": 154,
+              "submissionId": "2171003133",
+              "timestamp": 1791881483
+            }
+          ],
+          "seenHashes": [
+            "f2ddffc277172db1c04a9cb51c3b983cebc00a5da5e1e114d14d7b466f5b2886",
+            "5475f1910c74d41b11fdf4f7bed903a2e3501235df2cf033199360d52ed1e318"
+          ]
+        }
+      },
+      "title": "Maximum Alternating Sum of Squares"
     },
     "maximum-depth-of-binary-tree": {
       "folder": "solutions/0104-maximum-depth-of-binary-tree",

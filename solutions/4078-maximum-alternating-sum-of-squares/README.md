@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximum-alternating-sum-of-squares/">Maximum Alternating Sum of Squares</a></h2>
+
 <p>You are given an integer array <code>nums</code>. You may <strong>rearrange the elements</strong> in any order.</p>
 
 <p>The <strong>alternating score</strong> of an array <code>arr</code> is defined as:</p>
@@ -48,3 +50,8 @@
 	<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
 	<li><code>-4 * 10<sup>4</sup> &lt;= nums[i] &lt;= 4 * 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **sort-and-pair** (python3) - [solution.py](solution.py) - 154 ms, 32.7 MB - Both sort by magnitude and sum the squared top half minus the bottom half; 2171003133 is faster (154 ms vs 186 ms) and much more concise.
