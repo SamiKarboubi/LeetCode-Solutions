@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximize-sum-of-squares-of-digits/">Maximize Sum of Squares of Digits</a></h2>
+
 <p>You are given two <strong>positive</strong> integers <code>num</code> and <code>sum</code>.</p>
 
 <p>A positive integer <code>n</code> is <strong>good</strong> if it satisfies both of the following:</p>
@@ -70,3 +72,8 @@
 	<li><code>1 &lt;= num &lt;= 2 * 10<sup>5</sup></code></li>
 	<li><code>1 &lt;= sum &lt;= 2 * 10<sup>6</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 3 ms, 20.9 MB - Only submission.

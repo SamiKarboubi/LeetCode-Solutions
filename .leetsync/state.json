@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792013786,
+  "lastSyncTimestamp": 1792091738,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1955,6 +1955,31 @@
         }
       },
       "title": "Managers with at Least 5 Direct Reports"
+    },
+    "maximize-sum-of-squares-of-digits": {
+      "folder": "solutions/4084-maximize-sum-of-squares-of-digits",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "0335a2667c19b6c2f8c3f1dd81628ea37c6efa0ad1a7c9204d4a7197d145f17d",
+              "memoryLabel": "20.9 MB",
+              "memoryMb": 20.9,
+              "name": "solution",
+              "path": "solutions/4084-maximize-sum-of-squares-of-digits/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "2172535055",
+              "timestamp": 1792013787
+            }
+          ],
+          "seenHashes": [
+            "0335a2667c19b6c2f8c3f1dd81628ea37c6efa0ad1a7c9204d4a7197d145f17d"
+          ]
+        }
+      },
+      "title": "Maximize Sum of Squares of Digits"
     },
     "maximum-alternating-sum-of-squares": {
       "folder": "solutions/4078-maximum-alternating-sum-of-squares",
