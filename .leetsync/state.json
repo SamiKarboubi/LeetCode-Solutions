@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792091738,
+  "lastSyncTimestamp": 1792182052,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3663,6 +3663,31 @@
         }
       },
       "title": "Sqrt(x)"
+    },
+    "subarrays-distinct-element-sum-of-squares-i": {
+      "folder": "solutions/3163-subarrays-distinct-element-sum-of-squares-i",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "94067dc38c4e3efb6841a57dca19983b5857de3c15256a7b7536aca47e7ddd54",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "solution",
+              "path": "solutions/3163-subarrays-distinct-element-sum-of-squares-i/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "115 ms",
+              "runtimeMs": 115,
+              "submissionId": "2173338899",
+              "timestamp": 1792091739
+            }
+          ],
+          "seenHashes": [
+            "94067dc38c4e3efb6841a57dca19983b5857de3c15256a7b7536aca47e7ddd54"
+          ]
+        }
+      },
+      "title": "Subarrays Distinct Element Sum of Squares I"
     },
     "subtree-of-another-tree": {
       "folder": "solutions/0572-subtree-of-another-tree",
