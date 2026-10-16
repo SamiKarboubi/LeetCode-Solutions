@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792182052,
+  "lastSyncTimestamp": 1792228945,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3663,6 +3663,31 @@
         }
       },
       "title": "Sqrt(x)"
+    },
+    "subarray-sum-equals-k": {
+      "folder": "solutions/0560-subarray-sum-equals-k",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "84f5db9851825df8eec1aae1d366744c95329f4df12fac02bfd1068e4e49beba",
+              "memoryLabel": "21.9 MB",
+              "memoryMb": 21.9,
+              "name": "solution",
+              "path": "solutions/0560-subarray-sum-equals-k/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "32 ms",
+              "runtimeMs": 32,
+              "submissionId": "2174146248",
+              "timestamp": 1792182053
+            }
+          ],
+          "seenHashes": [
+            "84f5db9851825df8eec1aae1d366744c95329f4df12fac02bfd1068e4e49beba"
+          ]
+        }
+      },
+      "title": "Subarray Sum Equals K"
     },
     "subarrays-distinct-element-sum-of-squares-i": {
       "folder": "solutions/3163-subarrays-distinct-element-sum-of-squares-i",
