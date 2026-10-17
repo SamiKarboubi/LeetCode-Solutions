@@ -15,4 +15,4 @@ class Solution:
             if len(result) >= k:
                 break
 
-        return result
+        return result[:k]

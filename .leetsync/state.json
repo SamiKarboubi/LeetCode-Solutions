@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792228945,
+  "lastSyncTimestamp": 1792396551,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3912,6 +3912,45 @@
         }
       },
       "title": "Text Justification"
+    },
+    "top-k-frequent-elements": {
+      "folder": "solutions/0347-top-k-frequent-elements",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8aa5a1474e38c96f2cf8c60ccbb19c090621a87c693b2a789ee4e9dab472e038",
+              "memoryLabel": "22.9 MB",
+              "memoryMb": 22.9,
+              "name": "hash-map-sort",
+              "path": "solutions/0347-top-k-frequent-elements/hash-map-sort.py",
+              "reason": "Only version of the count-then-sort approach, so it is the best by default.",
+              "runtimeLabel": "4 ms",
+              "runtimeMs": 4,
+              "submissionId": "2174441343",
+              "timestamp": 1792228946
+            },
+            {
+              "hash": "4a4d0988ee3dbf34003ec5b0ffdb4a51abfed19434194be7e28092be6ace34e0",
+              "memoryLabel": "24.7 MB",
+              "memoryMb": 24.7,
+              "name": "bucket-sort",
+              "path": "solutions/0347-top-k-frequent-elements/bucket-sort.py",
+              "reason": "Both use the same bucket sort; 2174461155 slices the result to k, which keeps it correct, while 2174462114 omits the slice and can return more than k elements, and the runtime gap is within noise.",
+              "runtimeLabel": "12 ms",
+              "runtimeMs": 12,
+              "submissionId": "2174461155",
+              "timestamp": 1792231063
+            }
+          ],
+          "seenHashes": [
+            "8aa5a1474e38c96f2cf8c60ccbb19c090621a87c693b2a789ee4e9dab472e038",
+            "4a4d0988ee3dbf34003ec5b0ffdb4a51abfed19434194be7e28092be6ace34e0",
+            "4aee8dd50e1f896b463ce80ad3d996b7b4ee120e5cdb6012e364c5183a5dcd8d"
+          ]
+        }
+      },
+      "title": "Top K Frequent Elements"
     },
     "trapping-rain-water": {
       "folder": "solutions/0042-trapping-rain-water",

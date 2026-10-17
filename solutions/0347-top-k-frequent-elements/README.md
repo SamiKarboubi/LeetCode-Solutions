@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/top-k-frequent-elements/">Top K Frequent Elements</a></h2>
+
 <p>Given an integer array <code>nums</code> and an integer <code>k</code>, return <em>the</em> <code>k</code> <em>most frequent elements</em>. You may return the answer in <strong>any order</strong>.</p>
 
 <p>&nbsp;</p>
@@ -37,3 +39,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Your algorithm&#39;s time complexity must be better than <code>O(n log n)</code>, where n is the array&#39;s size.</p>
+
+
+## Approaches
+
+- **hash-map-sort** (python3) - [hash-map-sort.py](hash-map-sort.py) - 4 ms, 22.9 MB - Only version of the count-then-sort approach, so it is the best by default.
+- **bucket-sort** (python3) - [bucket-sort.py](bucket-sort.py) - 12 ms, 24.7 MB - Both use the same bucket sort; 2174461155 slices the result to k, which keeps it correct, while 2174462114 omits the slice and can return more than k elements, and the runtime gap is within noise.
