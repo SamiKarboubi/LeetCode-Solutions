@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792396551,
+  "lastSyncTimestamp": 1792401210,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -929,6 +929,31 @@
         }
       },
       "title": "Find Peak Element"
+    },
+    "find-target-indices-after-sorting-array": {
+      "folder": "solutions/2210-find-target-indices-after-sorting-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "df09f5817e7bc7e30f6f301bb5703a2405a5422a87ee85c3ab17fe29722247e1",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "solution",
+              "path": "solutions/2210-find-target-indices-after-sorting-array/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2176028563",
+              "timestamp": 1792396552
+            }
+          ],
+          "seenHashes": [
+            "df09f5817e7bc7e30f6f301bb5703a2405a5422a87ee85c3ab17fe29722247e1"
+          ]
+        }
+      },
+      "title": "Find Target Indices After Sorting Array"
     },
     "find-the-index-of-the-first-occurrence-in-a-string": {
       "folder": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string",
