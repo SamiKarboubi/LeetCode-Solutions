@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792401210,
+  "lastSyncTimestamp": 1792495818,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -758,6 +758,33 @@
         }
       },
       "title": "Course Schedule"
+    },
+    "daily-temperatures": {
+      "folder": "solutions/0739-daily-temperatures",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f1a506345d068a13d2ac06922b3ce210db952d7e421581fff9981326a06ba1d7",
+              "memoryLabel": "27.8 MB",
+              "memoryMb": 27.8,
+              "name": "monotonic-stack",
+              "path": "solutions/0739-daily-temperatures/solution.py",
+              "reason": "All three use the same monotonic decreasing stack; 2176081542 is the simplest, cleanest and fastest (92 ms, 27.8 MB) with no unnecessary tricks.",
+              "runtimeLabel": "92 ms",
+              "runtimeMs": 92,
+              "submissionId": "2176081542",
+              "timestamp": 1792401597
+            }
+          ],
+          "seenHashes": [
+            "213e22d2f832489b302b31711f2eecd48e2da2c07803a28916c45556c7ee8588",
+            "dcd7407f6c76fba00d8fcdf2d372aefec3d873db34bca63d1511b0b422879f16",
+            "f1a506345d068a13d2ac06922b3ce210db952d7e421581fff9981326a06ba1d7"
+          ]
+        }
+      },
+      "title": "Daily Temperatures"
     },
     "design-add-and-search-words-data-structure": {
       "folder": "solutions/0211-design-add-and-search-words-data-structure",
