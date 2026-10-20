@@ -6,15 +6,20 @@
 import heapq
 class Solution:
     def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
-        heap = [(node.val,i,node) for i, node in enumerate(lists) if node]
-        heapq.heapify(heap)
-        dummy = tail = ListNode()
+        compteur = 0
+        heap = []
+        dummy = ListNode()
+        for head in lists:
+            compteur += 1
+            if head:
+                heapq.heappush(heap,(head.val,compteur,head))
+        last_node = dummy
         while heap:
-            _, i, node = heap[0]
-            tail.next = node
-            tail = node
-            if node.next:
-                heapq.heapreplace(heap,(node.next.val,i,node.next))
-            else:
-                heapq.heappop(heap)
+            compteur += 1
+            _, _ , head = heapq.heappop(heap)
+            if head.next is not None:
+                next_node = head.next
+                heapq.heappush(heap,(next_node.val,compteur,next_node))
+            last_node.next = head
+            last_node = head
         return dummy.next

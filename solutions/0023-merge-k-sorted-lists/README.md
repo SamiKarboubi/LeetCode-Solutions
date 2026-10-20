@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/merge-k-sorted-lists/">Merge k Sorted Lists</a></h2>
+
 <p>You are given an array of <code>k</code> linked-lists <code>lists</code>, each linked-list is sorted in ascending order.</p>
 
 <p><em>Merge all the linked-lists into one sorted linked-list and return it.</em></p>
@@ -43,3 +45,8 @@ merging them into one sorted linked list:
 	<li><code>lists[i]</code> is sorted in <strong>ascending order</strong>.</li>
 	<li>The sum of <code>lists[i].length</code> will not exceed <code>10<sup>4</sup></code>.</li>
 </ul>
+
+
+## Approaches
+
+- **min-heap** (python3) - [solution.py](solution.py) - 10 ms, 23.2 MB - Both use a min-heap merge with equivalent complexity; 2177012836 is marginally faster (10ms vs 11ms) and its counter-based tie-breaking is clear, though 2177021713 is more concise, so the difference is within timing noise and the faster submission is chosen.

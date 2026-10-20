@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792495818,
+  "lastSyncTimestamp": 1792573170,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2154,6 +2154,32 @@
         }
       },
       "title": "Merge Intervals"
+    },
+    "merge-k-sorted-lists": {
+      "folder": "solutions/0023-merge-k-sorted-lists",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a2d555779e2e58a9e53865647aecc3f38d8ac471209245b1e545fdfff7782583",
+              "memoryLabel": "23.2 MB",
+              "memoryMb": 23.2,
+              "name": "min-heap",
+              "path": "solutions/0023-merge-k-sorted-lists/solution.py",
+              "reason": "Both use a min-heap merge with equivalent complexity; 2177012836 is marginally faster (10ms vs 11ms) and its counter-based tie-breaking is clear, though 2177021713 is more concise, so the difference is within timing noise and the faster submission is chosen.",
+              "runtimeLabel": "10 ms",
+              "runtimeMs": 10,
+              "submissionId": "2177012836",
+              "timestamp": 1792495819
+            }
+          ],
+          "seenHashes": [
+            "a2d555779e2e58a9e53865647aecc3f38d8ac471209245b1e545fdfff7782583",
+            "0a33bb41a38dff20b941ff77da70a3ad3156fca7d72aec83e1f92d28c813ea10"
+          ]
+        }
+      },
+      "title": "Merge k Sorted Lists"
     },
     "merge-sorted-array": {
       "folder": "solutions/0088-merge-sorted-array",
