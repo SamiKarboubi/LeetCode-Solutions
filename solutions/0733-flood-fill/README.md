@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/flood-fill/">Flood Fill</a></h2>
+
 <p>You are given an image represented by an <code>m x n</code> grid of integers <code>image</code>, where <code>image[i][j]</code> represents the pixel value of the image. You are also given three integers <code>sr</code>, <code>sc</code>, and <code>color</code>. Your task is to perform a <strong>flood fill</strong> on the image starting from the pixel <code>image[sr][sc]</code>.</p>
 
 <p>To perform a <strong>flood fill</strong>:</p>
@@ -51,3 +53,8 @@
 	<li><code>0 &lt;= sr &lt; m</code></li>
 	<li><code>0 &lt;= sc &lt; n</code></li>
 </ul>
+
+
+## Approaches
+
+- **dfs-recursion** (python3) - [solution.py](solution.py) - 1 ms, 20.1 MB - Same recursive DFS fill; 2177890888 is faster and clearer with the early return when the colors already match.

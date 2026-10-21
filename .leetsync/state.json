@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792582093,
+  "lastSyncTimestamp": 1792662067,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1088,6 +1088,32 @@
         }
       },
       "title": "Flatten Binary Tree to Linked List"
+    },
+    "flood-fill": {
+      "folder": "solutions/0733-flood-fill",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e9c11a099a71e07218cacdebe7076876fc200b44aa46295db32c9afa0c8c9b92",
+              "memoryLabel": "20.1 MB",
+              "memoryMb": 20.1,
+              "name": "dfs-recursion",
+              "path": "solutions/0733-flood-fill/solution.py",
+              "reason": "Same recursive DFS fill; 2177890888 is faster and clearer with the early return when the colors already match.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2177890888",
+              "timestamp": 1792582465
+            }
+          ],
+          "seenHashes": [
+            "68bde6db52a4a31b3fce684d1007aedded6692c2eb2740dc9d11190d55b83450",
+            "e9c11a099a71e07218cacdebe7076876fc200b44aa46295db32c9afa0c8c9b92"
+          ]
+        }
+      },
+      "title": "Flood Fill"
     },
     "gas-station": {
       "folder": "solutions/0134-gas-station",
