@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792573170,
+  "lastSyncTimestamp": 1792582093,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -906,6 +906,44 @@
         }
       },
       "title": "Find First and Last Position of Element in Sorted Array"
+    },
+    "find-if-path-exists-in-graph": {
+      "folder": "solutions/2121-find-if-path-exists-in-graph",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8859e921828f39fa15b3665120070ec86022ab956f123de1d2b1826ff79d7644",
+              "memoryLabel": "97.1 MB",
+              "memoryMb": 97.1,
+              "name": "dfs-iterative",
+              "path": "solutions/2121-find-if-path-exists-in-graph/dfs-iterative.py",
+              "reason": "Only version using an explicit stack (pop) for depth-first traversal, so it is the best of this approach by default.",
+              "runtimeLabel": "356 ms",
+              "runtimeMs": 356,
+              "submissionId": "2177782970",
+              "timestamp": 1792573171
+            },
+            {
+              "hash": "c939f5f0dbcfc9b9cce6521484f74472a5bc1cd01a0f33a18df5b3d1e2977223",
+              "memoryLabel": "96.2 MB",
+              "memoryMb": 96.2,
+              "name": "bfs-iterative",
+              "path": "solutions/2121-find-if-path-exists-in-graph/bfs-iterative.py",
+              "reason": "Only version using a queue (popleft) for breadth-first traversal, so it is the best of this approach by default.",
+              "runtimeLabel": "281 ms",
+              "runtimeMs": 281,
+              "submissionId": "2177788593",
+              "timestamp": 1792573650
+            }
+          ],
+          "seenHashes": [
+            "8859e921828f39fa15b3665120070ec86022ab956f123de1d2b1826ff79d7644",
+            "c939f5f0dbcfc9b9cce6521484f74472a5bc1cd01a0f33a18df5b3d1e2977223"
+          ]
+        }
+      },
+      "title": "Find if Path Exists in Graph"
     },
     "find-k-pairs-with-smallest-sums": {
       "folder": "solutions/0373-find-k-pairs-with-smallest-sums",
