@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/max-area-of-island/">Max Area of Island</a></h2>
+
 <p>You are given an <code>m x n</code> binary matrix <code>grid</code>. An island is a group of <code>1</code>&#39;s (representing land) connected <strong>4-directionally</strong> (horizontal or vertical.) You may assume all four edges of the grid are surrounded by water.</p>
 
 <p>The <strong>area</strong> of an island is the number of cells with a value <code>1</code> in the island.</p>
@@ -29,3 +31,9 @@
 	<li><code>1 &lt;= m, n &lt;= 50</code></li>
 	<li><code>grid[i][j]</code> is either <code>0</code> or <code>1</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **dfs-visited-set** (python3) - [dfs-visited-set.py](dfs-visited-set.py) - 34 ms, 23.6 MB - Only version using a separate visited set for DFS; it is the sole candidate for this approach.
+- **dfs-in-place-marking** (python3) - [dfs-in-place-marking.py](dfs-in-place-marking.py) - 21 ms, 20.6 MB - Same in-place grid-marking DFS; 2178696211 is fastest (21ms) and cleanest, with no unused visited set and a clear nonzero check in the loop.

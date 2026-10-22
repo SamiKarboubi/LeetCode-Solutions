@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792662067,
+  "lastSyncTimestamp": 1792767294,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2071,6 +2071,46 @@
         }
       },
       "title": "Managers with at Least 5 Direct Reports"
+    },
+    "max-area-of-island": {
+      "folder": "solutions/0695-max-area-of-island",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "14b0d00854ddd5ff255c732f99b1d707d9916791b1ea89f9b19cea372a2772e1",
+              "memoryLabel": "23.6 MB",
+              "memoryMb": 23.6,
+              "name": "dfs-visited-set",
+              "path": "solutions/0695-max-area-of-island/dfs-visited-set.py",
+              "reason": "Only version using a separate visited set for DFS; it is the sole candidate for this approach.",
+              "runtimeLabel": "34 ms",
+              "runtimeMs": 34,
+              "submissionId": "2178694491",
+              "timestamp": 1792662068
+            },
+            {
+              "hash": "17c27d6a257539b4a361d28be261370e9002088ff12b1d25cfdc70ff84e8c870",
+              "memoryLabel": "20.6 MB",
+              "memoryMb": 20.6,
+              "name": "dfs-in-place-marking",
+              "path": "solutions/0695-max-area-of-island/dfs-in-place-marking.py",
+              "reason": "Same in-place grid-marking DFS; 2178696211 is fastest (21ms) and cleanest, with no unused visited set and a clear nonzero check in the loop.",
+              "runtimeLabel": "21 ms",
+              "runtimeMs": 21,
+              "submissionId": "2178696211",
+              "timestamp": 1792662232
+            }
+          ],
+          "seenHashes": [
+            "14b0d00854ddd5ff255c732f99b1d707d9916791b1ea89f9b19cea372a2772e1",
+            "4c769049687db657e814c56180325f2c1d5b2ada150132c062b07850306a5607",
+            "a1ab1cfc2ddb88543ded2760ddd524b8e77451e9ea9d2edd0949b357650d72d4",
+            "17c27d6a257539b4a361d28be261370e9002088ff12b1d25cfdc70ff84e8c870"
+          ]
+        }
+      },
+      "title": "Max Area of Island"
     },
     "maximize-sum-of-squares-of-digits": {
       "folder": "solutions/4084-maximize-sum-of-squares-of-digits",
