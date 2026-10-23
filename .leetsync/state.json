@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792767294,
+  "lastSyncTimestamp": 1792836231,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3483,6 +3483,32 @@
         }
       },
       "title": "Rotate List"
+    },
+    "rotting-oranges": {
+      "folder": "solutions/1036-rotting-oranges",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "effeefbc3367898db4b4f739f85bcb9d5e55370137544e4bdc2f121ac32e3b20",
+              "memoryLabel": "19 MB",
+              "memoryMb": 19,
+              "name": "bfs-multi-source",
+              "path": "solutions/1036-rotting-oranges/solution.py",
+              "reason": "Both use the same multi-source BFS with a fresh-orange counter; 2179753481 is faster, uses in-place marking instead of an extra set, and has no dead comparison statement.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "2179753481",
+              "timestamp": 1792767691
+            }
+          ],
+          "seenHashes": [
+            "89d6093d50e17075898f59f3d73335550f9a5c770bd58102a4ccf7a31b94e5b6",
+            "effeefbc3367898db4b4f739f85bcb9d5e55370137544e4bdc2f121ac32e3b20"
+          ]
+        }
+      },
+      "title": "Rotting Oranges"
     },
     "same-tree": {
       "folder": "solutions/0100-same-tree",

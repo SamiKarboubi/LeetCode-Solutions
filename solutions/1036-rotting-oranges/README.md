@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/rotting-oranges/">Rotting Oranges</a></h2>
+
 <p>You are given an <code>m x n</code> <code>grid</code> where each cell can have one of three values:</p>
 
 <ul>
@@ -43,3 +45,8 @@
 	<li><code>1 &lt;= m, n &lt;= 10</code></li>
 	<li><code>grid[i][j]</code> is <code>0</code>, <code>1</code>, or <code>2</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **bfs-multi-source** (python3) - [solution.py](solution.py) - 2 ms, 19 MB - Both use the same multi-source BFS with a fresh-orange counter; 2179753481 is faster, uses in-place marking instead of an extra set, and has no dead comparison statement.
