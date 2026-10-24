@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1792836231,
+  "lastSyncTimestamp": 1793564697,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -758,6 +758,32 @@
         }
       },
       "title": "Course Schedule"
+    },
+    "course-schedule-ii": {
+      "folder": "solutions/0210-course-schedule-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "fe320d54d4e9cfc282f4c01b8355725814d4b47f82d31db637c2b17c5432f27b",
+              "memoryLabel": "20 MB",
+              "memoryMb": 20,
+              "name": "kahn-topological-sort",
+              "path": "solutions/0210-course-schedule-ii/solution.py",
+              "reason": "Both use the same BFS Kahn's algorithm with equivalent complexity and similar runtime; 2180329608 is slightly faster and more concise with a single conditional return.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "2180329608",
+              "timestamp": 1792836261
+            }
+          ],
+          "seenHashes": [
+            "02ed2580f495004259cfefee69f5c294e88d1398ca30f66ebec1ed341c754f8d",
+            "fe320d54d4e9cfc282f4c01b8355725814d4b47f82d31db637c2b17c5432f27b"
+          ]
+        }
+      },
+      "title": "Course Schedule II"
     },
     "daily-temperatures": {
       "folder": "solutions/0739-daily-temperatures",
