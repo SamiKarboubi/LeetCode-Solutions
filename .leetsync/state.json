@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1793564697,
+  "lastSyncTimestamp": 1793702666,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2983,6 +2983,31 @@
         }
       },
       "title": "Ransom Note"
+    },
+    "redundant-connection": {
+      "folder": "solutions/0684-redundant-connection",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9967bed6fd10f8b2319897c311bed7af8286244002182713a0fee170caa55142",
+              "memoryLabel": "19.7 MB",
+              "memoryMb": 19.7,
+              "name": "solution",
+              "path": "solutions/0684-redundant-connection/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2187291479",
+              "timestamp": 1793564698
+            }
+          ],
+          "seenHashes": [
+            "9967bed6fd10f8b2319897c311bed7af8286244002182713a0fee170caa55142"
+          ]
+        }
+      },
+      "title": "Redundant Connection"
     },
     "remove-duplicates-from-sorted-array": {
       "folder": "solutions/0026-remove-duplicates-from-sorted-array",
