@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1793702666,
+  "lastSyncTimestamp": 1793797563,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4344,6 +4344,34 @@
         }
       },
       "title": "Uncommon Words from Two Sentences"
+    },
+    "unique-paths": {
+      "folder": "solutions/0062-unique-paths",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "54bb5a57f8f48dfa0567e4e1ef188e3b2712a7fe756498a0949e0e04396de7a8",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "dp-bottom-up",
+              "path": "solutions/0062-unique-paths/solution.py",
+              "reason": "All four are the same 2D-grid bottom-up DP with identical runtime and similar memory; 2188515250 is the simplest and most recent, with no redundant boundary checks.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2188515250",
+              "timestamp": 1793702878
+            }
+          ],
+          "seenHashes": [
+            "098130f1ff3882c4d02ab261d34481f7e584e8abbb4284ed8bcb04210dde244c",
+            "92acf32a9daffe9f3cecd0383e077ba4cf58fd7c9cdc0d828068dd11b819c1e0",
+            "b3e1f5a8cde3a32155191f4f664137a03fd3db817ceb5b14202072a6f24bc03b",
+            "54bb5a57f8f48dfa0567e4e1ef188e3b2712a7fe756498a0949e0e04396de7a8"
+          ]
+        }
+      },
+      "title": "Unique Paths"
     },
     "valid-anagram": {
       "folder": "solutions/0242-valid-anagram",

@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/unique-paths/">Unique Paths</a></h2>
+
 <p>There is a robot on an <code>m x n</code> grid. The robot is initially located at the <strong>top-left corner</strong> (i.e., <code>grid[0][0]</code>). The robot tries to move to the <strong>bottom-right corner</strong> (i.e., <code>grid[m - 1][n - 1]</code>). The robot can only move either down or right at any point in time.</p>
 
 <p>Given the two integers <code>m</code> and <code>n</code>, return <em>the number of possible unique paths that the robot can take to reach the bottom-right corner</em>.</p>
@@ -29,3 +31,8 @@
 <ul>
 	<li><code>1 &lt;= m, n &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **dp-bottom-up** (python3) - [solution.py](solution.py) - 0 ms, 19.2 MB - All four are the same 2D-grid bottom-up DP with identical runtime and similar memory; 2188515250 is the simplest and most recent, with no redundant boundary checks.
