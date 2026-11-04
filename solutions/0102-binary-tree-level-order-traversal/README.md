@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/binary-tree-level-order-traversal/">Binary Tree Level Order Traversal</a></h2>
+
 <p>Given the <code>root</code> of a binary tree, return <em>the level order traversal of its nodes&#39; values</em>. (i.e., from left to right, level by level).</p>
 
 <p>&nbsp;</p>
@@ -29,3 +31,8 @@
 	<li>The number of nodes in the tree is in the range <code>[0, 2000]</code>.</li>
 	<li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>
 </ul>
+
+
+## Approaches
+
+- **bfs-level-order** (python3) - [solution.py](solution.py) - 0 ms, 19.8 MB - All three use the same deque-based BFS in O(n); 2189375167 has the lowest memory, equal runtime, clean level-by-level structure, and is the most recent.

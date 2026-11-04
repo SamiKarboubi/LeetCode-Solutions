@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1793798952,
+  "lastSyncTimestamp": 1793932022,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -253,6 +253,33 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock II"
+    },
+    "binary-tree-level-order-traversal": {
+      "folder": "solutions/0102-binary-tree-level-order-traversal",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f6eb8ff46223513f11b3adb4910eadca45e6252081eff7a6d2f65ca1ab22dec6",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "bfs-level-order",
+              "path": "solutions/0102-binary-tree-level-order-traversal/solution.py",
+              "reason": "All three use the same deque-based BFS in O(n); 2189375167 has the lowest memory, equal runtime, clean level-by-level structure, and is the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2189375167",
+              "timestamp": 1793799741
+            }
+          ],
+          "seenHashes": [
+            "f441084789ea452cca19e10ae4e12d38f103322d3dfad3591cc48f6bb390d12a",
+            "51bc9ae97ee05002413449ee6c31aab06910a83bdf045f81edbdb51604f9a684",
+            "f6eb8ff46223513f11b3adb4910eadca45e6252081eff7a6d2f65ca1ab22dec6"
+          ]
+        }
+      },
+      "title": "Binary Tree Level Order Traversal"
     },
     "binary-tree-right-side-view": {
       "folder": "solutions/0199-binary-tree-right-side-view",
