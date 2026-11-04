@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1793797563,
+  "lastSyncTimestamp": 1793798952,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4579,6 +4579,31 @@
         }
       },
       "title": "Validate Binary Search Tree"
+    },
+    "word-break": {
+      "folder": "solutions/0139-word-break",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8a99e3bfa2a047d3e03ea0ba39875e0bba87000862fb66d5529641102b1c094a",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "solution",
+              "path": "solutions/0139-word-break/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "4 ms",
+              "runtimeMs": 4,
+              "submissionId": "2189354990",
+              "timestamp": 1793797564
+            }
+          ],
+          "seenHashes": [
+            "8a99e3bfa2a047d3e03ea0ba39875e0bba87000862fb66d5529641102b1c094a"
+          ]
+        }
+      },
+      "title": "Word Break"
     },
     "word-ladder": {
       "folder": "solutions/0127-word-ladder",
