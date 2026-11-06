@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1793932022,
+  "lastSyncTimestamp": 1794056605,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1949,6 +1949,31 @@
         }
       },
       "title": "Longest Increasing Subsequence"
+    },
+    "longest-palindrome": {
+      "folder": "solutions/0409-longest-palindrome",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "02a92f2c1ab610c4f938e801eb218c4f6edb318f3edf2ab7af2878b9453eddc1",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "solution",
+              "path": "solutions/0409-longest-palindrome/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "2190429957",
+              "timestamp": 1793932023
+            }
+          ],
+          "seenHashes": [
+            "02a92f2c1ab610c4f938e801eb218c4f6edb318f3edf2ab7af2878b9453eddc1"
+          ]
+        }
+      },
+      "title": "Longest Palindrome"
     },
     "longest-palindromic-substring": {
       "folder": "solutions/0005-longest-palindromic-substring",
