@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794056605,
+  "lastSyncTimestamp": 1794085464,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -838,6 +838,31 @@
         }
       },
       "title": "Daily Temperatures"
+    },
+    "decode-string": {
+      "folder": "solutions/0394-decode-string",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a77d852c8aeb66ecb5886b6bbecf9d5108f604e8a845027de32abfedc89f8b05",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0394-decode-string/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2191273676",
+              "timestamp": 1794056606
+            }
+          ],
+          "seenHashes": [
+            "a77d852c8aeb66ecb5886b6bbecf9d5108f604e8a845027de32abfedc89f8b05"
+          ]
+        }
+      },
+      "title": "Decode String"
     },
     "design-add-and-search-words-data-structure": {
       "folder": "solutions/0211-design-add-and-search-words-data-structure",

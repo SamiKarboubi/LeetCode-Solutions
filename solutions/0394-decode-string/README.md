@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/decode-string/">Decode String</a></h2>
+
 <p>Given an encoded string, return its decoded string.</p>
 
 <p>The encoding rule is: <code>k[encoded_string]</code>, where the <code>encoded_string</code> inside the square brackets is being repeated exactly <code>k</code> times. Note that <code>k</code> is guaranteed to be a positive integer.</p>
@@ -37,3 +39,8 @@
 	<li><code>s</code> is guaranteed to be <strong>a valid</strong> input.</li>
 	<li>All the integers in <code>s</code> are in the range <code>[1, 300]</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Only submission.
