@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794085464,
+  "lastSyncTimestamp": 1794168152,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2727,6 +2727,46 @@
         }
       },
       "title": "Minimum Window Substring"
+    },
+    "next-permutation": {
+      "folder": "solutions/0031-next-permutation",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "728b52bdf5662c6c5d395af3bbaa22fa794bc20690e471de7a1c6d53dd72bcd3",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "pivot-swap-sort-suffix",
+              "path": "solutions/0031-next-permutation/pivot-swap-sort-suffix.py",
+              "reason": "Same O(n log n) approach with equal runtime; 2191578169 uses a clean tuple swap and is the more recent version.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2191578169",
+              "timestamp": 1794085666
+            },
+            {
+              "hash": "297c6ed147950e24fa1a5c798f3823c588c5d5a4e195f9f1f51123f5ba0ced5b",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "pivot-swap-reverse-suffix",
+              "path": "solutions/0031-next-permutation/pivot-swap-reverse-suffix.py",
+              "reason": "Same O(n) two-pointer reverse approach at 0 ms; 2191580517 drops the unused min_next_index initialization and is cleaner.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2191580517",
+              "timestamp": 1794086188
+            }
+          ],
+          "seenHashes": [
+            "3a58241f157cd61bcdbf4442b4d19d2e9cbc22c9404bb39489dfb81d0704a520",
+            "728b52bdf5662c6c5d395af3bbaa22fa794bc20690e471de7a1c6d53dd72bcd3",
+            "94631838af1b382a1e8e82f5a9cdbddebc2f4decb65513c2e798eec868deaf13",
+            "297c6ed147950e24fa1a5c798f3823c588c5d5a4e195f9f1f51123f5ba0ced5b"
+          ]
+        }
+      },
+      "title": "Next Permutation"
     },
     "number-of-1-bits": {
       "folder": "solutions/0191-number-of-1-bits",

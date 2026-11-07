@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/next-permutation/">Next Permutation</a></h2>
+
 <p>A <strong>permutation</strong> of an array of integers is an arrangement of its members into a sequence or linear order.</p>
 
 <ul>
@@ -47,3 +49,9 @@
 	<li><code>1 &lt;= nums.length &lt;= 100</code></li>
 	<li><code>0 &lt;= nums[i] &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **pivot-swap-sort-suffix** (python3) - [pivot-swap-sort-suffix.py](pivot-swap-sort-suffix.py) - 0 ms, 19.2 MB - Same O(n log n) approach with equal runtime; 2191578169 uses a clean tuple swap and is the more recent version.
+- **pivot-swap-reverse-suffix** (python3) - [pivot-swap-reverse-suffix.py](pivot-swap-reverse-suffix.py) - 0 ms, 19.2 MB - Same O(n) two-pointer reverse approach at 0 ms; 2191580517 drops the unused min_next_index initialization and is cleaner.
