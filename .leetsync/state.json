@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794168152,
+  "lastSyncTimestamp": 1794218799,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2290,6 +2290,45 @@
         }
       },
       "title": "Maximum Depth of Binary Tree"
+    },
+    "maximum-points-you-can-obtain-from-cards": {
+      "folder": "solutions/1538-maximum-points-you-can-obtain-from-cards",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "8b3f8b770b4fef294bf4d288d7651fd92fecfb05db7013dc55dd9c6b14d8015e",
+              "memoryLabel": "30.1 MB",
+              "memoryMb": 30.1,
+              "name": "greedy-deque",
+              "path": "solutions/1538-maximum-points-you-can-obtain-from-cards/greedy-deque.py",
+              "reason": "Only version of the greedy deque simulation approach.",
+              "runtimeLabel": "18 ms",
+              "runtimeMs": 18,
+              "submissionId": "2192114414",
+              "timestamp": 1794168153
+            },
+            {
+              "hash": "cdb516b12e16ebcf9c27982f21b1b1df9301fb8311ecf1ba0f0ef378fd8e05ea",
+              "memoryLabel": "30.6 MB",
+              "memoryMb": 30.6,
+              "name": "sliding-window",
+              "path": "solutions/1538-maximum-points-you-can-obtain-from-cards/sliding-window.py",
+              "reason": "Same O(k) running-sum sliding window over the circular array; 2192123240 is slightly faster and uses clean, consistent names.",
+              "runtimeLabel": "14 ms",
+              "runtimeMs": 14,
+              "submissionId": "2192123240",
+              "timestamp": 1794169870
+            }
+          ],
+          "seenHashes": [
+            "8b3f8b770b4fef294bf4d288d7651fd92fecfb05db7013dc55dd9c6b14d8015e",
+            "978f007df91c24d8bc23069b344430ca867444d66652563603b36f73441d81a5",
+            "cdb516b12e16ebcf9c27982f21b1b1df9301fb8311ecf1ba0f0ef378fd8e05ea"
+          ]
+        }
+      },
+      "title": "Maximum Points You Can Obtain from Cards"
     },
     "maximum-subarray": {
       "folder": "solutions/0053-maximum-subarray",

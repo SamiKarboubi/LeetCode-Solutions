@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/">Maximum Points You Can Obtain from Cards</a></h2>
+
 <p>There are several cards <strong>arranged in a row</strong>, and each card has an associated number of points. The points are given in the integer array <code>cardPoints</code>.</p>
 
 <p>In one step, you can take one card from the beginning or from the end of the row. You have to take exactly <code>k</code> cards.</p>
@@ -39,3 +41,9 @@
 	<li><code>1 &lt;= cardPoints[i] &lt;= 10<sup>4</sup></code></li>
 	<li><code>1 &lt;= k &lt;= cardPoints.length</code></li>
 </ul>
+
+
+## Approaches
+
+- **greedy-deque** (python3) - [greedy-deque.py](greedy-deque.py) - 18 ms, 30.1 MB - Only version of the greedy deque simulation approach.
+- **sliding-window** (python3) - [sliding-window.py](sliding-window.py) - 14 ms, 30.6 MB - Same O(k) running-sum sliding window over the circular array; 2192123240 is slightly faster and uses clean, consistent names.
