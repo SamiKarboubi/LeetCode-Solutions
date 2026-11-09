@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/clone-graph/">Clone Graph</a></h2>
+
 <p>Given a reference of a node in a <strong><a href="https://en.wikipedia.org/wiki/Connectivity_(graph_theory)#Connected_graph" target="_blank">connected</a></strong> undirected graph.</p>
 
 <p>Return a <a href="https://en.wikipedia.org/wiki/Object_copying#Deep_copy" target="_blank"><strong>deep copy</strong></a> (clone) of the graph.</p>
@@ -60,3 +62,8 @@ class Node {
 	<li>There are no repeated edges and no self-loops in the graph.</li>
 	<li>The Graph is connected and all nodes can be visited starting from the given node.</li>
 </ul>
+
+
+## Approaches
+
+- **bfs-hash-map** (python3) - [solution.py](solution.py) - 55 ms, 19.5 MB - Both use the same BFS with a hash map from original to cloned nodes; 2192727978 is cleaner (initializes the start node directly, no trailing whitespace or duplicate node creation) with equivalent runtime and slightly lower memory.
