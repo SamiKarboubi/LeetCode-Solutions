@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794218799,
+  "lastSyncTimestamp": 1794252319,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3113,6 +3113,34 @@
         }
       },
       "title": "Product of Array Except Self"
+    },
+    "random-pick-with-weight": {
+      "folder": "solutions/0912-random-pick-with-weight",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e276e10c2627e3ed37dd9b7a3a27bfb8aeda96129e2509d00ebaa190abc989a2",
+              "memoryLabel": "24.7 MB",
+              "memoryMb": 24.7,
+              "name": "prefix-sum-binary-search",
+              "path": "solutions/0912-random-pick-with-weight/solution.py",
+              "reason": "Runtimes differ by less than 10% (noise), so I chose the cleanest version: integer prefix sums with no unused variables, and it is also the most recent.",
+              "runtimeLabel": "104 ms",
+              "runtimeMs": 104,
+              "submissionId": "2192404492",
+              "timestamp": 1794219148
+            }
+          ],
+          "seenHashes": [
+            "85ee2fcd423fbac8b2b9ba88af4568715bf3636648cc4d4a47d83b5753335b7b",
+            "fcbc2cea068fb6bc03496140dfc854bcd060c3a18323c0910a91cd4ab914435c",
+            "0516a34e633e2de413def8c936310bbf775a65f5151ad0975579aeef86aa6881",
+            "e276e10c2627e3ed37dd9b7a3a27bfb8aeda96129e2509d00ebaa190abc989a2"
+          ]
+        }
+      },
+      "title": "Random Pick with Weight"
     },
     "ransom-note": {
       "folder": "solutions/0383-ransom-note",
