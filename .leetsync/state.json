@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794306691,
+  "lastSyncTimestamp": 1794343512,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3816,6 +3816,33 @@
         }
       },
       "title": "Same Tree"
+    },
+    "satisfiability-of-equality-equations": {
+      "folder": "solutions/1032-satisfiability-of-equality-equations",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e56d5b0e93aceebdf46c15d160467b655d0c0daab0e710528145c04b06238c71",
+              "memoryLabel": "18.6 MB",
+              "memoryMb": 18.6,
+              "name": "union-find",
+              "path": "solutions/1032-satisfiability-of-equality-equations/solution.py",
+              "reason": "All three use the same union-find with path compression; 2193097737 has near-best runtime (2ms), the lowest memory (18.6MB), and avoids the extra sort, while the 1-4ms runtime gaps are within LeetCode noise.",
+              "runtimeLabel": "2 ms",
+              "runtimeMs": 2,
+              "submissionId": "2193097737",
+              "timestamp": 1794306861
+            }
+          ],
+          "seenHashes": [
+            "998a7924d6589ba5c3b743c4a215601e0a015ff87d9085f4cd6c4bbb27452eef",
+            "bd60836540e0ccb0ffcf375b99e614b6cc2d4253a2d13f76607bd71d94c1b9f1",
+            "e56d5b0e93aceebdf46c15d160467b655d0c0daab0e710528145c04b06238c71"
+          ]
+        }
+      },
+      "title": "Satisfiability of Equality Equations"
     },
     "score-of-a-string": {
       "folder": "solutions/3379-score-of-a-string",
