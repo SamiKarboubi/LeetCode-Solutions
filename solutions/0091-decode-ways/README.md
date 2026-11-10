@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/decode-ways/">Decode Ways</a></h2>
+
 <p>You have intercepted a secret message encoded as a string of numbers. The message is <strong>decoded</strong> via the following mapping:</p>
 
 <p><code>&quot;1&quot; -&gt; &#39;A&#39;<br />
@@ -66,3 +68,8 @@ Given a string s containing only digits, return the <strong>number of ways</stro
 	<li><code>1 &lt;= s.length &lt;= 100</code></li>
 	<li><code>s</code> contains only digits and may contain leading zero(s).</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Only submission.

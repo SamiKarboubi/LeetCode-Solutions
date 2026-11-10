@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794343512,
+  "lastSyncTimestamp": 1794401087,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -889,6 +889,31 @@
         }
       },
       "title": "Decode String"
+    },
+    "decode-ways": {
+      "folder": "solutions/0091-decode-ways",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "1dc552e26f5d7df14eaebb404886bccfd7dc65ac556007c439d2ac38137b5719",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0091-decode-ways/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2193459044",
+              "timestamp": 1794343513
+            }
+          ],
+          "seenHashes": [
+            "1dc552e26f5d7df14eaebb404886bccfd7dc65ac556007c439d2ac38137b5719"
+          ]
+        }
+      },
+      "title": "Decode Ways"
     },
     "design-add-and-search-words-data-structure": {
       "folder": "solutions/0211-design-add-and-search-words-data-structure",
