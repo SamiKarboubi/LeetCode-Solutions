@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/contains-duplicate/">Contains Duplicate</a></h2>
+
 <p>Given an integer array <code>nums</code>, return <code>true</code> if any value appears <strong>at least twice</strong> in the array, and return <code>false</code> if every element is distinct.</p>
 
 <p>&nbsp;</p>
@@ -40,3 +42,8 @@
 	<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
 	<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **hash-set** (python3) - [solution.py](solution.py) - 19 ms, 33.2 MB - Both use a one-pass hash lookup with identical runtime, but 2193870238 uses a set and uses less memory (33.2 MB vs 38.7 MB), making it the cleaner choice.

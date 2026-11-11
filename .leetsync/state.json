@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794401087,
+  "lastSyncTimestamp": 1794401467,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -651,6 +651,32 @@
         }
       },
       "title": "Container With Most Water"
+    },
+    "contains-duplicate": {
+      "folder": "solutions/0217-contains-duplicate",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "239c08b377b8d12ddb3cc14ddc98a807937df14ea56f43e80d9587a2471327d1",
+              "memoryLabel": "33.2 MB",
+              "memoryMb": 33.2,
+              "name": "hash-set",
+              "path": "solutions/0217-contains-duplicate/solution.py",
+              "reason": "Both use a one-pass hash lookup with identical runtime, but 2193870238 uses a set and uses less memory (33.2 MB vs 38.7 MB), making it the cleaner choice.",
+              "runtimeLabel": "19 ms",
+              "runtimeMs": 19,
+              "submissionId": "2193870238",
+              "timestamp": 1794401186
+            }
+          ],
+          "seenHashes": [
+            "40c1475c6581f7e8b8bd8d729aa56ee2511686ca222ed8fc5a0ce000a95c6786",
+            "239c08b377b8d12ddb3cc14ddc98a807937df14ea56f43e80d9587a2471327d1"
+          ]
+        }
+      },
+      "title": "Contains Duplicate"
     },
     "convert-sorted-array-to-binary-search-tree": {
       "folder": "solutions/0108-convert-sorted-array-to-binary-search-tree",
