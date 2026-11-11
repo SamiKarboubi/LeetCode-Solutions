@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794401467,
+  "lastSyncTimestamp": 1794471720,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2843,6 +2843,46 @@
         }
       },
       "title": "Minimum Window Substring"
+    },
+    "move-zeroes": {
+      "folder": "solutions/0283-move-zeroes",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "845d88b2d7b5f7406c3e0289d4bf94cb4826a2ca58e96813a9f7feac7f603b9f",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "swap-next-zero",
+              "path": "solutions/0283-move-zeroes/swap-next-zero.py",
+              "reason": "Same forward scan that swaps each zero with the next non-zero element; 2193941157 is about twice as fast and avoids the extra len-1 bound, with similar memory.",
+              "runtimeLabel": "2202 ms",
+              "runtimeMs": 2202,
+              "submissionId": "2193941157",
+              "timestamp": 1794407687
+            },
+            {
+              "hash": "42b67661f98e0957fbddd4dc3d16905499f1f646ea6c48083bb3fe3dd44b4ee6",
+              "memoryLabel": "20.4 MB",
+              "memoryMb": 20.4,
+              "name": "two-pointers-partition",
+              "path": "solutions/0283-move-zeroes/two-pointers-partition.py",
+              "reason": "Both use a write index to compact non-zero values in one linear pass; 2194115488 is faster (5 ms vs 7 ms), simpler, and has no separate zero-fill loop.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "2194115488",
+              "timestamp": 1794422186
+            }
+          ],
+          "seenHashes": [
+            "042ab7ceb04761e6adf946cfdc95f65adcbcc790e49ec6704b6e14bb5c8bdd72",
+            "845d88b2d7b5f7406c3e0289d4bf94cb4826a2ca58e96813a9f7feac7f603b9f",
+            "686617cbd3e2c73649a475cfe80c86ec9f57bc526ce6e26b2b4a95f2bb9edfe9",
+            "42b67661f98e0957fbddd4dc3d16905499f1f646ea6c48083bb3fe3dd44b4ee6"
+          ]
+        }
+      },
+      "title": "Move Zeroes"
     },
     "next-permutation": {
       "folder": "solutions/0031-next-permutation",
