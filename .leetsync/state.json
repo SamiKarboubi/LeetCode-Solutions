@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1728147851,
+  "lastSyncTimestamp": 1728149391,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -681,6 +681,77 @@
         }
       },
       "title": "Uncommon Words from Two Sentences"
+    },
+    "valid-anagram": {
+      "folder": "solutions/0242-valid-anagram",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "16dfa2e54808b8e79972bdb400edabfe26220d61675a66e877372eadf720570b",
+              "memoryLabel": "12.7 MB",
+              "memoryMb": 12.7,
+              "name": "solution",
+              "path": "solutions/0242-valid-anagram/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "23 ms",
+              "runtimeMs": 23,
+              "submissionId": "1412794669",
+              "timestamp": 1728147852
+            }
+          ],
+          "seenHashes": [
+            "16dfa2e54808b8e79972bdb400edabfe26220d61675a66e877372eadf720570b"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ffbc529c7ed0d503748add74f0e4e4dbb77d470c0264be482a69a24555bfb685",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "hash-map-decrement",
+              "path": "solutions/0242-valid-anagram/hash-map-decrement.py",
+              "reason": "Only version of the single hash map counted for s and decremented by t approach.",
+              "runtimeLabel": "15 ms",
+              "runtimeMs": 15,
+              "submissionId": "1904305589",
+              "timestamp": 1769947708
+            },
+            {
+              "hash": "57ed72e8c8d8e175164efe3678d497cbd85518ac4f95e376c7e04c35e4867571",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "set-count-compare",
+              "path": "solutions/0242-valid-anagram/set-count-compare.py",
+              "reason": "Only version of the per-distinct-character str.count comparison approach.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1904306326",
+              "timestamp": 1769947763
+            },
+            {
+              "hash": "612fe3a7884fc84c864d53bf3a6dfb7438ff1b8ecffa30ce81b81286cc628707",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "two-hash-maps",
+              "path": "solutions/0242-valid-anagram/two-hash-maps.py",
+              "reason": "Same two-counter approach with equal runtime, but 2193865057 is cleaner without the unused n_s/n_t variables and is the most recent.",
+              "runtimeLabel": "11 ms",
+              "runtimeMs": 11,
+              "submissionId": "2193865057",
+              "timestamp": 1794400644
+            }
+          ],
+          "seenHashes": [
+            "ffbc529c7ed0d503748add74f0e4e4dbb77d470c0264be482a69a24555bfb685",
+            "57ed72e8c8d8e175164efe3678d497cbd85518ac4f95e376c7e04c35e4867571",
+            "f40394162a90d816e4a60f42fd8523043cb9c3c07627cb4ebf41aaadb86e061f",
+            "612fe3a7884fc84c864d53bf3a6dfb7438ff1b8ecffa30ce81b81286cc628707"
+          ]
+        }
+      },
+      "title": "Valid Anagram"
     }
   },
   "version": 1
