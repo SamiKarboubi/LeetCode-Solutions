@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769549199,
+  "lastSyncTimestamp": 1769550116,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2069,6 +2069,45 @@
         }
       },
       "title": "Valid Anagram"
+    },
+    "valid-palindrome": {
+      "folder": "solutions/0125-valid-palindrome",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "16690b5a4f442fc6ca93a47a39c7463ffb258fd0ca255a3532c67cc2f07f3227",
+              "memoryLabel": "20.7 MB",
+              "memoryMb": 20.7,
+              "name": "regex-filter-reverse",
+              "path": "solutions/0125-valid-palindrome/regex-filter-reverse.py",
+              "reason": "Only version of the regex-cleanup-then-reverse approach.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "1899132974",
+              "timestamp": 1769549249
+            },
+            {
+              "hash": "ad8f60b9e0916383f0372c822b65721d8d39e60e1679476ac2570f98fca24255",
+              "memoryLabel": "19.6 MB",
+              "memoryMb": 19.6,
+              "name": "two-pointers",
+              "path": "solutions/0125-valid-palindrome/two-pointers.py",
+              "reason": "Slightly faster and lower memory than 2193906657, and cleaner with no unused variable n.",
+              "runtimeLabel": "8 ms",
+              "runtimeMs": 8,
+              "submissionId": "2193909579",
+              "timestamp": 1794404895
+            }
+          ],
+          "seenHashes": [
+            "16690b5a4f442fc6ca93a47a39c7463ffb258fd0ca255a3532c67cc2f07f3227",
+            "e0cf75f90f2089883b342db160b4e47d211a68f53ad2095a10909b68e0cca2dc",
+            "ad8f60b9e0916383f0372c822b65721d8d39e60e1679476ac2570f98fca24255"
+          ]
+        }
+      },
+      "title": "Valid Palindrome"
     },
     "valid-parentheses": {
       "folder": "solutions/0020-valid-parentheses",

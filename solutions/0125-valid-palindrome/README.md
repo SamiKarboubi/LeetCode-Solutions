@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/valid-palindrome/">Valid Palindrome</a></h2>
+
 <p>A phrase is a <strong>palindrome</strong> if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.</p>
 
 <p>Given a string <code>s</code>, return <code>true</code><em> if it is a <strong>palindrome</strong>, or </em><code>false</code><em> otherwise</em>.</p>
@@ -35,3 +37,9 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 	<li><code>1 &lt;= s.length &lt;= 2 * 10<sup>5</sup></code></li>
 	<li><code>s</code> consists only of printable ASCII characters.</li>
 </ul>
+
+
+## Approaches
+
+- **regex-filter-reverse** (python3) - [regex-filter-reverse.py](regex-filter-reverse.py) - 7 ms, 20.7 MB - Only version of the regex-cleanup-then-reverse approach.
+- **two-pointers** (python3) - [two-pointers.py](two-pointers.py) - 8 ms, 19.6 MB - Slightly faster and lower memory than 2193906657, and cleaner with no unused variable n.
