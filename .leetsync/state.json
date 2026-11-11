@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1769124556,
+  "lastSyncTimestamp": 1769201453,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -819,6 +819,45 @@
         }
       },
       "title": "Linked List Cycle II"
+    },
+    "longest-common-prefix": {
+      "folder": "solutions/0014-longest-common-prefix",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "bd0b03ef30b6652c3e3cfdc0b7ef61253465bef0b380b52da29535506fc0b535",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "horizontal-scanning",
+              "path": "solutions/0014-longest-common-prefix/horizontal-scanning.py",
+              "reason": "Only version of the approach that shrinks a running prefix against each string in turn.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "1893787578",
+              "timestamp": 1769124566
+            },
+            {
+              "hash": "438787b2676cedb39b5cc5130a3f291e1adb51670e91ebf2d9861e942913a1f0",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "vertical-scanning",
+              "path": "solutions/0014-longest-common-prefix/vertical-scanning.py",
+              "reason": "Both scan characters column by column with the same complexity and equal runtime; 2193884016 is cleaner, returning a direct slice without accumulating a result string.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2193884016",
+              "timestamp": 1794402576
+            }
+          ],
+          "seenHashes": [
+            "bd0b03ef30b6652c3e3cfdc0b7ef61253465bef0b380b52da29535506fc0b535",
+            "9d7b72cdcc644e11d0da6bb696d28f9bfcc2d0922323536cfb3b3fed86e91348",
+            "438787b2676cedb39b5cc5130a3f291e1adb51670e91ebf2d9861e942913a1f0"
+          ]
+        }
+      },
+      "title": "Longest Common Prefix"
     },
     "longest-substring-without-repeating-characters": {
       "folder": "solutions/0003-longest-substring-without-repeating-characters",

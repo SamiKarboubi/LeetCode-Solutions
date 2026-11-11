@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></h2>
+
 <p>Write a function to find the longest common prefix string amongst an array of strings.</p>
 
 <p>If there is no common prefix, return an empty string <code>&quot;&quot;</code>.</p>
@@ -26,3 +28,9 @@
 	<li><code>0 &lt;= strs[i].length &lt;= 200</code></li>
 	<li><code>strs[i]</code> consists of only lowercase English letters if it is non-empty.</li>
 </ul>
+
+
+## Approaches
+
+- **horizontal-scanning** (python3) - [horizontal-scanning.py](horizontal-scanning.py) - 3 ms, 19.4 MB - Only version of the approach that shrinks a running prefix against each string in turn.
+- **vertical-scanning** (python3) - [vertical-scanning.py](vertical-scanning.py) - 0 ms, 19.1 MB - Both scan characters column by column with the same complexity and equal runtime; 2193884016 is cleaner, returning a direct slice without accumulating a result string.
