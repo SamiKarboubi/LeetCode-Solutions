@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1735750070,
+  "lastSyncTimestamp": 1735751958,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1547,6 +1547,53 @@
         }
       },
       "title": "Valid Anagram"
+    },
+    "valid-parentheses": {
+      "folder": "solutions/0020-valid-parentheses",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "e5920413282b897da1ff1469a547c2a3051bef5ccebe810299aa424c94563ae4",
+              "memoryLabel": "12.6 MB",
+              "memoryMb": 12.6,
+              "name": "solution",
+              "path": "solutions/0020-valid-parentheses/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "1494274028",
+              "timestamp": 1735750071
+            }
+          ],
+          "seenHashes": [
+            "e5920413282b897da1ff1469a547c2a3051bef5ccebe810299aa424c94563ae4"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "cc986d66fb9161dec6a119aae91701b1c8bfe38177ab7edd2a98eeae4dac4bc2",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "stack-matching",
+              "path": "solutions/0020-valid-parentheses/solution.py",
+              "reason": "All four use the same stack-based matching with identical runtime and near-identical memory, so I chose the cleanest, most recent version (early length check, no redundant conditionals).",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2193873298",
+              "timestamp": 1794401512
+            }
+          ],
+          "seenHashes": [
+            "8998e8ab77fcf024f8a4a830f634a39b32cc7c1c2f0558117eef1ca07ed93e58",
+            "df88b3d346c3c8846ce27c5da3be5acced22c334a0d2b41822e844368c33abb5",
+            "a05b84215bd2ac545d63bb1aa7b06b157e5d46212f7e2cbac37f3b1e3214322c",
+            "cc986d66fb9161dec6a119aae91701b1c8bfe38177ab7edd2a98eeae4dac4bc2"
+          ]
+        }
+      },
+      "title": "Valid Parentheses"
     }
   },
   "version": 1

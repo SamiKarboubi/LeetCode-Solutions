@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/valid-parentheses/">Valid Parentheses</a></h2>
+
 <p>Given a string <code>s</code> containing just the characters <code>&#39;(&#39;</code>, <code>&#39;)&#39;</code>, <code>&#39;{&#39;</code>, <code>&#39;}&#39;</code>, <code>&#39;[&#39;</code> and <code>&#39;]&#39;</code>, determine if the input string is valid.</p>
 
 <p>An input string is valid if:</p>
@@ -56,3 +58,9 @@
 	<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>
 	<li><code>s</code> consists of parentheses only <code>&#39;()[]{}&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 1 ms, 12.6 MB - Only submission.
+- **stack-matching** (python3) - [solution.py](solution.py) - 0 ms, 19.1 MB - All four use the same stack-based matching with identical runtime and near-identical memory, so I chose the cleanest, most recent version (early length check, no redundant conditionals).

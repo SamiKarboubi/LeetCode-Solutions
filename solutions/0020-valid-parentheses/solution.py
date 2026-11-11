@@ -1,13 +1,32 @@
-class Solution:
-    def isValid(self, s: str) -> bool:
-        if len(s) % 2 != 0:
-            return False
-        stack = []
-        pairs = {"(": ")", "{": "}", "[": "]"}
-        for c in s:
-            if c in pairs:
-                stack.append(c)
-            else:
-                if not stack or c != pairs[stack.pop()]:
+class Solution(object):
+    def isValid(self, s):
+        stack=[]
+        for p in s:
+            if p == '(':
+                stack.append(p)
+            elif p == '{':
+                stack.append(p)
+            elif p == '[':
+                stack.append(p)
+            elif p == ')':
+                if '(' not in stack:
                     return False
-        return not stack
+                elif stack[-1] != '(':
+                    return False
+                else:
+                    stack.pop()
+            elif p == ']':
+                if '[' not in stack:
+                    return False
+                elif stack[-1] != '[':
+                    return False
+                else:
+                    stack.pop()
+            elif p == '}':
+                if '{' not in stack:
+                    return False
+                elif stack[-1] != '{':
+                    return False
+                else:
+                    stack.pop() 
+        return True if stack==[] else False
