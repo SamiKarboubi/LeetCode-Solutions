@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794471720,
+  "lastSyncTimestamp": 1794476617,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1149,6 +1149,32 @@
         }
       },
       "title": "Find Peak Element"
+    },
+    "find-pivot-index": {
+      "folder": "solutions/0724-find-pivot-index",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9e2db584836f7103553587d792b7324ce947c539af7321cecae19ebac68bad40",
+              "memoryLabel": "20.1 MB",
+              "memoryMb": 20.1,
+              "name": "prefix-sum-single-pass",
+              "path": "solutions/0724-find-pivot-index/solution.py",
+              "reason": "Both use the same single-pass running-sum approach with identical runtime and memory; 2194462335 is slightly more concise with tuple assignment and is the most recent.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "2194462335",
+              "timestamp": 1794471745
+            }
+          ],
+          "seenHashes": [
+            "eabfaa38a9306a7b791e57257ac0397c1e2812eb948015f9a41922fbcd9af45d",
+            "9e2db584836f7103553587d792b7324ce947c539af7321cecae19ebac68bad40"
+          ]
+        }
+      },
+      "title": "Find Pivot Index"
     },
     "find-target-indices-after-sorting-array": {
       "folder": "solutions/2210-find-target-indices-after-sorting-array",
