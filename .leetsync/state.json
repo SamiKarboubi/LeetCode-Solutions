@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768951722,
+  "lastSyncTimestamp": 1768991064,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -108,6 +108,35 @@
         }
       },
       "title": "Balanced Binary Tree"
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "folder": "solutions/0121-best-time-to-buy-and-sell-stock",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "0640eefcdc195943119e45b8af1fa15d69ea1cf14ec8cf4e6090a39d80d0938a",
+              "memoryLabel": "28.6 MB",
+              "memoryMb": 28.6,
+              "name": "one-pass-min-tracking",
+              "path": "solutions/0121-best-time-to-buy-and-sell-stock/solution.py",
+              "reason": "All five track the running minimum in one pass; 1891554273 is the fastest (28ms) with comparable memory and clean, readable code without shadowing builtins.",
+              "runtimeLabel": "28 ms",
+              "runtimeMs": 28,
+              "submissionId": "1891554273",
+              "timestamp": 1768951830
+            }
+          ],
+          "seenHashes": [
+            "56d0184924f585d15a03487cc891cbec6d58a32942f067458bd07d020fe90e15",
+            "30e61196ec9497a3fb15c719a2a9dd41e31e4ac8c21255bb49ee95f0f08dec4d",
+            "0640eefcdc195943119e45b8af1fa15d69ea1cf14ec8cf4e6090a39d80d0938a",
+            "b703c1899e1ab918477f47c4d1579a2e83225215ee3a68626a82585a7f679e9e",
+            "41c37fbb72ee83c73ab33fc3faec0f3be6178de8c4987c3cf605448e824a1e69"
+          ]
+        }
+      },
+      "title": "Best Time to Buy and Sell Stock"
     },
     "binary-tree-tilt": {
       "folder": "solutions/0563-binary-tree-tilt",

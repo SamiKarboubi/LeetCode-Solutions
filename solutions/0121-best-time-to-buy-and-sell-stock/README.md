@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/">Best Time to Buy and Sell Stock</a></h2>
+
 <p>You are given an array <code>prices</code> where <code>prices[i]</code> is the price of a given stock on the <code>i<sup>th</sup></code> day.</p>
 
 <p>You want to maximize your profit by choosing a <strong>single day</strong> to buy one stock and choosing a <strong>different day in the future</strong> to sell that stock.</p>
@@ -29,3 +31,8 @@ Note that buying on day 2 and selling on day 1 is not allowed because you must b
 	<li><code>1 &lt;= prices.length &lt;= 10<sup>5</sup></code></li>
 	<li><code>0 &lt;= prices[i] &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **one-pass-min-tracking** (python3) - [solution.py](solution.py) - 28 ms, 28.6 MB - All five track the running minimum in one pass; 1891554273 is the fastest (28ms) with comparable memory and clean, readable code without shadowing builtins.
