@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1768825590,
+  "lastSyncTimestamp": 1768829065,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -730,6 +730,34 @@
         }
       },
       "title": "Merge Intervals"
+    },
+    "merge-sorted-array": {
+      "folder": "solutions/0088-merge-sorted-array",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "1f578317d300aee7348f258fedf6ff9b20432ee3ee93af8a316c2f275890436f",
+              "memoryLabel": "19 MB",
+              "memoryMb": 19,
+              "name": "merge-from-back",
+              "path": "solutions/0088-merge-sorted-array/solution.py",
+              "reason": "All four fill nums1 from the back with three pointers, and runtimes are equal at 0 ms; 2194509480 matches the lowest memory (19 MB) and is the cleanest, with no redundant guard or nested return, and it is the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2194509480",
+              "timestamp": 1794476752
+            }
+          ],
+          "seenHashes": [
+            "d448994192d293767524f4d9c8e1408fc9403c9fae1ef70f5c978a63385ef1a9",
+            "ac2b3786fca716b5e9f8b5920a4ea6b385628378f586048e1280753ad2ef4d43",
+            "a37f4dfc2c50f12ddcdb32f51e2438f22238386a80525e03e6ac5d2f4b9918b6",
+            "1f578317d300aee7348f258fedf6ff9b20432ee3ee93af8a316c2f275890436f"
+          ]
+        }
+      },
+      "title": "Merge Sorted Array"
     },
     "merge-two-sorted-lists": {
       "folder": "solutions/0021-merge-two-sorted-lists",

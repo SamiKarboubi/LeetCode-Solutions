@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/merge-sorted-array/">Merge Sorted Array</a></h2>
+
 <p>You are given two integer arrays <code>nums1</code> and <code>nums2</code>, sorted in <strong>non-decreasing order</strong>, and two integers <code>m</code> and <code>n</code>, representing the number of elements in <code>nums1</code> and <code>nums2</code> respectively.</p>
 
 <p><strong>Merge</strong> <code>nums1</code> and <code>nums2</code> into a single array sorted in <strong>non-decreasing order</strong>.</p>
@@ -46,3 +48,8 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 
 <p>&nbsp;</p>
 <p><strong>Follow up: </strong>Can you come up with an algorithm that runs in <code>O(m + n)</code> time?</p>
+
+
+## Approaches
+
+- **merge-from-back** (python3) - [solution.py](solution.py) - 0 ms, 19 MB - All four fill nums1 from the back with three pointers, and runtimes are equal at 0 ms; 2194509480 matches the lowest memory (19 MB) and is the cleanest, with no redundant guard or nested return, and it is the most recent.
