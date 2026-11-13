@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794476617,
+  "lastSyncTimestamp": 1794567224,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -253,6 +253,31 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock II"
+    },
+    "binary-search": {
+      "folder": "solutions/0792-binary-search",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "9d8b7df807d45aaa657efbae614b2d0e12d00b8c334b48b31da718c670b690ad",
+              "memoryLabel": "20.4 MB",
+              "memoryMb": 20.4,
+              "name": "solution",
+              "path": "solutions/0792-binary-search/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2195218437",
+              "timestamp": 1794565942
+            }
+          ],
+          "seenHashes": [
+            "9d8b7df807d45aaa657efbae614b2d0e12d00b8c334b48b31da718c670b690ad"
+          ]
+        }
+      },
+      "title": "Binary Search"
     },
     "binary-tree-level-order-traversal": {
       "folder": "solutions/0102-binary-tree-level-order-traversal",
