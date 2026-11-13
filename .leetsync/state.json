@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1727384755,
+  "lastSyncTimestamp": 1727542906,
   "problems": {
     "find-first-and-last-position-of-element-in-sorted-array": {
       "folder": "solutions/0034-find-first-and-last-position-of-element-in-sorted-array",
@@ -177,6 +177,51 @@
         }
       },
       "title": "Letter Combinations of a Phone Number"
+    },
+    "merge-two-sorted-lists": {
+      "folder": "solutions/0021-merge-two-sorted-lists",
+      "languages": {
+        "python": {
+          "approaches": [
+            {
+              "hash": "ac4ff5c0909982a446fec7cd9b62806ad19fa56d2a7f9755f2b0d42585a852f2",
+              "memoryLabel": "11.6 MB",
+              "memoryMb": 11.6,
+              "name": "solution",
+              "path": "solutions/0021-merge-two-sorted-lists/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "14 ms",
+              "runtimeMs": 14,
+              "submissionId": "1403358119",
+              "timestamp": 1727384756
+            }
+          ],
+          "seenHashes": [
+            "ac4ff5c0909982a446fec7cd9b62806ad19fa56d2a7f9755f2b0d42585a852f2"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f2e8da4049c64ffe0175043e0e1beb4410fdad9fa1eaa3160de9839fe8434d6c",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "iterative-merge-dummy",
+              "path": "solutions/0021-merge-two-sorted-lists/solution.py",
+              "reason": "Both are the same iterative dummy-node merge with identical runtime and memory; 2195342828 is more recent and slightly cleaner without the stray blank lines.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2195342828",
+              "timestamp": 1794580501
+            }
+          ],
+          "seenHashes": [
+            "c86d16442082e288a3236a5c3926ecec85b6dde168b0248f9d1738e010841656",
+            "f2e8da4049c64ffe0175043e0e1beb4410fdad9fa1eaa3160de9839fe8434d6c"
+          ]
+        }
+      },
+      "title": "Merge Two Sorted Lists"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",

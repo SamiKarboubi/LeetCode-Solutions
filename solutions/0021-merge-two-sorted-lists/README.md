@@ -1,6 +1,8 @@
+<h2><a href="https://leetcode.com/problems/merge-two-sorted-lists/">Merge Two Sorted Lists</a></h2>
+
 <p>You are given the heads of two sorted linked lists <code>list1</code> and <code>list2</code>.</p>
 
-<p>Merge the two lists into one <strong>sorted</strong> list. The list should be made by splicing together the nodes of the first two lists.</p>
+<p>Merge the two lists into one <strong>sorted</strong> list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.</p>
 
 <p>Return <em>the head of the merged linked list</em>.</p>
 
@@ -34,3 +36,9 @@
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 	<li>Both <code>list1</code> and <code>list2</code> are sorted in <strong>non-decreasing</strong> order.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python) - [solution.py](solution.py) - 14 ms, 11.6 MB - Only submission.
+- **iterative-merge-dummy** (python3) - [solution.py](solution.py) - 0 ms, 19.3 MB - Both are the same iterative dummy-node merge with identical runtime and memory; 2195342828 is more recent and slightly cleaner without the stray blank lines.
