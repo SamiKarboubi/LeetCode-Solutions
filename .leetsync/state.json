@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794567224,
+  "lastSyncTimestamp": 1794580500,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2716,6 +2716,32 @@
         }
       },
       "title": "Minimum Add to Make Parentheses Valid"
+    },
+    "minimum-depth-of-binary-tree": {
+      "folder": "solutions/0111-minimum-depth-of-binary-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f535eca1a93acf8d01add3731a5b609cbe3d014f135e4cb48866bfc080012608",
+              "memoryLabel": "45 MB",
+              "memoryMb": 45,
+              "name": "recursive-dfs",
+              "path": "solutions/0111-minimum-depth-of-binary-tree/solution.py",
+              "reason": "Both are the same recursive depth-first approach; 2195330738 is simpler, with one fewer redundant leaf check, and is also the most recent.",
+              "runtimeLabel": "51 ms",
+              "runtimeMs": 51,
+              "submissionId": "2195330738",
+              "timestamp": 1794579293
+            }
+          ],
+          "seenHashes": [
+            "5e811a16614e7f9001ccb23002a617f84505afc770689e1af1aa4155383d5a4c",
+            "f535eca1a93acf8d01add3731a5b609cbe3d014f135e4cb48866bfc080012608"
+          ]
+        }
+      },
+      "title": "Minimum Depth of Binary Tree"
     },
     "minimum-element-after-replacement-with-digit-sum": {
       "folder": "solutions/3606-minimum-element-after-replacement-with-digit-sum",

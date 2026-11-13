@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-depth-of-binary-tree/">Minimum Depth of Binary Tree</a></h2>
+
 <p>Given a binary tree, find its minimum depth.</p>
 
 <p>The minimum depth is the number of nodes along the shortest path from the root node down to the nearest leaf node.</p>
@@ -26,3 +28,8 @@
 	<li>The number of nodes in the tree is in the range <code>[0, 10<sup>5</sup>]</code>.</li>
 	<li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>
 </ul>
+
+
+## Approaches
+
+- **recursive-dfs** (python3) - [solution.py](solution.py) - 51 ms, 45 MB - Both are the same recursive depth-first approach; 2195330738 is simpler, with one fewer redundant leaf check, and is also the most recent.
