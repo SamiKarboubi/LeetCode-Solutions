@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1734293716,
+  "lastSyncTimestamp": 1735750070,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -937,6 +937,50 @@
         }
       },
       "title": "Remove Linked List Elements"
+    },
+    "reverse-linked-list": {
+      "folder": "solutions/0206-reverse-linked-list",
+      "languages": {
+        "c": {
+          "approaches": [
+            {
+              "hash": "44eb643ef0414d7b8b97d224fe0cc19bb51097013fcb96389833a403c2c17a10",
+              "memoryLabel": "10.7 MB",
+              "memoryMb": 10.7,
+              "name": "solution",
+              "path": "solutions/0206-reverse-linked-list/solution.c",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "1479683717",
+              "timestamp": 1734293717
+            }
+          ],
+          "seenHashes": [
+            "44eb643ef0414d7b8b97d224fe0cc19bb51097013fcb96389833a403c2c17a10"
+          ]
+        },
+        "python3": {
+          "approaches": [
+            {
+              "hash": "298986cc1e0dc45437a6eaa699b105a98b9026cfe9c6fdad6e20e60cc1c0d109",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "solution",
+              "path": "solutions/0206-reverse-linked-list/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2195237931",
+              "timestamp": 1794568442
+            }
+          ],
+          "seenHashes": [
+            "298986cc1e0dc45437a6eaa699b105a98b9026cfe9c6fdad6e20e60cc1c0d109"
+          ]
+        }
+      },
+      "title": "Reverse Linked List"
     },
     "reverse-linked-list-ii": {
       "folder": "solutions/0092-reverse-linked-list-ii",

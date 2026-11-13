@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/reverse-linked-list/">Reverse Linked List</a></h2>
+
 <p>Given the <code>head</code> of a singly linked list, reverse the list, and return <em>the reversed list</em>.</p>
 
 <p>&nbsp;</p>
@@ -32,3 +34,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> A linked list can be reversed either iteratively or recursively. Could you implement both?</p>
+
+
+## Approaches
+
+- **solution** (c) - [solution.c](solution.c) - 0 ms, 10.7 MB - Only submission.
+- **solution** (python3) - [solution.py](solution.py) - 1 ms, 20.2 MB - Only submission.
