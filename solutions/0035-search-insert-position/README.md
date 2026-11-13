@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></h2>
+
 <p>Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.</p>
 
 <p>You must&nbsp;write an algorithm with&nbsp;<code>O(log n)</code> runtime complexity.</p>
@@ -33,3 +35,8 @@
 	<li><code>nums</code> contains <strong>distinct</strong> values sorted in <strong>ascending</strong> order.</li>
 	<li><code>-10<sup>4</sup> &lt;= target &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **binary-search-lower-bound** (python3) - [solution.py](solution.py) - 0 ms, 19.9 MB - All three are the same O(log n) binary search, and runtimes are equal (0 ms) with memory within 0.1 MB; the last version is the cleanest lower-bound template with no special-case return and is also the most recent.

@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1773431801,
+  "lastSyncTimestamp": 1773668128,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2711,6 +2711,33 @@
         }
       },
       "title": "Search a 2D Matrix"
+    },
+    "search-insert-position": {
+      "folder": "solutions/0035-search-insert-position",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "52b5312feeddd4b60174394314de7de901fe27eb4306e8288ca1962ec66b7d45",
+              "memoryLabel": "19.9 MB",
+              "memoryMb": 19.9,
+              "name": "binary-search-lower-bound",
+              "path": "solutions/0035-search-insert-position/solution.py",
+              "reason": "All three are the same O(log n) binary search, and runtimes are equal (0 ms) with memory within 0.1 MB; the last version is the cleanest lower-bound template with no special-case return and is also the most recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2195229440",
+              "timestamp": 1794567358
+            }
+          ],
+          "seenHashes": [
+            "0c2ccdef27341d0b3d3aad932361b7285aec5cd616dbbfdb3d3207ad097e211f",
+            "98e87e9e5335448f1053b498701d2614ee3ee047748676933cec8acb3df6ce98",
+            "52b5312feeddd4b60174394314de7de901fe27eb4306e8288ca1962ec66b7d45"
+          ]
+        }
+      },
+      "title": "Search Insert Position"
     },
     "second-highest-salary": {
       "folder": "solutions/0176-second-highest-salary",
