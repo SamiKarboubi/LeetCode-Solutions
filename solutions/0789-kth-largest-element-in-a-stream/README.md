@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/kth-largest-element-in-a-stream/">Kth Largest Element in a Stream</a></h2>
+
 <p>You are part of a university admissions office and need to keep track of the <code>kth</code> highest test score from applicants in real-time. This helps to determine cut-off marks for interviews and admissions dynamically as new applicants submit their scores.</p>
 
 <p>You are tasked to implement a class which, for a given integer&nbsp;<code>k</code>, maintains a stream of test scores and continuously returns the&nbsp;<code>k</code>th highest test score&nbsp;<strong>after</strong>&nbsp;a new score has been submitted. More specifically, we are looking for the <code>k</code>th highest score in the sorted list of all scores.</p>
@@ -55,3 +57,8 @@ kthLargest.add(9); // return 8</div>
 	<li><code>-10<sup>4</sup> &lt;= val &lt;= 10<sup>4</sup></code></li>
 	<li>At most <code>10<sup>4</sup></code> calls will be made to <code>add</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **min-heap-size-k** (python3) - [solution.py](solution.py) - 28 ms, 25.5 MB - Both use the same size-k min-heap approach with similar runtime; 2196205092 is cleaner by reusing add() in the constructor and is slightly faster.

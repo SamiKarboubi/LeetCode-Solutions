@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794694033,
+  "lastSyncTimestamp": 1794778479,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1782,6 +1782,32 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "kth-largest-element-in-a-stream": {
+      "folder": "solutions/0789-kth-largest-element-in-a-stream",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c6c995300c7c8dd79f109fcbaf4c94b4255ec66e6a65c9cabec8c4ca3c3ab08e",
+              "memoryLabel": "25.5 MB",
+              "memoryMb": 25.5,
+              "name": "min-heap-size-k",
+              "path": "solutions/0789-kth-largest-element-in-a-stream/solution.py",
+              "reason": "Both use the same size-k min-heap approach with similar runtime; 2196205092 is cleaner by reusing add() in the constructor and is slightly faster.",
+              "runtimeLabel": "28 ms",
+              "runtimeMs": 28,
+              "submissionId": "2196205092",
+              "timestamp": 1794694091
+            }
+          ],
+          "seenHashes": [
+            "80f2b86178bdde105de683f92d495a30415719efe497e29baca7f30233f2ff95",
+            "c6c995300c7c8dd79f109fcbaf4c94b4255ec66e6a65c9cabec8c4ca3c3ab08e"
+          ]
+        }
+      },
+      "title": "Kth Largest Element in a Stream"
     },
     "kth-largest-element-in-an-array": {
       "folder": "solutions/0215-kth-largest-element-in-an-array",
