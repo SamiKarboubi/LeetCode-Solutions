@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/binary-tree-paths/">Binary Tree Paths</a></h2>
+
 <p>You are given the <code>root</code> of a binary tree.</p>
 
 <p>Return all <strong>root-to-leaf</strong> paths<em> </em>in <strong>any order</strong>.</p>
@@ -26,3 +28,8 @@
 	<li>The number of nodes in the tree is in the range <code>[1, 100]</code>.</li>
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 1 ms, 19.2 MB - Only submission.

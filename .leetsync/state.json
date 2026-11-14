@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794580500,
+  "lastSyncTimestamp": 1794694033,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -305,6 +305,31 @@
         }
       },
       "title": "Binary Tree Level Order Traversal"
+    },
+    "binary-tree-paths": {
+      "folder": "solutions/0257-binary-tree-paths",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3c475fa2fffd52abddbde3048ea086907204b6bc6ea2560e119a0dcb016d8a3f",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "solution",
+              "path": "solutions/0257-binary-tree-paths/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2195907025",
+              "timestamp": 1794657913
+            }
+          ],
+          "seenHashes": [
+            "3c475fa2fffd52abddbde3048ea086907204b6bc6ea2560e119a0dcb016d8a3f"
+          ]
+        }
+      },
+      "title": "Binary Tree Paths"
     },
     "binary-tree-right-side-view": {
       "folder": "solutions/0199-binary-tree-right-side-view",
