@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774561197,
+  "lastSyncTimestamp": 1774614608,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -354,6 +354,32 @@
         }
       },
       "title": "Candy"
+    },
+    "climbing-stairs": {
+      "folder": "solutions/0070-climbing-stairs",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e40f9bef760930e673d171d2a782fc5d8cebf9510132a04dfec77c31faefa0cb",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "dp-bottom-up",
+              "path": "solutions/0070-climbing-stairs/solution.py",
+              "reason": "Both use the same array-based bottom-up DP with identical runtime and nearly identical memory, but 2196901832 is cleaner (no stray whitespace or redundant initialization) and more recent.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2196901832",
+              "timestamp": 1794778480
+            }
+          ],
+          "seenHashes": [
+            "6dfb4e1684ae8d82277038c2c100dd41229af14b3b6528386e1bfad0102ca667",
+            "e40f9bef760930e673d171d2a782fc5d8cebf9510132a04dfec77c31faefa0cb"
+          ]
+        }
+      },
+      "title": "Climbing Stairs"
     },
     "combination-sum": {
       "folder": "solutions/0039-combination-sum",

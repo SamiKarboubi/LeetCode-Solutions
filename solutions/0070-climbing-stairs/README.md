@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/climbing-stairs/">Climbing Stairs</a></h2>
+
 <p>You are climbing a staircase. It takes <code>n</code> steps to reach the top.</p>
 
 <p>Each time you can either climb <code>1</code> or <code>2</code> steps. In how many distinct ways can you climb to the top?</p>
@@ -30,3 +32,8 @@
 <ul>
 	<li><code>1 &lt;= n &lt;= 45</code></li>
 </ul>
+
+
+## Approaches
+
+- **dp-bottom-up** (python3) - [solution.py](solution.py) - 0 ms, 19.1 MB - Both use the same array-based bottom-up DP with identical runtime and nearly identical memory, but 2196901832 is cleaner (no stray whitespace or redundant initialization) and more recent.
