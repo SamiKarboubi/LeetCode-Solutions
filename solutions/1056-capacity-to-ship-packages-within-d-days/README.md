@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/">Capacity To Ship Packages Within D Days</a></h2>
+
 <p>A conveyor belt has packages that must be shipped from one port to another within <code>days</code> days.</p>
 
 <p>The <code>i<sup>th</sup></code> package on the conveyor belt has a weight of <code>weights[i]</code>. Each day, we load the ship with packages on the conveyor belt (in the order given by <code>weights</code>). We may not load more weight than the maximum weight capacity of the ship.</p>
@@ -50,3 +52,8 @@ Note that the cargo must be shipped in the order given, so using a ship of capac
 	<li><code>1 &lt;= days &lt;= weights.length &lt;= 5 * 10<sup>4</sup></code></li>
 	<li><code>1 &lt;= weights[i] &lt;= 500</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 218 ms, 24 MB - Only submission.

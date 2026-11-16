@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794852135,
+  "lastSyncTimestamp": 1794854067,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -431,6 +431,31 @@
         }
       },
       "title": "Candy"
+    },
+    "capacity-to-ship-packages-within-d-days": {
+      "folder": "solutions/1056-capacity-to-ship-packages-within-d-days",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d7ed7afe2e4ee0bbc1623a30d9af4167427656612568b2aa7a18832951053abf",
+              "memoryLabel": "24 MB",
+              "memoryMb": 24,
+              "name": "solution",
+              "path": "solutions/1056-capacity-to-ship-packages-within-d-days/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "218 ms",
+              "runtimeMs": 218,
+              "submissionId": "2197513062",
+              "timestamp": 1794852136
+            }
+          ],
+          "seenHashes": [
+            "d7ed7afe2e4ee0bbc1623a30d9af4167427656612568b2aa7a18832951053abf"
+          ]
+        }
+      },
+      "title": "Capacity To Ship Packages Within D Days"
     },
     "check-if-strings-can-be-made-equal-with-operations-i": {
       "folder": "solutions/2999-check-if-strings-can-be-made-equal-with-operations-i",
