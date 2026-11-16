@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794778479,
+  "lastSyncTimestamp": 1794832632,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4428,6 +4428,31 @@
         }
       },
       "title": "Subarrays Distinct Element Sum of Squares I"
+    },
+    "subsets": {
+      "folder": "solutions/0078-subsets",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f10dab0b44e9fa950cfbc9c2e6814fa2cff146eb481c6061111609bb26345dc0",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/0078-subsets/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2197241011",
+              "timestamp": 1794826221
+            }
+          ],
+          "seenHashes": [
+            "f10dab0b44e9fa950cfbc9c2e6814fa2cff146eb481c6061111609bb26345dc0"
+          ]
+        }
+      },
+      "title": "Subsets"
     },
     "subtree-of-another-tree": {
       "folder": "solutions/0572-subtree-of-another-tree",
