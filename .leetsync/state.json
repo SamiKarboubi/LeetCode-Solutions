@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794832632,
+  "lastSyncTimestamp": 1794837624,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3101,6 +3101,47 @@
         }
       },
       "title": "Number of Islands"
+    },
+    "number-of-provinces": {
+      "folder": "solutions/0547-number-of-provinces",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "fb3ba3ba90e9755643927a352306931e235d5b8dafd16d25d21780d4e9849575",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "dfs-iterative-stack",
+              "path": "solutions/0547-number-of-provinces/dfs-iterative-stack.py",
+              "reason": "Same iterative stack-based DFS across all four; 2197308478 is far faster (4ms vs 35-45ms) with similar memory and is clean.",
+              "runtimeLabel": "4 ms",
+              "runtimeMs": 4,
+              "submissionId": "2197308478",
+              "timestamp": 1794834339
+            },
+            {
+              "hash": "33e54cca17176af0c6ed0b74c74cd7d41045e701638e621f8106d0b6fbb47ffd",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "bfs-queue",
+              "path": "solutions/0547-number-of-provinces/bfs-queue.py",
+              "reason": "Only version using a queue (BFS traversal) rather than a stack-based DFS.",
+              "runtimeLabel": "45 ms",
+              "runtimeMs": 45,
+              "submissionId": "2197298187",
+              "timestamp": 1794833206
+            }
+          ],
+          "seenHashes": [
+            "c96b616b8a4bd3a2108a1e8b4a579608c407a8ebf52da8a5c33e2954f25d5660",
+            "33e54cca17176af0c6ed0b74c74cd7d41045e701638e621f8106d0b6fbb47ffd",
+            "487533fb54cf015a87eb21422ecda4678881e38333fc29e5a11486e5710c30a4",
+            "12f132f4826273a44e1b5082d36a42ac8e5f91ec889109752143057f76119be6",
+            "fb3ba3ba90e9755643927a352306931e235d5b8dafd16d25d21780d4e9849575"
+          ]
+        }
+      },
+      "title": "Number of Provinces"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",

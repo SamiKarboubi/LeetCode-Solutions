@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/number-of-provinces/">Number of Provinces</a></h2>
+
 <p>There are <code>n</code> cities. Some of them are connected, while some are not. If city <code>a</code> is connected directly with city <code>b</code>, and city <code>b</code> is connected directly with city <code>c</code>, then city <code>a</code> is connected indirectly with city <code>c</code>.</p>
 
 <p>A <strong>province</strong> is a group of directly or indirectly connected cities and no other cities outside of the group.</p>
@@ -32,3 +34,9 @@
 	<li><code>isConnected[i][i] == 1</code></li>
 	<li><code>isConnected[i][j] == isConnected[j][i]</code></li>
 </ul>
+
+
+## Approaches
+
+- **dfs-iterative-stack** (python3) - [dfs-iterative-stack.py](dfs-iterative-stack.py) - 4 ms, 20.3 MB - Same iterative stack-based DFS across all four; 2197308478 is far faster (4ms vs 35-45ms) with similar memory and is clean.
+- **bfs-queue** (python3) - [bfs-queue.py](bfs-queue.py) - 45 ms, 20.2 MB - Only version using a queue (BFS traversal) rather than a stack-based DFS.
