@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794837624,
+  "lastSyncTimestamp": 1794852135,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3076,6 +3076,31 @@
         }
       },
       "title": "Number of 1 Bits"
+    },
+    "number-of-employees-who-met-the-target": {
+      "folder": "solutions/2876-number-of-employees-who-met-the-target",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "42f756c9eacc69a6c25c1118556d114af9c2df83d7d93b78cfad5c77d666126f",
+              "memoryLabel": "19.1 MB",
+              "memoryMb": 19.1,
+              "name": "solution",
+              "path": "solutions/2876-number-of-employees-who-met-the-target/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2197341899",
+              "timestamp": 1794837625
+            }
+          ],
+          "seenHashes": [
+            "42f756c9eacc69a6c25c1118556d114af9c2df83d7d93b78cfad5c77d666126f"
+          ]
+        }
+      },
+      "title": "Number of Employees Who Met the Target"
     },
     "number-of-islands": {
       "folder": "solutions/0200-number-of-islands",

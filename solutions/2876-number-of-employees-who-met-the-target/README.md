@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/number-of-employees-who-met-the-target/">Number of Employees Who Met the Target</a></h2>
+
 <p>There are <code>n</code> employees in a company, numbered from <code>0</code> to <code>n - 1</code>. Each employee <code>i</code> has worked for <code>hours[i]</code> hours in the company.</p>
 
 <p>The company requires each employee to work for <strong>at least</strong> <code>target</code> hours.</p>
@@ -37,3 +39,8 @@ There are 0 employees who met the target.
 	<li><code>1 &lt;= n == hours.length &lt;= 50</code></li>
 	<li><code>0 &lt;=&nbsp;hours[i], target &lt;= 10<sup>5</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 1 ms, 19.1 MB - Only submission.
