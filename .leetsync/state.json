@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794854067,
+  "lastSyncTimestamp": 1794915355,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1807,6 +1807,31 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "koko-eating-bananas": {
+      "folder": "solutions/0907-koko-eating-bananas",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c711076b5564954304f1e51f06dd366b3d54cb8e306801a3cd4bbe59c126e489",
+              "memoryLabel": "20.5 MB",
+              "memoryMb": 20.5,
+              "name": "solution",
+              "path": "solutions/0907-koko-eating-bananas/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "166 ms",
+              "runtimeMs": 166,
+              "submissionId": "2197535682",
+              "timestamp": 1794854068
+            }
+          ],
+          "seenHashes": [
+            "c711076b5564954304f1e51f06dd366b3d54cb8e306801a3cd4bbe59c126e489"
+          ]
+        }
+      },
+      "title": "Koko Eating Bananas"
     },
     "kth-largest-element-in-a-stream": {
       "folder": "solutions/0789-kth-largest-element-in-a-stream",
