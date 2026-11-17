@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794918876,
+  "lastSyncTimestamp": 1794922054,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1936,6 +1936,31 @@
         }
       },
       "title": "Kth Smallest Element in a BST"
+    },
+    "last-stone-weight-ii": {
+      "folder": "solutions/1130-last-stone-weight-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a34eff55ecf26f668c6375395617a11bd928462376dc9e145f48d6b0dc1d09e4",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "solution",
+              "path": "solutions/1130-last-stone-weight-ii/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "2197986836",
+              "timestamp": 1794918877
+            }
+          ],
+          "seenHashes": [
+            "a34eff55ecf26f668c6375395617a11bd928462376dc9e145f48d6b0dc1d09e4"
+          ]
+        }
+      },
+      "title": "Last Stone Weight II"
     },
     "length-of-last-word": {
       "folder": "solutions/0058-length-of-last-word",
