@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794922054,
+  "lastSyncTimestamp": 1795035340,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4794,6 +4794,31 @@
         }
       },
       "title": "Symmetric Tree"
+    },
+    "target-sum": {
+      "folder": "solutions/0494-target-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "909a20c5485a5afd844935118e57c09549e2dd589390e1e35337e980e45dfaaf",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "solution",
+              "path": "solutions/0494-target-sum/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "102 ms",
+              "runtimeMs": 102,
+              "submissionId": "2198015493",
+              "timestamp": 1794922055
+            }
+          ],
+          "seenHashes": [
+            "909a20c5485a5afd844935118e57c09549e2dd589390e1e35337e980e45dfaaf"
+          ]
+        }
+      },
+      "title": "Target Sum"
     },
     "text-justification": {
       "folder": "solutions/0068-text-justification",

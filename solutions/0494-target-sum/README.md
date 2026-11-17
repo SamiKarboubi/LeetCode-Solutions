@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/target-sum/">Target Sum</a></h2>
+
 <p>You are given an integer array <code>nums</code> and an integer <code>target</code>.</p>
 
 <p>You want to build an <strong>expression</strong> out of nums by adding one of the symbols <code>&#39;+&#39;</code> and <code>&#39;-&#39;</code> before each integer in nums and then concatenate all the integers.</p>
@@ -38,3 +40,8 @@
 	<li><code>0 &lt;= sum(nums[i]) &lt;= 1000</code></li>
 	<li><code>-1000 &lt;= target &lt;= 1000</code></li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 102 ms, 19.2 MB - Only submission.
