@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/partition-equal-subset-sum/">Partition Equal Subset Sum</a></h2>
+
 <p>Given an integer array <code>nums</code>, return <code>true</code> <em>if you can partition the array into two subsets such that the sum of the elements in both subsets is equal or </em><code>false</code><em> otherwise</em>.</p>
 
 <p>&nbsp;</p>
@@ -24,3 +26,8 @@
 	<li><code>1 &lt;= nums.length &lt;= 200</code></li>
 	<li><code>1 &lt;= nums[i] &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **subset-sum-set** (python3) - [solution.py](solution.py) - 221 ms, 21.1 MB - Same set-based subset-sum DP with equal complexity and runtime within noise; 2197961019 uses the clearer |= update and is the most recent.

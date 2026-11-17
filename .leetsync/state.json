@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1794915355,
+  "lastSyncTimestamp": 1794918876,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3261,6 +3261,32 @@
         }
       },
       "title": "Palindrome Number"
+    },
+    "partition-equal-subset-sum": {
+      "folder": "solutions/0416-partition-equal-subset-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "42b262f4d5cd3f4b65fa40808091d793cc47f4b9abff1912fc2cd8a442bc7149",
+              "memoryLabel": "21.1 MB",
+              "memoryMb": 21.1,
+              "name": "subset-sum-set",
+              "path": "solutions/0416-partition-equal-subset-sum/solution.py",
+              "reason": "Same set-based subset-sum DP with equal complexity and runtime within noise; 2197961019 uses the clearer |= update and is the most recent.",
+              "runtimeLabel": "221 ms",
+              "runtimeMs": 221,
+              "submissionId": "2197961019",
+              "timestamp": 1794915471
+            }
+          ],
+          "seenHashes": [
+            "35fbacf78dab70e1f182d52e6276202e70261888b8db54eb551c24a526139dda",
+            "42b262f4d5cd3f4b65fa40808091d793cc47f4b9abff1912fc2cd8a442bc7149"
+          ]
+        }
+      },
+      "title": "Partition Equal Subset Sum"
     },
     "partition-list": {
       "folder": "solutions/0086-partition-list",
