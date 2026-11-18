@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795035340,
+  "lastSyncTimestamp": 1795039516,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2177,6 +2177,31 @@
         }
       },
       "title": "Longest Common Prefix"
+    },
+    "longest-common-subsequence": {
+      "folder": "solutions/1250-longest-common-subsequence",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "41219ca3e95715f15c968daf6ba2d4a133153ae04b438cfc251fcafd2a27dd66",
+              "memoryLabel": "45.2 MB",
+              "memoryMb": 45.2,
+              "name": "solution",
+              "path": "solutions/1250-longest-common-subsequence/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "354 ms",
+              "runtimeMs": 354,
+              "submissionId": "2198957907",
+              "timestamp": 1795035341
+            }
+          ],
+          "seenHashes": [
+            "41219ca3e95715f15c968daf6ba2d4a133153ae04b438cfc251fcafd2a27dd66"
+          ]
+        }
+      },
+      "title": "Longest Common Subsequence"
     },
     "longest-consecutive-sequence": {
       "folder": "solutions/0128-longest-consecutive-sequence",
