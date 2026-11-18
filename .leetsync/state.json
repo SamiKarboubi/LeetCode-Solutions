@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795039516,
+  "lastSyncTimestamp": 1795076255,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1041,6 +1041,31 @@
         }
       },
       "title": "Design Add and Search Words Data Structure"
+    },
+    "edit-distance": {
+      "folder": "solutions/0072-edit-distance",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "68ba5febcadbba27a9bf5a636591a518ce531fbff398a8d531ae4e919defeb42",
+              "memoryLabel": "28.9 MB",
+              "memoryMb": 28.9,
+              "name": "solution",
+              "path": "solutions/0072-edit-distance/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "74 ms",
+              "runtimeMs": 74,
+              "submissionId": "2198975478",
+              "timestamp": 1795039517
+            }
+          ],
+          "seenHashes": [
+            "68ba5febcadbba27a9bf5a636591a518ce531fbff398a8d531ae4e919defeb42"
+          ]
+        }
+      },
+      "title": "Edit Distance"
     },
     "employees-earning-more-than-their-managers": {
       "folder": "solutions/0181-employees-earning-more-than-their-managers",
