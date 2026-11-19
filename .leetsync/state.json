@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795078489,
+  "lastSyncTimestamp": 1795164035,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1662,6 +1662,32 @@
         }
       },
       "title": "Integer to Roman"
+    },
+    "interval-list-intersections": {
+      "folder": "solutions/1028-interval-list-intersections",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "96671d51aebaf216a09df7f60c8bdf3d01bab89eaa971b08c7cd9798e591e4cd",
+              "memoryLabel": "19.9 MB",
+              "memoryMb": 19.9,
+              "name": "two-pointers",
+              "path": "solutions/1028-interval-list-intersections/solution.py",
+              "reason": "Both use the same two-pointer sweep with equal runtime and memory, but 2199230708 is simpler with clear lo/hi intersection logic and no redundant branches.",
+              "runtimeLabel": "5 ms",
+              "runtimeMs": 5,
+              "submissionId": "2199230708",
+              "timestamp": 1795078670
+            }
+          ],
+          "seenHashes": [
+            "39d91ee8701c9b5ebbac6358eef106c59df6c78826c025d3168506fdb97ed60b",
+            "96671d51aebaf216a09df7f60c8bdf3d01bab89eaa971b08c7cd9798e591e4cd"
+          ]
+        }
+      },
+      "title": "Interval List Intersections"
     },
     "invert-binary-tree": {
       "folder": "solutions/0226-invert-binary-tree",

@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/interval-list-intersections/">Interval List Intersections</a></h2>
+
 <p>You are given two lists of closed intervals, <code>firstList</code> and <code>secondList</code>, where <code>firstList[i] = [start<sub>i</sub>, end<sub>i</sub>]</code> and <code>secondList[j] = [start<sub>j</sub>, end<sub>j</sub>]</code>. Each list of intervals is pairwise <strong>disjoint</strong> and in <strong>sorted order</strong>.</p>
 
 <p>Return <em>the intersection of these two interval lists</em>.</p>
@@ -32,3 +34,8 @@
 	<li><code>0 &lt;= start<sub>j</sub> &lt; end<sub>j</sub> &lt;= 10<sup>9</sup> </code></li>
 	<li><code>end<sub>j</sub> &lt; start<sub>j+1</sub></code></li>
 </ul>
+
+
+## Approaches
+
+- **two-pointers** (python3) - [solution.py](solution.py) - 5 ms, 19.9 MB - Both use the same two-pointer sweep with equal runtime and memory, but 2199230708 is simpler with clear lo/hi intersection logic and no redundant branches.
