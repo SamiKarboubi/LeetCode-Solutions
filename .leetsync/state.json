@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795076255,
+  "lastSyncTimestamp": 1795078489,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3136,6 +3136,31 @@
         }
       },
       "title": "Move Zeroes"
+    },
+    "my-calendar-i": {
+      "folder": "solutions/0729-my-calendar-i",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "7c1a26a6b886f6077887cd71b85929569d7bb4e8613651fd4b15e75a96ace99f",
+              "memoryLabel": "20.3 MB",
+              "memoryMb": 20.3,
+              "name": "solution",
+              "path": "solutions/0729-my-calendar-i/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "61 ms",
+              "runtimeMs": 61,
+              "submissionId": "2199211034",
+              "timestamp": 1795076256
+            }
+          ],
+          "seenHashes": [
+            "7c1a26a6b886f6077887cd71b85929569d7bb4e8613651fd4b15e75a96ace99f"
+          ]
+        }
+      },
+      "title": "My Calendar I"
     },
     "next-permutation": {
       "folder": "solutions/0031-next-permutation",
