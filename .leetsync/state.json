@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1774796810,
+  "lastSyncTimestamp": 1774818522,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -405,6 +405,47 @@
         }
       },
       "title": "Climbing Stairs"
+    },
+    "coin-change": {
+      "folder": "solutions/0322-coin-change",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e215357946fa4f4df0bf70192d8d1e3798587ccc0e80bbc3d6aa51651abbd123",
+              "memoryLabel": "19.5 MB",
+              "memoryMb": 19.5,
+              "name": "dp-bottom-up",
+              "path": "solutions/0322-coin-change/dp-bottom-up.py",
+              "reason": "Only version of the bottom-up DP approach over all amounts.",
+              "runtimeLabel": "521 ms",
+              "runtimeMs": 521,
+              "submissionId": "1962962251",
+              "timestamp": 1774796811
+            },
+            {
+              "hash": "6cff00a1d9e776758b8272375df632611ed217eae6b8d4ff5b5af14f9bd06fea",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "bfs-shortest-path",
+              "path": "solutions/0322-coin-change/bfs-shortest-path.py",
+              "reason": "Same BFS over remaining amounts with a visited set; 2200064107 is clearly fastest (289ms vs about 400-480ms) and equally clear.",
+              "runtimeLabel": "289 ms",
+              "runtimeMs": 289,
+              "submissionId": "2200064107",
+              "timestamp": 1795188930
+            }
+          ],
+          "seenHashes": [
+            "e215357946fa4f4df0bf70192d8d1e3798587ccc0e80bbc3d6aa51651abbd123",
+            "1760b3743e0e5648d13bea85fd3b623bfea519a8fb5f8f721a5d830905675a1a",
+            "ebcd3718d4843783859d82d710bb8b2a9a46e8ec84e743047e3497264ac59b9a",
+            "ae2b5d4e2594afbf42f768d91d7bc5452b2ddfd67abcd39f349bbec79a3feb93",
+            "6cff00a1d9e776758b8272375df632611ed217eae6b8d4ff5b5af14f9bd06fea"
+          ]
+        }
+      },
+      "title": "Coin Change"
     },
     "combination-sum": {
       "folder": "solutions/0039-combination-sum",

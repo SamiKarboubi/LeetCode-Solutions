@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/coin-change/">Coin Change</a></h2>
+
 <p>You are given an integer array <code>coins</code> representing coins of different denominations and an integer <code>amount</code> representing a total amount of money.</p>
 
 <p>Return the <strong>fewest</strong> number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return -1.</p>
@@ -35,3 +37,9 @@
 	<li><code>1 &lt;= coins[i] &lt;= 2<sup>31</sup> - 1</code></li>
 	<li><code>0 &lt;= amount &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+## Approaches
+
+- **dp-bottom-up** (python3) - [dp-bottom-up.py](dp-bottom-up.py) - 521 ms, 19.5 MB - Only version of the bottom-up DP approach over all amounts.
+- **bfs-shortest-path** (python3) - [bfs-shortest-path.py](bfs-shortest-path.py) - 289 ms, 20.2 MB - Same BFS over remaining amounts with a visited set; 2200064107 is clearly fastest (289ms vs about 400-480ms) and equally clear.
