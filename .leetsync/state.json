@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795164035,
+  "lastSyncTimestamp": 1795187931,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1541,6 +1541,44 @@
         }
       },
       "title": "House Robber"
+    },
+    "house-robber-ii": {
+      "folder": "solutions/0213-house-robber-ii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "03f50e76bc9d86d16d961c3fad494cda3e54e9bb14af68820d4ed1aa7e23045b",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "dp-array",
+              "path": "solutions/0213-house-robber-ii/dp-array.py",
+              "reason": "Only submission using an O(n)-space array DP over two house ranges, so it is the best version of that approach by default.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2199859963",
+              "timestamp": 1795164036
+            },
+            {
+              "hash": "f43d9c194f0aa67810c394874cc88543f46a89896fc72adf33929cab57fa9202",
+              "memoryLabel": "19.3 MB",
+              "memoryMb": 19.3,
+              "name": "dp-constant-space",
+              "path": "solutions/0213-house-robber-ii/dp-constant-space.py",
+              "reason": "Only submission using the rolling-variable O(1)-space DP over two house ranges, so it is the best version of that approach by default.",
+              "runtimeLabel": "0 ms",
+              "runtimeMs": 0,
+              "submissionId": "2199901511",
+              "timestamp": 1795168900
+            }
+          ],
+          "seenHashes": [
+            "03f50e76bc9d86d16d961c3fad494cda3e54e9bb14af68820d4ed1aa7e23045b",
+            "f43d9c194f0aa67810c394874cc88543f46a89896fc72adf33929cab57fa9202"
+          ]
+        }
+      },
+      "title": "House Robber II"
     },
     "implement-trie-prefix-tree": {
       "folder": "solutions/0208-implement-trie-prefix-tree",
