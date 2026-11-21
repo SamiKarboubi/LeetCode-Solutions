@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795187931,
+  "lastSyncTimestamp": 1795364849,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2697,6 +2697,31 @@
         }
       },
       "title": "Maximum Points You Can Obtain from Cards"
+    },
+    "maximum-product-subarray": {
+      "folder": "solutions/0152-maximum-product-subarray",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "030fc7dec3d84933357c4f2c297a0a4f0a79943bf9c6bc28e0a844dd76801682",
+              "memoryLabel": "19.7 MB",
+              "memoryMb": 19.7,
+              "name": "solution",
+              "path": "solutions/0152-maximum-product-subarray/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "6 ms",
+              "runtimeMs": 6,
+              "submissionId": "2200853705",
+              "timestamp": 1795301634
+            }
+          ],
+          "seenHashes": [
+            "030fc7dec3d84933357c4f2c297a0a4f0a79943bf9c6bc28e0a844dd76801682"
+          ]
+        }
+      },
+      "title": "Maximum Product Subarray"
     },
     "maximum-subarray": {
       "folder": "solutions/0053-maximum-subarray",

@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximum-product-subarray/">Maximum Product Subarray</a></h2>
+
 <p>Given an integer array <code>nums</code>, find a <span data-keyword="subarray-nonempty">subarray</span> that has the largest product, and return <em>the product</em>.</p>
 
 <p>The test cases are generated so that the answer will fit in a <strong>32-bit</strong> integer.</p>
@@ -29,3 +31,8 @@
 	<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>
 	<li>The product of any subarray of <code>nums</code> is <strong>guaranteed</strong> to fit in a <strong>32-bit</strong> integer.</li>
 </ul>
+
+
+## Approaches
+
+- **solution** (python3) - [solution.py](solution.py) - 6 ms, 19.7 MB - Only submission.
