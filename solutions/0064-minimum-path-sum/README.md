@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/minimum-path-sum/">Minimum Path Sum</a></h2>
+
 <p>Given a <code>m x n</code> <code>grid</code> filled with non-negative numbers, find a path from top left to bottom right, which minimizes the sum of all numbers along its path.</p>
 
 <p><strong>Note:</strong> You can only move either down or right at any point in time.</p>
@@ -27,3 +29,8 @@
 	<li><code>1 &lt;= m, n &lt;= 200</code></li>
 	<li><code>0 &lt;= grid[i][j] &lt;= 200</code></li>
 </ul>
+
+
+## Approaches
+
+- **dp-bottom-up** (python3) - [solution.py](solution.py) - 7 ms, 21.1 MB - Both fill the grid in place with the same bottom-up DP, but 2201521370 is faster (7 ms vs 9 ms) and clearer, initializing the first row and column explicitly instead of using float infinity checks.

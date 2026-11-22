@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795364849,
+  "lastSyncTimestamp": 1795383565,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3108,6 +3108,32 @@
         }
       },
       "title": "Minimum Insertions to Balance a Parentheses String"
+    },
+    "minimum-path-sum": {
+      "folder": "solutions/0064-minimum-path-sum",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "f052bb9bd0f3101dfb3a89c320a3d1be8c1403dc232e70a784e6f64949a3345f",
+              "memoryLabel": "21.1 MB",
+              "memoryMb": 21.1,
+              "name": "dp-bottom-up",
+              "path": "solutions/0064-minimum-path-sum/solution.py",
+              "reason": "Both fill the grid in place with the same bottom-up DP, but 2201521370 is faster (7 ms vs 9 ms) and clearer, initializing the first row and column explicitly instead of using float infinity checks.",
+              "runtimeLabel": "7 ms",
+              "runtimeMs": 7,
+              "submissionId": "2201521370",
+              "timestamp": 1795381103
+            }
+          ],
+          "seenHashes": [
+            "bf4d4ac0083baf2b4e187bf572d917ecff885d1543260d80ac5c78384e6c5a95",
+            "f052bb9bd0f3101dfb3a89c320a3d1be8c1403dc232e70a784e6f64949a3345f"
+          ]
+        }
+      },
+      "title": "Minimum Path Sum"
     },
     "minimum-size-subarray-sum": {
       "folder": "solutions/0209-minimum-size-subarray-sum",
