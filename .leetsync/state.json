@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795383565,
+  "lastSyncTimestamp": 1795479101,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3552,6 +3552,32 @@
         }
       },
       "title": "Path Sum"
+    },
+    "perfect-squares": {
+      "folder": "solutions/0279-perfect-squares",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "dad9f3da91176afab251e7a808ac1c60d715822ddc067e81da518c6e5f4e27dc",
+              "memoryLabel": "19.2 MB",
+              "memoryMb": 19.2,
+              "name": "dp-bottom-up",
+              "path": "solutions/0279-perfect-squares/solution.py",
+              "reason": "Both use the same bottom-up DP over perfect squares; 2201533038 is faster and generates squares directly with an early break, making it cleaner.",
+              "runtimeLabel": "1305 ms",
+              "runtimeMs": 1305,
+              "submissionId": "2201533038",
+              "timestamp": 1795383694
+            }
+          ],
+          "seenHashes": [
+            "6e9d45524f9cb4465dba67aab995d161d4692e7cf675af9b9d340c3b507bbdf9",
+            "dad9f3da91176afab251e7a808ac1c60d715822ddc067e81da518c6e5f4e27dc"
+          ]
+        }
+      },
+      "title": "Perfect Squares"
     },
     "permutations": {
       "folder": "solutions/0046-permutations",
