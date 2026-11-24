@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/diameter-of-binary-tree/">Diameter of Binary Tree</a></h2>
+
 <p>Given the <code>root</code> of a binary tree, return <em>the length of the <strong>diameter</strong> of the tree</em>.</p>
 
 <p>The <strong>diameter</strong> of a binary tree is the <strong>length</strong> of the longest path between any two nodes in a tree. This path may or may not pass through the <code>root</code>.</p>
@@ -27,3 +29,8 @@
 	<li>The number of nodes in the tree is in the range <code>[1, 10<sup>4</sup>]</code>.</li>
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **dfs-height-recursion** (python3) - [solution.py](solution.py) - 6 ms, 22.2 MB - Both use the same single-pass DFS computing heights while tracking the diameter, with equivalent runtime and memory; 2202238117 is more readable (plain 0 base case instead of the -1 offset trick) and is the most recent.

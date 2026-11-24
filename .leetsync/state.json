@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795479101,
+  "lastSyncTimestamp": 1795517472,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1041,6 +1041,32 @@
         }
       },
       "title": "Design Add and Search Words Data Structure"
+    },
+    "diameter-of-binary-tree": {
+      "folder": "solutions/0543-diameter-of-binary-tree",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "ed50b89119820009355b99296b4b0e4862ef8f83e3baba5f1783bcb2d1c3e1eb",
+              "memoryLabel": "22.2 MB",
+              "memoryMb": 22.2,
+              "name": "dfs-height-recursion",
+              "path": "solutions/0543-diameter-of-binary-tree/solution.py",
+              "reason": "Both use the same single-pass DFS computing heights while tracking the diameter, with equivalent runtime and memory; 2202238117 is more readable (plain 0 base case instead of the -1 offset trick) and is the most recent.",
+              "runtimeLabel": "6 ms",
+              "runtimeMs": 6,
+              "submissionId": "2202238117",
+              "timestamp": 1795479272
+            }
+          ],
+          "seenHashes": [
+            "4ab2b56cc641a0dcc9fb2d3bb5d4b5c27d5b00893b5b15e627a57e9fe3eb33f5",
+            "ed50b89119820009355b99296b4b0e4862ef8f83e3baba5f1783bcb2d1c3e1eb"
+          ]
+        }
+      },
+      "title": "Diameter of Binary Tree"
     },
     "edit-distance": {
       "folder": "solutions/0072-edit-distance",
