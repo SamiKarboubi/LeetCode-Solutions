@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795517472,
+  "lastSyncTimestamp": 1795595012,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3578,6 +3578,31 @@
         }
       },
       "title": "Path Sum"
+    },
+    "path-sum-iii": {
+      "folder": "solutions/0437-path-sum-iii",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "d285d8491525abadcc56125819e88c8a4a678db5f502eaa60825a04b6a16fdac",
+              "memoryLabel": "20.5 MB",
+              "memoryMb": 20.5,
+              "name": "solution",
+              "path": "solutions/0437-path-sum-iii/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "698 ms",
+              "runtimeMs": 698,
+              "submissionId": "2202527891",
+              "timestamp": 1795517473
+            }
+          ],
+          "seenHashes": [
+            "d285d8491525abadcc56125819e88c8a4a678db5f502eaa60825a04b6a16fdac"
+          ]
+        }
+      },
+      "title": "Path Sum III"
     },
     "perfect-squares": {
       "folder": "solutions/0279-perfect-squares",
