@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795595012,
+  "lastSyncTimestamp": 1795733209,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3302,6 +3302,31 @@
         }
       },
       "title": "My Calendar I"
+    },
+    "network-delay-time": {
+      "folder": "solutions/0744-network-delay-time",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "c055a78f4b4c30862a3783af80b42460d1f41e200c2652829623cbb0d34afdf7",
+              "memoryLabel": "21.6 MB",
+              "memoryMb": 21.6,
+              "name": "solution",
+              "path": "solutions/0744-network-delay-time/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "9 ms",
+              "runtimeMs": 9,
+              "submissionId": "2203096827",
+              "timestamp": 1795595013
+            }
+          ],
+          "seenHashes": [
+            "c055a78f4b4c30862a3783af80b42460d1f41e200c2652829623cbb0d34afdf7"
+          ]
+        }
+      },
+      "title": "Network Delay Time"
     },
     "next-permutation": {
       "folder": "solutions/0031-next-permutation",
