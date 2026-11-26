@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795733209,
+  "lastSyncTimestamp": 1795794969,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3628,6 +3628,33 @@
         }
       },
       "title": "Path Sum III"
+    },
+    "path-with-minimum-effort": {
+      "folder": "solutions/1753-path-with-minimum-effort",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "63e5a69deac6f696bd61a2145d848542dd6a39c99f315e21c533704b37822c48",
+              "memoryLabel": "20.7 MB",
+              "memoryMb": 20.7,
+              "name": "dijkstra-min-heap",
+              "path": "solutions/1753-path-with-minimum-effort/solution.py",
+              "reason": "All three are the same Dijkstra-style min-heap search; 2204214173 is fastest (220 ms) and clearest, using a list grid and an early return at the target.",
+              "runtimeLabel": "220 ms",
+              "runtimeMs": 220,
+              "submissionId": "2204214173",
+              "timestamp": 1795733812
+            }
+          ],
+          "seenHashes": [
+            "c59fdfaa248f40221653cc35de65f64d54b18407e516e494507e4f719585fb00",
+            "b2939a21f6ae6fb8007bfeb3f375f852a16cb331475b618a09234a2fc22a3473",
+            "63e5a69deac6f696bd61a2145d848542dd6a39c99f315e21c533704b37822c48"
+          ]
+        }
+      },
+      "title": "Path With Minimum Effort"
     },
     "perfect-squares": {
       "folder": "solutions/0279-perfect-squares",
