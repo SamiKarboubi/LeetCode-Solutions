@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795794969,
+  "lastSyncTimestamp": 1795805980,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3483,6 +3483,31 @@
         }
       },
       "title": "Number of Provinces"
+    },
+    "online-stock-span": {
+      "folder": "solutions/0937-online-stock-span",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "3280c74f71c559f8216de22fa6ad5524593613e8444a56cfd57707fd9460aabf",
+              "memoryLabel": "24.1 MB",
+              "memoryMb": 24.1,
+              "name": "solution",
+              "path": "solutions/0937-online-stock-span/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "153 ms",
+              "runtimeMs": 153,
+              "submissionId": "2204649890",
+              "timestamp": 1795794970
+            }
+          ],
+          "seenHashes": [
+            "3280c74f71c559f8216de22fa6ad5524593613e8444a56cfd57707fd9460aabf"
+          ]
+        }
+      },
+      "title": "Online Stock Span"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
