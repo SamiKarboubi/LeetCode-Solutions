@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795805980,
+  "lastSyncTimestamp": 1795886348,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -777,6 +777,31 @@
         }
       },
       "title": "Convert Sorted Array to Binary Search Tree"
+    },
+    "copy-list-with-random-pointer": {
+      "folder": "solutions/0138-copy-list-with-random-pointer",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "e62193ab804add8a4a14bbd89c5a8eb1c2860f53daac73846bd5772bec537d63",
+              "memoryLabel": "19.8 MB",
+              "memoryMb": 19.8,
+              "name": "solution",
+              "path": "solutions/0138-copy-list-with-random-pointer/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "53 ms",
+              "runtimeMs": 53,
+              "submissionId": "2204757955",
+              "timestamp": 1795805981
+            }
+          ],
+          "seenHashes": [
+            "e62193ab804add8a4a14bbd89c5a8eb1c2860f53daac73846bd5772bec537d63"
+          ]
+        }
+      },
+      "title": "Copy List with Random Pointer"
     },
     "count-complete-tree-nodes": {
       "folder": "solutions/0222-count-complete-tree-nodes",
