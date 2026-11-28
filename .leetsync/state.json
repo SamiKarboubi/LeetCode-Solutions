@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795898816,
+  "lastSyncTimestamp": 1795956836,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4209,6 +4209,44 @@
         }
       },
       "title": "Remove Outermost Parentheses"
+    },
+    "reorder-list": {
+      "folder": "solutions/0143-reorder-list",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "806f6913bcd52514d82fc964c13850fe43abe1875754a20d35a6f03285b4b4af",
+              "memoryLabel": "27.9 MB",
+              "memoryMb": 27.9,
+              "name": "deque-interleave",
+              "path": "solutions/0143-reorder-list/deque-interleave.py",
+              "reason": "Only version of the deque-based approach that stores all nodes and interleaves them from both ends.",
+              "runtimeLabel": "3 ms",
+              "runtimeMs": 3,
+              "submissionId": "2205383637",
+              "timestamp": 1795898817
+            },
+            {
+              "hash": "0d18371e13cfdf14c0facbe727908b4d7e912bc5b54ce8ef2901dbe35028c791",
+              "memoryLabel": "27.8 MB",
+              "memoryMb": 27.8,
+              "name": "find-reverse-merge",
+              "path": "solutions/0143-reorder-list/find-reverse-merge.py",
+              "reason": "Only version of the in-place approach (find middle, reverse second half, merge), which uses O(1) extra space and has clear comments.",
+              "runtimeLabel": "1 ms",
+              "runtimeMs": 1,
+              "submissionId": "2205394651",
+              "timestamp": 1795901302
+            }
+          ],
+          "seenHashes": [
+            "806f6913bcd52514d82fc964c13850fe43abe1875754a20d35a6f03285b4b4af",
+            "0d18371e13cfdf14c0facbe727908b4d7e912bc5b54ce8ef2901dbe35028c791"
+          ]
+        }
+      },
+      "title": "Reorder List"
     },
     "reverse-bits": {
       "folder": "solutions/0190-reverse-bits",

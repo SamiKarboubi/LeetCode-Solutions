@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/reorder-list/">Reorder List</a></h2>
+
 <p>You are given the head of a singly linked-list. The list can be represented as:</p>
 
 <pre>
@@ -34,3 +36,9 @@ L<sub>0</sub> &rarr; L<sub>n</sub> &rarr; L<sub>1</sub> &rarr; L<sub>n - 1</sub>
 	<li>The number of nodes in the list is in the range <code>[1, 5 * 10<sup>4</sup>]</code>.</li>
 	<li><code>1 &lt;= Node.val &lt;= 1000</code></li>
 </ul>
+
+
+## Approaches
+
+- **deque-interleave** (python3) - [deque-interleave.py](deque-interleave.py) - 3 ms, 27.9 MB - Only version of the deque-based approach that stores all nodes and interleaves them from both ends.
+- **find-reverse-merge** (python3) - [find-reverse-merge.py](find-reverse-merge.py) - 1 ms, 27.8 MB - Only version of the in-place approach (find middle, reverse second half, merge), which uses O(1) extra space and has clear comments.
