@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1795886348,
+  "lastSyncTimestamp": 1795898816,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2444,6 +2444,33 @@
         }
       },
       "title": "Longest Palindromic Substring"
+    },
+    "longest-repeating-character-replacement": {
+      "folder": "solutions/0424-longest-repeating-character-replacement",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "86aec7927f26ded3ccde9a7b4a454b574dc7f842cf54fd0c97910b99e1e0fec2",
+              "memoryLabel": "19.4 MB",
+              "memoryMb": 19.4,
+              "name": "sliding-window",
+              "path": "solutions/0424-longest-repeating-character-replacement/solution.py",
+              "reason": "All three use the same sliding window with a frequency counter, and 2205293897 is fastest (75 ms) while using a clean for-loop and tracked max frequency.",
+              "runtimeLabel": "75 ms",
+              "runtimeMs": 75,
+              "submissionId": "2205293897",
+              "timestamp": 1795887208
+            }
+          ],
+          "seenHashes": [
+            "5f2b4e5014b80ff766e9cc3ab220d44080eeb0389ccbb60fcc2fdfecf34ea8cc",
+            "6e880bf084c094ea6a3aa2751415f7d6cff69e5f47e9127e3cf7a296638c99db",
+            "86aec7927f26ded3ccde9a7b4a454b574dc7f842cf54fd0c97910b99e1e0fec2"
+          ]
+        }
+      },
+      "title": "Longest Repeating Character Replacement"
     },
     "longest-substring-without-repeating-characters": {
       "folder": "solutions/0003-longest-substring-without-repeating-characters",

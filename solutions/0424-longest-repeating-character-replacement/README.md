@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/longest-repeating-character-replacement/">Longest Repeating Character Replacement</a></h2>
+
 <p>You are given a string <code>s</code> and an integer <code>k</code>. You can choose any character of the string and change it to any other uppercase English character. You can perform this operation at most <code>k</code> times.</p>
 
 <p>Return <em>the length of the longest substring containing the same letter you can get after performing the above operations</em>.</p>
@@ -28,3 +30,8 @@ There may exists other ways to achieve this answer too.</pre>
 	<li><code>s</code> consists of only uppercase English letters.</li>
 	<li><code>0 &lt;= k &lt;= s.length</code></li>
 </ul>
+
+
+## Approaches
+
+- **sliding-window** (python3) - [solution.py](solution.py) - 75 ms, 19.4 MB - All three use the same sliding window with a frequency counter, and 2205293897 is fastest (75 ms) while using a clean for-loop and tracked max frequency.
