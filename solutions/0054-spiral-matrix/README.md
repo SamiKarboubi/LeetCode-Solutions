@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/spiral-matrix/">Spiral Matrix</a></h2>
+
 <p>Given an <code>m x n</code> <code>matrix</code>, return <em>all elements of the</em> <code>matrix</code> <em>in spiral order</em>.</p>
 
 <p>&nbsp;</p>
@@ -24,3 +26,8 @@
 	<li><code>1 &lt;= m, n &lt;= 10</code></li>
 	<li><code>-100 &lt;= matrix[i][j] &lt;= 100</code></li>
 </ul>
+
+
+## Approaches
+
+- **shrinking-boundaries** (python3) - [solution.py](solution.py) - 0 ms, 19.2 MB - All three peel the matrix layer by layer with shrinking boundaries; 2205804947 has the same runtime and memory as the best of the others, and its explicit top/bottom/left/right bounds are clearer than the element-counter version.
