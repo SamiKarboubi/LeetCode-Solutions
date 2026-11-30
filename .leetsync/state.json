@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1796055402,
+  "lastSyncTimestamp": 1796117500,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -1947,6 +1947,31 @@
         }
       },
       "title": "Jump Game II"
+    },
+    "k-closest-points-to-origin": {
+      "folder": "solutions/1014-k-closest-points-to-origin",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a0b6ccb712e31de7e745faa9d475c0e73ec5c83759fdf959a4040b5778d67563",
+              "memoryLabel": "24.3 MB",
+              "memoryMb": 24.3,
+              "name": "solution",
+              "path": "solutions/1014-k-closest-points-to-origin/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "71 ms",
+              "runtimeMs": 71,
+              "submissionId": "2206586684",
+              "timestamp": 1796055403
+            }
+          ],
+          "seenHashes": [
+            "a0b6ccb712e31de7e745faa9d475c0e73ec5c83759fdf959a4040b5778d67563"
+          ]
+        }
+      },
+      "title": "K Closest Points to Origin"
     },
     "koko-eating-bananas": {
       "folder": "solutions/0907-koko-eating-bananas",
