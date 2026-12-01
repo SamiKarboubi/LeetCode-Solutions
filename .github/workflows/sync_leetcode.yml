@@ -18,12 +18,11 @@ jobs:
 
     steps:
       - name: Synchroniser les solutions LeetCode
-        uses: joshcai/leetcode-sync@v1.7
+        uses: SamiKarboubi/LeetSyncAI@v1
         with:
           github-token: ${{ github.token }}
           leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           destination-folder: solutions
-          filter-duplicate-secs: "86400"
-          verbose: "true"
           commit-header: "[LeetCode Sync]"
