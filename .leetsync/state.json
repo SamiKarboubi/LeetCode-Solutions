@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1796117500,
+  "lastSyncTimestamp": 1796118503,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -2685,6 +2685,45 @@
         }
       },
       "title": "Max Area of Island"
+    },
+    "maximal-square": {
+      "folder": "solutions/0221-maximal-square",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "426dfa0c931564d21333084a1059474d84b86d73512455134903659c7449057f",
+              "memoryLabel": "121.9 MB",
+              "memoryMb": 121.9,
+              "name": "dp-top-down-memo",
+              "path": "solutions/0221-maximal-square/dp-top-down-memo.py",
+              "reason": "Both are the same memoized recursive DP; the runtime gap is under 10% and 2207065344 avoids mutable instance state, so it is cleaner.",
+              "runtimeLabel": "590 ms",
+              "runtimeMs": 590,
+              "submissionId": "2207065344",
+              "timestamp": 1796117501
+            },
+            {
+              "hash": "5999fda7293680b63071452e1295b19e5630e2efea0e10f5bd2ee9efcfbc6ee3",
+              "memoryLabel": "33.2 MB",
+              "memoryMb": 33.2,
+              "name": "dp-bottom-up",
+              "path": "solutions/0221-maximal-square/dp-bottom-up.py",
+              "reason": "Bottom-up tabulation is a different approach from top-down memoization and is far faster (73 ms vs about 590 ms).",
+              "runtimeLabel": "73 ms",
+              "runtimeMs": 73,
+              "submissionId": "2207075596",
+              "timestamp": 1796118503
+            }
+          ],
+          "seenHashes": [
+            "426dfa0c931564d21333084a1059474d84b86d73512455134903659c7449057f",
+            "68c7aa209da86bbba8b3c4e9f718162b62cdb3d9998a08f0f3ea863a416aff7b",
+            "5999fda7293680b63071452e1295b19e5630e2efea0e10f5bd2ee9efcfbc6ee3"
+          ]
+        }
+      },
+      "title": "Maximal Square"
     },
     "maximize-sum-of-squares-of-digits": {
       "folder": "solutions/4084-maximize-sum-of-squares-of-digits",

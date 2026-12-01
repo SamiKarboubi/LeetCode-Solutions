@@ -1,3 +1,5 @@
+<h2><a href="https://leetcode.com/problems/maximal-square/">Maximal Square</a></h2>
+
 <p>Given an <code>m x n</code> binary <code>matrix</code> filled with <code>0</code>&#39;s and <code>1</code>&#39;s, <em>find the largest square containing only</em> <code>1</code>&#39;s <em>and return its area</em>.</p>
 
 <p>&nbsp;</p>
@@ -31,3 +33,9 @@
 	<li><code>1 &lt;= m, n &lt;= 300</code></li>
 	<li><code>matrix[i][j]</code> is <code>&#39;0&#39;</code> or <code>&#39;1&#39;</code>.</li>
 </ul>
+
+
+## Approaches
+
+- **dp-top-down-memo** (python3) - [dp-top-down-memo.py](dp-top-down-memo.py) - 590 ms, 121.9 MB - Both are the same memoized recursive DP; the runtime gap is under 10% and 2207065344 avoids mutable instance state, so it is cleaner.
+- **dp-bottom-up** (python3) - [dp-bottom-up.py](dp-bottom-up.py) - 73 ms, 33.2 MB - Bottom-up tabulation is a different approach from top-down memoization and is far faster (73 ms vs about 590 ms).
