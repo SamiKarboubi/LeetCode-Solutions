@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Synchroniser les solutions LeetCode
+      - name: Sync the leetcode solutions
         uses: SamiKarboubi/LeetSyncAI@v1
         with:
           github-token: ${{ github.token }}
