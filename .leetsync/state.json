@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1796255198,
+  "lastSyncTimestamp": 1796380246,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -5369,6 +5369,31 @@
         }
       },
       "title": "Target Sum"
+    },
+    "task-scheduler": {
+      "folder": "solutions/0621-task-scheduler",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "0e067b7481e60d873aa6a43ccdce46e4eb84e20b9658f2d404733c3a0972f9f0",
+              "memoryLabel": "20.8 MB",
+              "memoryMb": 20.8,
+              "name": "solution",
+              "path": "solutions/0621-task-scheduler/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "167 ms",
+              "runtimeMs": 167,
+              "submissionId": "2209269990",
+              "timestamp": 1796380246
+            }
+          ],
+          "seenHashes": [
+            "0e067b7481e60d873aa6a43ccdce46e4eb84e20b9658f2d404733c3a0972f9f0"
+          ]
+        }
+      },
+      "title": "Task Scheduler"
     },
     "text-justification": {
       "folder": "solutions/0068-text-justification",
