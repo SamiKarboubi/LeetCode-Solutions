@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1796380246,
+  "lastSyncTimestamp": 1796571190,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -4949,6 +4949,31 @@
         }
       },
       "title": "Set Matrix Zeroes"
+    },
+    "shortest-path-in-binary-matrix": {
+      "folder": "solutions/1171-shortest-path-in-binary-matrix",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "201d8b0bf62e222e5b85ce856b65ed752de36fe2b2b5fea10ffc4ef39843bcbc",
+              "memoryLabel": "20.6 MB",
+              "memoryMb": 20.6,
+              "name": "solution",
+              "path": "solutions/1171-shortest-path-in-binary-matrix/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "136 ms",
+              "runtimeMs": 136,
+              "submissionId": "2210844949",
+              "timestamp": 1796568840
+            }
+          ],
+          "seenHashes": [
+            "201d8b0bf62e222e5b85ce856b65ed752de36fe2b2b5fea10ffc4ef39843bcbc"
+          ]
+        }
+      },
+      "title": "Shortest Path in Binary Matrix"
     },
     "simplify-path": {
       "folder": "solutions/0071-simplify-path",
