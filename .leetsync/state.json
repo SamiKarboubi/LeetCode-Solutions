@@ -1,5 +1,5 @@
 {
-  "lastSyncTimestamp": 1796571190,
+  "lastSyncTimestamp": 1796571191,
   "problems": {
     "3sum": {
       "folder": "solutions/0015-3sum",
@@ -3649,6 +3649,31 @@
         }
       },
       "title": "Online Stock Span"
+    },
+    "open-the-lock": {
+      "folder": "solutions/0753-open-the-lock",
+      "languages": {
+        "python3": {
+          "approaches": [
+            {
+              "hash": "a22e50242c430166d244f8c15dd3c6062188208fa2429c737993f49d02e9ab29",
+              "memoryLabel": "20.2 MB",
+              "memoryMb": 20.2,
+              "name": "solution",
+              "path": "solutions/0753-open-the-lock/solution.py",
+              "reason": "Only submission.",
+              "runtimeLabel": "153 ms",
+              "runtimeMs": 153,
+              "submissionId": "2210868746",
+              "timestamp": 1796571191
+            }
+          ],
+          "seenHashes": [
+            "a22e50242c430166d244f8c15dd3c6062188208fa2429c737993f49d02e9ab29"
+          ]
+        }
+      },
+      "title": "Open the Lock"
     },
     "palindrome-number": {
       "folder": "solutions/0009-palindrome-number",
